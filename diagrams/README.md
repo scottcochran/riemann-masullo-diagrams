@@ -85,7 +85,7 @@ Before any poster, `rm.load()` checks that:
   `MASULLO_COMMIT`;
 - `Main.lean` declares exactly the theorems comparator.json names, each closed;
 - ERRATA.md's "Where no repair is known yet" has its four columns, and the rows read agree with the file's own
-  sentence counting them ("Sixteen of the twenty-eight rows…", "The twelve that are still open").
+  sentence counting them ("Seventeen of the twenty-eight rows…", "The eleven that are still open").
 
 Then each poster, against its literals:
 
@@ -101,7 +101,7 @@ Then each poster, against its literals:
 | | `AS_STRONG` | "Shown to be as strong as a target" names other theorems, or one now rests on something open |
 | M2 | `GAPS` | an open row names another set of open declarations (recorded by hand, each traced to the row's line) |
 | | `CONES` | an open step's cone, the targets it reaches, or whether it stays in `_Isolated` files changes |
-| | `CLASSES` | an open row moves between groups; also checked against ERRATA.md's own sorting ("For four of the twelve…", "For two more", "The remaining six", "(one, three and one)") |
+| | `CLASSES` | an open row moves between groups; also checked against ERRATA.md's own sorting ("For four of the eleven…", "For one more", "The remaining six", "(one, three and one)") |
 | | `SETTLED` | a settled row's "Steps since proved" names other theorems, or what they rest on moves |
 | | `UNNAMED` | another open declaration is named by no open row, or the lines naming one move; and each such must be a classical input |
 | | `CHAINS` | the shortest chain from an open step to the nearest target changes |
