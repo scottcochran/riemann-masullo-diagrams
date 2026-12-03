@@ -19,6 +19,9 @@ What is read, and from where:
 - **deps.json**: every user-written declaration of `RiemannMasullo`, `Statements` and `Main`, with its kind,
   module, line, whether it is open (its term names `sorryAx`), its `Paper:` reference, its `Gap:`, `Classical
   input:` and `Deviation:` text, its docstring's own description, and its statement and proof dependencies.
+- **tactics.json**: the tactic steps written in the Lean source, counted from the text of every `.lean` file at
+  MASULLO_COMMIT outside the build (tools/tactics/README.md), and pinned by TACTICS_SHA256. Read by
+  `read_tactics()`, for T1 and T2 only. A count is of words as written: nothing was elaborated.
 
 A closure here is what the elaborated terms reach, at the pin. It is a fact about the Lean, not about the paper.
 Standard library only.
@@ -36,6 +39,7 @@ import lib
 MASULLO_COMMIT = "92d03a684e51c46cbe466ba47d71c1f8c3b335ac"
 PAPER_SHA256 = "e039d3f6cf0a4b14f03c7edb85097752dd65c0a2fe543c76fe992be234f97bf5"
 DEPS_SHA256 = "a39ffc62dfc5c1337ca9a5172b4e518d8c211ec9217e2a5493eaaec91d59db55"
+TACTICS_SHA256 = "d08b4af70d5b3ea814d6107b79152950abe21b26c35182807b8c499dd0d06765"
 
 REPO = "mccorvie/riemann-masullo"
 URL = f"https://github.com/{REPO}"
@@ -43,6 +47,8 @@ HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 DEPS = HERE / "deps.json"
 META = ROOT / "tools" / "deps" / "meta.json"
+TACTICS = HERE / "tactics.json"
+TACTICS_META = ROOT / "tools" / "tactics" / "meta.json"
 CHECKOUT = pathlib.Path(os.environ.get("RIEMANN_MASULLO") or ROOT.parent / "riemann-masullo").resolve()
 # The files the posters read from the checkout. CI's sparse checkout holds exactly these.
 READS = ["comparator.json", "Main.lean", "ERRATA.md", "paper/README.md", "lean-toolchain", "transcription/README.md",
@@ -229,6 +235,10 @@ class Model:
         got = hashlib.sha256(DEPS.read_bytes()).hexdigest()
         if got != DEPS_SHA256:
             raise ValueError(f"DEPS_SHA256: diagrams/src/deps.json has {got[:12]}, the pin is {DEPS_SHA256[:12]}")
+        got = hashlib.sha256(TACTICS.read_bytes()).hexdigest()
+        if got != TACTICS_SHA256:
+            raise ValueError(f"TACTICS_SHA256: diagrams/src/tactics.json has {got[:12]}, the pin is "
+                             f"{TACTICS_SHA256[:12]}")
 
     def read(self, path):
         return (self.checkout / path).read_text(encoding="utf-8")
@@ -428,6 +438,34 @@ class Model:
                         nxt.append(y)
             frontier = nxt
         return []
+
+
+_TACTICS = None
+
+
+def read_tactics():
+    """diagrams/src/tactics.json, the tactic steps counted from the text of the Lean source (tools/tactics/README.md),
+    with `meta`, the record beside its tool. The file's hash is checked with the other pins; here, that it and its
+    record were read at MASULLO_COMMIT, beside the deps.json pinned, by one rule and one families file."""
+    global _TACTICS
+    if _TACTICS is None:
+        load()
+        data = json.loads(TACTICS.read_text(encoding="utf-8"))
+        meta = json.loads(TACTICS_META.read_text(encoding="utf-8"))
+        if data["commit"] != MASULLO_COMMIT or meta["masullo_commit"] != MASULLO_COMMIT:
+            raise ValueError(f"tactics.json was read at {data['commit'][:12]} (meta.json: "
+                             f"{meta['masullo_commit'][:12]}), MASULLO_COMMIT is {SHORT}: rebuild it "
+                             f"(tools/tactics/README.md)")
+        if meta["deps_sha256"] != DEPS_SHA256:
+            raise ValueError("tools/tactics/meta.json was written beside another deps.json than DEPS_SHA256: "
+                             "rebuild tactics.json (tools/tactics/README.md)")
+        if meta["tactics_sha256"] != TACTICS_SHA256:
+            raise ValueError("tools/tactics/meta.json records another tactics.json than TACTICS_SHA256")
+        if (data["rule"], data["families_sha256"]) != (meta["rule"], meta["families_sha256"]):
+            raise ValueError("tactics.json and tools/tactics/meta.json name different rules or families files")
+        data["meta"] = meta
+        _TACTICS = data
+    return _TACTICS
 
 
 _MODEL = None

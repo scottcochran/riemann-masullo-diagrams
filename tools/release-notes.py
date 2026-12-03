@@ -29,11 +29,13 @@ def main(tag, pins_path, manifest_path):
     out.append(f"| riemann-masullo, everything is read from it (`MASULLO_COMMIT`) | [{ms['commit'][:10]}]({ms['url']}) |")
     out.append(f"| The manuscript, as its `paper/README.md` states its hash (`PAPER_SHA256`) | `{pins['paper_sha256']}` |")
     out.append(f"| The dependency data, `diagrams/src/deps.json` (`DEPS_SHA256`) | `{pins['deps_sha256']}` |")
+    out.append(f"| The tactic steps, `diagrams/src/tactics.json` (`TACTICS_SHA256`) | `{pins['tactics_sha256']}` |")
     out.append(f"| riemann-masullo-diagrams | `{tag}`, [{pins['generator']['commit'][:10]}]({pins['generator']['url']}) |")
     out.append("")
     out.append(f"Regenerated with Python {pins['python']}; the generator uses the standard library only. No Lean was "
                f"built: `deps.json` was read outside the build by riemann-masullo's own `scripts/progress/Deps.lean`, "
-               f"as `tools/deps/README.md` at the tag says.")
+               f"as `tools/deps/README.md` at the tag says, and `tactics.json` was counted outside it from the "
+               f"text of the Lean source, as `tools/tactics/README.md` at the tag says.")
     out.append("")
     out.append("## The posters")
     out.append("")

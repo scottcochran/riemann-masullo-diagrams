@@ -105,7 +105,7 @@ Rules 9 and 10 read "The manuscript is not quoted" and "A cone is of the formali
   `cutting-releases`, and, since Phase 8, `linking-papers` for the links B1 draws. Since 2026.12.03 the settings
   pin it to its release tag `proof-posters-v0.5.0` (riemann-diagrams commit `3306a66270`), the plugin's first
   tagged release, by a `ref` on the marketplace's source; before then they followed riemann-diagrams' `main`,
-  and the install here was 0.4.2. 0.5.0 adds `reading-tactics`, which no poster here uses, and its tag message
+  and the install here was 0.4.2. 0.5.0 adds `reading-tactics`, which T1 and T2 use from 2026.12.03, and its tag message
   says a project on 0.4.2 has nothing to change.
 - **The same discipline:** pins, recorded expectations, CI regenerating at the pins, releases from signed tags
   that the custodian pushes, and the house style of `riemann-diagrams`' `CLAUDE.md`.
@@ -701,6 +701,47 @@ build at `92d03a6` (`tools/deps/README.md` has the artifact, its digests and the
 - **The release.** A pin move is MINOR by Phase 6's table. The fold's rule is part of where the dependency data
   comes from, which the table gives to MAJOR. Which it is, is the custodian's to say in the tag message.
 - **riemann-masullo's progress page** uses the same rule in `build.py`. Whether to report it there is Open, 5.
+
+### The tactics posters
+
+Added 2026.12.03 at the custodian's request: the two posters riemann-diagrams draws of how its proof is written
+(its F11 and F12), for riemann-masullo. They read the source text, which no other poster here does, so they need
+a derived file of their own.
+
+- **The derived file**, `diagrams/src/tactics.json`, pinned by `TACTICS_SHA256`: the words that open the tactic
+  steps of every `.lean` file at `MASULLO_COMMIT`, counted by `count-tactics.py` of the `proof-posters` plugin's
+  `reading-tactics` skill (rule 2) and sorted into families. Written outside the build by
+  `tools/tactics/build-tactics.py`; `tools/tactics/README.md` is the runbook. It holds summaries, not a row per
+  declaration. Rule 5 holds: nothing is built, and nothing is elaborated either, which every sentence about a
+  count says.
+- **The families** are the plugin's, with 30 words added in `tools/tactics/families.toml`: the tactics among the
+  words the plugin's file left unclassified at `92d03a6`, each looked up in the Lean and Mathlib the pin fixes.
+  A family is the posters' grouping, and they say so (rule 1: a poster's own words are marked as its own).
+- **T1**, how the formalisation is written: the families, each family's words, the 30 words used most, the
+  `sorry` steps, and the words no family holds.
+- **T2**, where the steps are: by directory and by file, the spread of steps per tactic block, the 24
+  declarations with the most, and the declarations the rule names against those of `deps.json`.
+- **The whole repository is counted**, vendored code and `Challenge.lean` included, and drawn apart: a count of
+  text has no closure to restrict it to. This differs from the other posters, which leave vendored code out of
+  every closure (Open, 3), and both posters say which files they count.
+
+**Done** (2026.12.03, on `tactics-posters`, not yet merged; it stands on `pin-92d03a68`). The posters are 48.
+
+- **The count.** 684 files, 22,854 declarations, 19,002 of them with a tactic block, 352,760 steps: 351,809 in
+  a family, and 951 under 105 words that no family holds. 706 of the 951 are one misreading, `lit`, in vendored
+  code. 61.7% of the steps are in the family structure (`have`, `exact`, `refine` …), and `have` alone is 23.2%.
+- **The `sorry` steps are 14**: the 7 targets restated in `Challenge.lean`, and the 7 open declarations of
+  `deps.json`, declaration for declaration. T1 fails unless both hold, and unless the token occurs nowhere else.
+  No `admit`, `native_decide` or search left in (`exact?` and the like) is written.
+- **Against `deps.json`.** The rule names 22,487 of its 22,569 declarations by the same module and name, each on
+  the same line, and has the other 82 under another name or none.
+- **Checks.** Ten changes to the file, made in memory, each stopped T1 or T2. `check-expectations.py`: 262
+  expectations under 45 names (253 under 38 before): `TOP`, `FINDINGS`, `UNCLASSIFIED`, `AREAS`, `HISTOGRAM`,
+  `LONGEST` and `JOIN` are new. The count was run twice, byte-identical. Three declarations were counted by eye
+  against the script (`tools/tactics/README.md` names them).
+- **Not checked.** No count was compared with what Lean elaborates. Most of the longest declaration's 395 steps
+  were not counted by eye. Which axioms a term uses was not read; `deps.json` holds `sorryAx` only.
+- **The release.** Two posters added: MINOR by Phase 6's table.
 
 ## Risks
 

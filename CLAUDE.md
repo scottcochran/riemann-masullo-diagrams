@@ -11,10 +11,11 @@ From `PLAN.md`, "Rules the design keeps". Read them there in full before changin
 
 1. Every node is read from the files at build time. A poster's own words are marked as its own.
 2. What is drawn is checked: each poster records what it expects as module-level literals, compared both ways.
-3. The sources are pinned (`MASULLO_COMMIT`, `PAPER_SHA256`, `DEPS_SHA256` in `diagrams/src/rm.py`). Moving one is
-   deliberate: bump, regenerate, fix what the checks report.
+3. The sources are pinned (`MASULLO_COMMIT`, `PAPER_SHA256`, `DEPS_SHA256`, `TACTICS_SHA256` in
+   `diagrams/src/rm.py`). Moving one is deliberate: bump, regenerate, fix what the checks report.
 4. The output is deterministic, and CI fails on the first byte that differs.
-5. The poster build builds no Lean. `diagrams/src/deps.json` is derived outside it (`tools/deps/README.md`).
+5. The poster build builds no Lean. `diagrams/src/deps.json` is derived outside it (`tools/deps/README.md`), and
+   so is `diagrams/src/tactics.json`, counted from the source text (`tools/tactics/README.md`).
 6. Standard library only for the posters, on Python 3.12+.
 7. The light page is the content's mean luminance (`diagrams/PAGE.md`).
 8. An erratum is drawn with its Checked value and no stronger claim, beside the quoted "No entry has been reviewed
@@ -52,15 +53,13 @@ tag and read the tag message for what a project has to do.
 
 | Skill | When |
 |---|---|
-| `proof-posters:moving-pins` | riemann-masullo moved; `MASULLO_COMMIT`, `PAPER_SHA256` or `DEPS_SHA256` fails |
+| `proof-posters:moving-pins` | riemann-masullo moved; `MASULLO_COMMIT`, `PAPER_SHA256`, `DEPS_SHA256` or `TACTICS_SHA256` fails |
 | `proof-posters:linking-papers` | B1 fails on an entry with no link record, or a record naming no entry |
 | `proof-posters:extracting-lean-deps` | `diagrams/src/deps.json` must be rebuilt (`tools/deps/README.md`) |
+| `proof-posters:reading-tactics` | `diagrams/src/tactics.json` must be counted again, after `deps.json` (`tools/tactics/README.md`); T1's `UNCLASSIFIED` fails |
 | `proof-posters:recording-expectations` | a poster is added or changes what it reads, draws or says |
 | `proof-posters:cutting-releases` | a release is due (PLAN.md, Phase 6) |
 | `proof-posters:linking-posters` | posters are linked, a link lands on nothing, or a target is not framed when opened; `check-links.py` holds `[links]` in `proof-posters.toml` |
-
-0.5.0 also holds `proof-posters:reading-tactics`, which counts the tactics a Lean proof's authors wrote. No poster
-here reads its output.
 
 `proof-posters:linking-papers` keeps `diagrams/src/papers.toml`, the links B1 draws for the manuscript's
 bibliography (`[papers]`); `tools/link-papers.py` is its batch, and keeps every `via = "hand"` entry. The papers
