@@ -31,6 +31,13 @@ they have there (Apache-2.0). The font subsets were rebuilt here, from
 the same Noto sources, with nine characters more (tools/build-fonts.py). LICENSE and LICENSE-DOCS are copied from
 it too.
 
+Also from riemann-diagrams, at its commit 3306a66 (its tag
+proof-posters-v0.5.0): diagrams/src/tactics.py is adapted from its
+diagrams/src/tactics.py (Apache-2.0), and tools/tactics/families.toml
+is the families.toml of its proof-posters plugin's reading-tactics
+skill, with 30 words added and marked. The plugin's count-tactics.py,
+which tools/tactics/build-tactics.py runs, is not copied here.
+
 The fonts in diagrams/src/fonts/, which every poster embeds, are
 subsets of Noto Sans, Noto Sans Mono and Noto Sans Math, Copyright
 2022 The Noto Project Authors, licensed under the SIL Open Font
@@ -50,6 +57,10 @@ notice as its attribution:
     between declarations, read at a pinned commit from its compiled
     library by its own scripts/progress/Deps.lean, and kept in
     diagrams/src/deps.json, a file derived from that project;
+  * the words that open the tactic steps of its Lean source, counted
+    from the text at the same commit, with the names, files and lines
+    of the declarations that hold the most, kept in
+    diagrams/src/tactics.json, a file derived from that project;
   * the text of ERRATA.md that the posters quote (items, entries,
     what is missing, how a step was settled, Checked values), and the
     targets and axioms of comparator.json.
@@ -57,7 +68,9 @@ notice as its attribution:
 Code that riemann-masullo vendors under RiemannMasullo/External/ keeps
 its own licence and notices. diagrams/src/deps.json lists its
 declarations' names and dependencies; the posters count them and draw
-none of them.
+none of them. diagrams/src/tactics.json counts the tactic words of that
+code with the rest, and T1 and T2 show those counts apart; no line of
+it is quoted.
 
 The manuscript, A. M. Masullo, The Music of the Primes (draft of
 2026-11-20), belongs to its author and is not covered by riemann-

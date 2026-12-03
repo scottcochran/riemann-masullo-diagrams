@@ -1,0 +1,11 @@
+{
+ "masullo_commit": "92d03a684e51c46cbe466ba47d71c1f8c3b335ac",
+ "deps_sha256": "a39ffc62dfc5c1337ca9a5172b4e518d8c211ec9217e2a5493eaaec91d59db55",
+ "rule": 2,
+ "script": "skills/reading-tactics/scripts/count-tactics.py of the proof-posters plugin (riemann-diagrams)",
+ "script_sha256": "d7fa6786fa3542e798fc43b4890388a1653c04dafdfc3dc3a5bb12aa2295b82a",
+ "families": "tools/tactics/families.toml",
+ "families_sha256": "6397829dd9ea30b4b358c5e5040201d90ba59ead60601e2e21cef7a6866fd7ee",
+ "files_sha256": "98038ff62c1875fe356f5bea9ff67032a47f2da67fd39c183f15cc045dc04b6d",
+ "tactics_sha256": "d08b4af70d5b3ea814d6107b79152950abe21b26c35182807b8c499dd0d06765"
+}

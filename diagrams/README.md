@@ -1,6 +1,6 @@
 # Posters of what riemann-masullo's Lean formalisation of *The Music of the Primes* rests on
 
-Forty-six generated SVG posters of
+Forty-eight generated SVG posters of
 [riemann-masullo](https://github.com/mccorvie/riemann-masullo), the Lean formalisation of A. M. Masullo's
 manuscript, at `MASULLO_COMMIT` = `92d03a6`. They have clickable links, adapt to light and dark, and are meant to
 be opened on their own and zoomed.
@@ -8,8 +8,11 @@ be opened on their own and zoomed.
 Nothing here builds the Lean. The posters read riemann-masullo's `comparator.json`, `Main.lean`, `ERRATA.md`,
 `paper/README.md` and its transcription of the manuscript, and [`src/deps.json`](src/deps.json): 22,569
 declarations and what each uses, read by riemann-masullo's own `Deps.lean` from its compiled library, outside
-this build ([tools/deps/README.md](../tools/deps/README.md)). A dependency is what the elaborated terms reach: a
-fact about the Lean, not about the paper. The errata are reported and checked by AI agents; in ERRATA.md's words,
+this build ([tools/deps/README.md](../tools/deps/README.md)). T1 and T2 read
+[`src/tactics.json`](src/tactics.json) besides: the tactic steps counted from the text of the Lean source, also
+outside this build ([tools/tactics/README.md](../tools/tactics/README.md)). A dependency is what the elaborated
+terms reach: a fact about the Lean, not about the paper. A tactic step is a word in the source text: nothing was
+elaborated to count it. The errata are reported and checked by AI agents; in ERRATA.md's words,
 "No entry has been reviewed by a specialist."
 
 ## The posters
@@ -18,9 +21,10 @@ fact about the Lean, not about the paper. The errata are reported and checked by
 - [M1](M1-floor-2026.11.25.svg) for what the seven targets rest on
 - [M2](M2-no-repair-2026.11.25.svg) for the steps with no known repair
 - [M4](M4-chapters-2026.11.25.svg) for the formalisation by chapter, and a link to every chapter poster
+- [T1](T1-tactics-2026.11.25.svg) for the tactics the formalisation is written in
 - [B1](B1-bibliography-2026.11.25.svg) for the works the manuscript cites
 
-Four families; the table below names each poster.
+Five families; the table below names each poster.
 
 - The formalisation as a whole: [M1](M1-floor-2026.11.25.svg), [M2](M2-no-repair-2026.11.25.svg),
   [M3](M3-depth-2026.11.25.svg), [M4](M4-chapters-2026.11.25.svg), [M5](M5-refuted-2026.11.25.svg)
@@ -30,6 +34,8 @@ Four families; the table below names each poster.
 - The same directories, declaration by declaration: [D1](D1-ch01-introduction-2026.11.25.svg) to
   [D14](D14-ch14-complements-2026.11.25.svg), [DA](DA-appa-algebraicnt-2026.11.25.svg) to
   [DE](DE-appe-topologicalstacks-2026.11.25.svg), [DL](DL-formathlib-2026.11.25.svg)
+- The source as written, by its tactic steps: [T1](T1-tactics-2026.11.25.svg),
+  [T2](T2-tactic-areas-2026.11.25.svg)
 - The manuscript's citations: [B1](B1-bibliography-2026.11.25.svg)
 
 [![What the seven target theorems rest on](M1-floor-2026.11.25.svg)](M1-floor-2026.11.25.svg)
@@ -43,6 +49,8 @@ Four families; the table below names each poster.
 | M5 | [The printed claims the Lean refutes](M5-refuted-2026.11.25.svg) | The 312 refutations `Printed.<name>_false`, what each rests on, the entries that name them, and their Checked values against ERRATA.md's rule for "Lean". | ERRATA.md (every entry, every column), deps.json |
 | C1 to C14, CA to CE, L1 | [Chapter 1 · `Ch01_Introduction`, item by item](C1-ch01-introduction-2026.11.25.svg) to [`ForMathlib`, file by file](L1-formathlib-2026.11.25.svg) | One module directory each, item by item: a band per module, a card per item, with the items it uses and is used by. | ERRATA.md (every entry), deps.json |
 | D1 to D14, DA to DE, DL | [Chapter 1 · `Ch01_Introduction`, declaration by declaration](D1-ch01-introduction-2026.11.25.svg) to [`ForMathlib`, declaration by declaration](DL-formathlib-2026.11.25.svg) | The same directories, declaration by declaration: every declaration of each item, with kind, file, line and state, and its `Deviation:` line quoted. | deps.json |
+| T1 | [How the formalisation is written: its tactic steps, by family and by word](T1-tactics-2026.11.25.svg) | The 352,760 tactic steps of the 684 `.lean` files, by family of move and by word; the 14 `sorry` steps against the open declarations and the targets; the words no family holds. | tactics.json, deps.json, comparator.json |
+| T2 | [Where the tactic steps are: by directory, by file and by declaration](T2-tactic-areas-2026.11.25.svg) | The same steps by directory and by file, how many steps a tactic block runs to, the 24 declarations with the most, and the declarations counted against those of deps.json. | tactics.json, deps.json |
 | B1 | [The works the manuscript cites, and where](B1-bibliography-2026.11.25.svg) | The manuscript's bibliography, entry by entry, with a link to each work and the pages that cite it, each opening the card that covers it. | transcription/README.md, transcription/chapters/ (the bibliography and every chapter), deps.json, src/papers.toml |
 
 The chapter posters are laid out by [`src/chapter.py`](src/chapter.py) and the declarations posters by
@@ -63,7 +71,11 @@ Each sentence on a poster is one of four kinds:
 - computed: a template filled at build time.
 - framing: titles, keys, "How to read it", "What this does not say".
 - an interpretation: in an amber card headed as the poster's own, and guarded by a check. M1 has one, guarded by
-  `FLOOR` and `AS_STRONG`, and M5 one, guarded by `SUMMARY` and `LEAN_UNNAMED`.
+  `FLOOR` and `AS_STRONG`, M5 one, guarded by `SUMMARY` and `LEAN_UNNAMED`, and T1 one, guarded by `FINDINGS`
+  and by comparing its `sorry` steps with deps.json's open declarations and comparator.json's targets.
+
+T1 and T2 quote nothing but words, names and numbers. A family of tactics and the sentence that describes it are
+the posters' own grouping ([`tools/tactics/families.toml`](../tools/tactics/families.toml)), shown as such.
 
 B1's entries are the bibliography's, as riemann-masullo's transcription prints them: a work's authors, title,
 venue and year, drawn as bibliographic data under rule 9 ([PLAN.md](../PLAN.md)), not the manuscript's prose,
@@ -83,6 +95,9 @@ Before any poster, `rm.load()` checks that:
 - `paper/README.md` gives `PAPER_SHA256` and no other hash;
 - `deps.json` has `DEPS_SHA256`, and it and [`tools/deps/meta.json`](../tools/deps/meta.json) were read at
   `MASULLO_COMMIT`;
+- `tactics.json` has `TACTICS_SHA256`; and, when T1 or T2 reads it, that it and
+  [`tools/tactics/meta.json`](../tools/tactics/meta.json) were read at `MASULLO_COMMIT`, beside the `deps.json`
+  pinned, by one rule and one families file;
 - `Main.lean` declares exactly the theorems comparator.json names, each closed;
 - ERRATA.md's "Where no repair is known yet" has its four columns, and the rows read agree with the file's own
   sentence counting them ("Seventeen of the twenty-eight rows…", "The eleven that are still open").
@@ -122,6 +137,13 @@ Then each poster, against its literals:
 | D*, DL | `DECLS` | a declaration appears in, leaves or moves between items, or changes its place in its file |
 | | `DEVIATING` | a declaration gains or loses its `Deviation:` line |
 | | `OUTSIDE_ITEMS` | an item's direct uses of another directory's items change |
+| T1 | `TOTALS`, `COUNTS` | the files, declarations, steps, unclassified steps or words, or `sorry` tokens change in number, or a family's steps do |
+| | `TOP` | the twelve words with the most steps change, or their order |
+| | `FINDINGS` | a step of the families trust or left-in appears, goes or moves; and the build fails outright unless every one is a `sorry`, those of `Challenge.lean` are the targets, and the others are the open declarations of deps.json |
+| | `UNCLASSIFIED` | the twelve words no family holds with the most steps change: they are read again, a tactic is added to the families file, a misreading is left |
+| T2 | `AREAS` | a directory's steps change, or a directory appears or goes |
+| | `HISTOGRAM`, `LONGEST` | the spread of steps per tactic block moves, or the three declarations with the most change |
+| | `JOIN` | the declarations the counting rule names and those of deps.json match otherwise: in both, in one only, and why |
 | B1 | `REFERENCES` | an entry of the bibliography appears, goes, or moves in the order printed |
 | | `CITED`, `UNCITED` | a work is cited on other pages or chapters, or by no bracketed key |
 | | `SP_TAGS` | the Stacks project's tags cited (`[SP, Tag 000B]`), or the pages citing one, change |
@@ -141,8 +163,10 @@ The build also fails if:
 What is not checked: a quotation cut before a character the fonts lack is marked as abridged, and its name opens
 the full text (one `Deviation:` line, which writes `⁻³ᐟ²`); the counts in [`README.md`](../README.md) and this
 file are written by hand, and no build compares them; the page grey ([`PAGE.md`](PAGE.md)) is measured, not
-enforced; and M2's grouping of a row rests on the declarations the row names in code, so a row that names its
-step only in prose is "not stated" here.
+enforced; M2's grouping of a row rests on the declarations the row names in code, so a row that names its
+step only in prose is "not stated" here; and a tactic step is counted from text by a lexical rule that misreads
+some lines ([tools/tactics/README.md](../tools/tactics/README.md)), with no count compared with what Lean
+elaborated.
 
 ## Links
 
@@ -151,7 +175,7 @@ source.
 
 | From | To |
 |---|---|
-| Every poster | the overviews, M1 to M5, by the line under the title; M4 lists every chapter poster |
+| Every poster | the overviews, M1 to M5, T1, T2 and B1, by the line under the title; M4 lists every chapter poster |
 | A Lean name in code | its declaration's line in riemann-masullo at the pin |
 | A chapter card's title | the item's first declaration at the pin |
 | A chapter card's count of declarations, and of deviations | the item's table, and its quoted `Deviation:` lines, on the declarations poster |
@@ -168,7 +192,10 @@ source.
 | "Printed claims kept" | that directory's part of M5 |
 | An open or resting item | the row of M2 that names its open declaration (or that declaration's card on M2), and M1's card of the floor where the floor is below it |
 | A declaration card on M1 or M2, a refutation on M5, a dot on M3 | the item's card on its chapter poster |
-| A directory on M4, a row of M3 or M5, the line under a title | the poster's title block, `top` |
+| A declaration on T1 or T2, and a word no family holds | its line in riemann-masullo at the pin; the word, the first declaration that has it |
+| An open declaration's `sorry` on T1 | the row of M2 that names it |
+| A declaration's item on T2 | the item's card on its chapter poster |
+| A directory on M4 or T2, a row of M3 or M5, the line under a title | the poster's title block, `top` |
 
 A card is an anchor (`i-<kind>-<number>`, from `items.anchor`); a declarations poster's blocks are `d-…` and their
 deviations `v-…`; M5's directories are `refuted-<directory>`. Every link to a poster names a target on it.
@@ -194,7 +221,7 @@ uv run python diagrams/gen-diagrams.py        # all; or: uv run python diagrams/
 [`gen-diagrams.py`](gen-diagrams.py) writes `<ID>-<slug>-<date>.svg` and [`manifest.json`](manifest.json). It
 needs only the standard library, on Python 3.12 or later: `sum()` over floats changed in 3.12, and with it the
 coordinates. The output is deterministic: unchanged inputs give unchanged bytes, so a diff in an SVG after
-regenerating means riemann-masullo or `deps.json` has moved under a poster. Any `WARNING` or `ERROR` line is a
+regenerating means riemann-masullo, `deps.json` or `tactics.json` has moved under a poster. Any `WARNING` or `ERROR` line is a
 failure, and the exit status is 1. After a change, look at the result in both themes:
 `tools/look.sh OUT_DIR diagrams/M1-*.svg` renders each poster given in light and dark with headless Chrome.
 
@@ -204,7 +231,8 @@ run whose anchors did not move needs no second run.
 
 To move the posters to a newer riemann-masullo, bump `MASULLO_COMMIT` in [`src/rm.py`](src/rm.py), and
 `PAPER_SHA256` if `paper/README.md` names another draft; rebuild `deps.json` at the new commit, outside this build
-([tools/deps/README.md](../tools/deps/README.md)), and set `DEPS_SHA256` to its hash; then regenerate, and fix
+([tools/deps/README.md](../tools/deps/README.md)), and set `DEPS_SHA256` to its hash; count `tactics.json` again
+([tools/tactics/README.md](../tools/tactics/README.md)), and set `TACTICS_SHA256`; then regenerate, and fix
 whatever the checks report by recording what the sources now say.
 
 The source is expected as a sibling checkout, `../riemann-masullo`; `RIEMANN_MASULLO` points elsewhere.
@@ -237,7 +265,9 @@ holds one release at a time.
 | [`src/paper.py`](src/paper.py) | the transcription of the manuscript: its bibliography, and where its text cites each entry |
 | [`src/d_b1_bibliography.py`](src/d_b1_bibliography.py) | B1, with its literals |
 | [`src/papers.toml`](src/papers.toml) | the link to each work of the bibliography, and how it was found, written by [`tools/link-papers.py`](../tools/link-papers.py); this repository's own data |
+| [`src/d_t1_tactics.py`](src/d_t1_tactics.py), [`src/d_t2_tactic_areas.py`](src/d_t2_tactic_areas.py) | T1 and T2, each holding its literals; [`src/tactics.py`](src/tactics.py) is what they share: the families' colours and the bars |
 | [`src/deps.json`](src/deps.json) | the derived dependency data, pinned by `DEPS_SHA256` |
+| [`src/tactics.json`](src/tactics.json) | the derived count of tactic steps, pinned by `TACTICS_SHA256` |
 | [`src/lib.py`](src/lib.py), [`src/metrics.py`](src/metrics.py), [`src/fonts/`](src/fonts/) | the drawing library, widths and fonts, from riemann-diagrams ([NOTICE](../NOTICE)) |
 | [`PAGE.md`](PAGE.md) | the light page's grey, and its measurement |
 
@@ -272,7 +302,8 @@ The fonts are under the SIL Open Font License 1.1, Copyright 2022 The Noto Proje
 * **The formalisation** [riemann-masullo](https://github.com/mccorvie/riemann-masullo) and its authors wrote the
   Lean declarations, their docstrings (`Paper:`, `Gap:`, `Classical input:` and `Deviation:` lines, and their
   descriptions), `ERRATA.md` and `comparator.json`, which the posters draw and quote, under that project's
-  Apache-2.0 licence. `src/deps.json` is derived from it, by its own `Deps.lean`. Code it vendors under
+  Apache-2.0 licence. `src/deps.json` is derived from it, by its own `Deps.lean`, and `src/tactics.json` from the
+  text of its Lean source: counts of tactic words, with the names, files and lines of declarations. Code it vendors under
   `RiemannMasullo/External/` keeps its own licence; the posters count those declarations and draw none of them.
 * **The manuscript**, A. M. Masullo, *The Music of the Primes* (draft of 2026-11-20), belongs to its author, and
   riemann-masullo's transcription of it is not covered by that project's licence. No poster copies or quotes the
@@ -281,7 +312,10 @@ The fonts are under the SIL Open Font License 1.1, Copyright 2022 The Noto Proje
   or read here.
 * **riemann-diagrams** gave the drawing library [`src/lib.py`](src/lib.py) (itself TOPAK's, Apache-2.0),
   [`src/metrics.py`](src/metrics.py), the font subsets, `tools/build-fonts.py` and `tools/measure-page.py`, at its
-  commit `f87256e`, copied and not imported.
+  commit `f87256e`, copied and not imported. T1 and T2 are laid out after its F11 and F12:
+  [`src/tactics.py`](src/tactics.py) is adapted from its `diagrams/src/tactics.py` at `3306a66`, and
+  `tools/tactics/families.toml` is its `proof-posters` plugin's families file at 0.5.0 with 30 words added.
+  The plugin's `count-tactics.py` does the counting and is not copied.
 * **The Noto fonts** every poster embeds are Copyright 2022 The Noto Project Authors, under the SIL Open Font
   License 1.1.
 

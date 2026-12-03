@@ -1,10 +1,11 @@
 # Regenerate every poster from the pinned sources and fail if the committed SVGs differ.
 #
 # The pin is read from diagrams/src/rm.py (MASULLO_COMMIT). The generator checks that the checkout is at the pin,
-# that paper/README.md gives PAPER_SHA256, that diagrams/src/deps.json has DEPS_SHA256 and was read at the pin,
-# and that every poster draws what its recorded expectations say; any WARNING or ERROR line makes it exit 1. The
-# byte comparison then says whether the committed posters are the ones these sources produce. No Lean is built:
-# deps.json is derived outside the build (tools/deps/README.md) and committed.
+# that paper/README.md gives PAPER_SHA256, that diagrams/src/deps.json has DEPS_SHA256 and diagrams/src/tactics.json
+# TACTICS_SHA256 and that both were read at the pin, and that every poster draws what its recorded expectations
+# say; any WARNING or ERROR line makes it exit 1. The byte comparison then says whether the committed posters are
+# the ones these sources produce. No Lean is built: deps.json and tactics.json are derived outside the build
+# (tools/deps/README.md, tools/tactics/README.md) and committed.
 name: posters
 
 on:

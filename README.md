@@ -40,6 +40,14 @@ https://scottcochran.github.io/riemann-masullo-diagrams/.
 - [M5, the printed claims the Lean refutes](diagrams/M5-refuted-2026.11.25.svg). All 312 refutations
   (`Printed.<name>_false`), what each rests on, and the ERRATA.md entries that name them. Each of the 249 entries
   checked "Lean" names a refutation with nothing open below it, as ERRATA.md's rule asks.
+- [T1, how the formalisation is written](diagrams/T1-tactics-2026.11.25.svg). The 352,760 tactic steps in the
+  684 `.lean` files of riemann-masullo, by the word that opens each (`have`, `rw`, `simp` …) and by twelve
+  families of moves, which are the poster's own grouping. Counted from the source text by a lexical rule: nothing
+  was elaborated. The 14 `sorry` steps are the 7 targets restated in `Challenge.lean` and the 7 open
+  declarations of `deps.json`, and the build checks that they are.
+- [T2, where the tactic steps are](diagrams/T2-tactic-areas-2026.11.25.svg). The same steps by directory and by
+  file, how many steps a tactic block runs to, and the 24 declarations with the most. 22,487 of the 22,569
+  declarations of `deps.json` are found by the counting rule under the same name and on the same line.
 - The chapter posters, one per module directory, item by item: the progress map's view of each section, pinned.
   Each module is a band and each paper item a card, with its declarations, state, deviations, errata, and the
   items it uses and is used by. 1,444 of the 1,547 cards quote, in italics, the first sentence of the Lean's own
@@ -69,10 +77,12 @@ https://scottcochran.github.io/riemann-masullo-diagrams/.
 | The manuscript | its hash, as `paper/README.md` states it; the PDF is never read | `PAPER_SHA256` |
 | riemann-masullo's transcription of it | `transcription/README.md`, which must name the PDF by `PAPER_SHA256`, and `transcription/chapters/`: the bibliography, and the bracketed citations in the text (B1, and the chapter cards' "Its pages cite") | `MASULLO_COMMIT`, `PAPER_SHA256` |
 | The links to the works | `diagrams/src/papers.toml`, this repository's, written by `tools/link-papers.py` | the file itself |
+| The tactic steps | `diagrams/src/tactics.json`: the words that open the tactic steps of every `.lean` file, counted from the text by the `proof-posters` plugin's `count-tactics.py` and sorted by `tools/tactics/families.toml`, outside the build ([tools/tactics/README.md](tools/tactics/README.md)) | `TACTICS_SHA256` |
 | The dependency data | `diagrams/src/deps.json`: 22,569 declarations, what each uses, and their `Paper:`, `Gap:`, `Classical input:` and `Deviation:` lines and docstring descriptions, read by riemann-masullo's own `Deps.lean` from its compiled library, outside the build ([tools/deps/README.md](tools/deps/README.md)) | `DEPS_SHA256` |
 
 The pins are in `diagrams/src/rm.py`. No Lean is built here. A dependency is what the elaborated terms reach: a
-fact about the Lean, not about the paper. The errata are reported and checked by AI agents. In ERRATA.md's words,
+fact about the Lean, not about the paper. A tactic step is a word in the source text, and says how a proof is
+written, not what the tactic did. The errata are reported and checked by AI agents. In ERRATA.md's words,
 "No entry has been reviewed by a specialist."
 
 The links off the pin are the four arXiv papers that ERRATA.md's own rows link, on the entries that link them,

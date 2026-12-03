@@ -1,0 +1,2768 @@
+{
+ "about": "The tactic steps written in riemann-masullo's Lean source: the words that open them, counted from the text of every .lean file by the lexical rule of the proof-posters plugin's count-tactics.py and sorted by tools/tactics/families.toml. Written by tools/tactics/build-tactics.py; the README beside it says how to rebuild it. No Lean was built and nothing was elaborated: a count is of words as written, not of what a tactic did.",
+ "commit": "92d03a684e51c46cbe466ba47d71c1f8c3b335ac",
+ "rule": 2,
+ "families_sha256": "6397829dd9ea30b4b358c5e5040201d90ba59ead60601e2e21cef7a6866fd7ee",
+ "totals": {
+  "files": 684,
+  "declarations": 22854,
+  "declarations_with_by": 19002,
+  "tactic_declarations": 19002,
+  "steps": 352760,
+  "classified": 351809,
+  "unclassified": 951,
+  "unclassified_words": 105,
+  "sorry_tokens": 14
+ },
+ "families": {
+  "structure": {
+   "say": "the skeleton of a proof: introduces, applies, splits, names an intermediate fact",
+   "steps": 217932,
+   "declarations": 17190,
+   "words": {
+    "have": {
+     "steps": 81879,
+     "declarations": 13199
+    },
+    "let": {
+     "steps": 35153,
+     "declarations": 8602
+    },
+    "exact": {
+     "steps": 31591,
+     "declarations": 13532
+    },
+    "refine": {
+     "steps": 15073,
+     "declarations": 8181
+    },
+    "obtain": {
+     "steps": 14808,
+     "declarations": 6839
+    },
+    "intro": {
+     "steps": 11972,
+     "declarations": 6625
+    },
+    "apply": {
+     "steps": 10205,
+     "declarations": 5384
+    },
+    "calc": {
+     "steps": 2875,
+     "declarations": 2063
+    },
+    "rintro": {
+     "steps": 2339,
+     "declarations": 1681
+    },
+    "ext": {
+     "steps": 1709,
+     "declarations": 1289
+    },
+    "funext": {
+     "steps": 1673,
+     "declarations": 1345
+    },
+    "constructor": {
+     "steps": 1344,
+     "declarations": 1208
+    },
+    "rcases": {
+     "steps": 1331,
+     "declarations": 1012
+    },
+    "congr": {
+     "steps": 1308,
+     "declarations": 1052
+    },
+    "set": {
+     "steps": 882,
+     "declarations": 459
+    },
+    "induction": {
+     "steps": 866,
+     "declarations": 768
+    },
+    "split_ifs": {
+     "steps": 596,
+     "declarations": 469
+    },
+    "convert": {
+     "steps": 482,
+     "declarations": 418
+    },
+    "cases": {
+     "steps": 371,
+     "declarations": 272
+    },
+    "show": {
+     "steps": 284,
+     "declarations": 193
+    },
+    "ext1": {
+     "steps": 237,
+     "declarations": 193
+    },
+    "suffices": {
+     "steps": 136,
+     "declarations": 130
+    },
+    "letI": {
+     "steps": 127,
+     "declarations": 63
+    },
+    "haveI": {
+     "steps": 112,
+     "declarations": 39
+    },
+    "generalize": {
+     "steps": 89,
+     "declarations": 66
+    },
+    "split": {
+     "steps": 81,
+     "declarations": 73
+    },
+    "right": {
+     "steps": 69,
+     "declarations": 53
+    },
+    "left": {
+     "steps": 66,
+     "declarations": 51
+    },
+    "intros": {
+     "steps": 47,
+     "declarations": 19
+    },
+    "clear": {
+     "steps": 43,
+     "declarations": 41
+    },
+    "fin_cases": {
+     "steps": 38,
+     "declarations": 31
+    },
+    "interval_cases": {
+     "steps": 26,
+     "declarations": 26
+    },
+    "replace": {
+     "steps": 19,
+     "declarations": 15
+    },
+    "clear_value": {
+     "steps": 17,
+     "declarations": 17
+    },
+    "exacts": {
+     "steps": 15,
+     "declarations": 12
+    },
+    "rename_i": {
+     "steps": 15,
+     "declarations": 11
+    },
+    "convert!": {
+     "steps": 12,
+     "declarations": 11
+    },
+    "tfae_have": {
+     "steps": 11,
+     "declarations": 3
+    },
+    "revert": {
+     "steps": 9,
+     "declarations": 8
+    },
+    "algebraize": {
+     "steps": 6,
+     "declarations": 6
+    },
+    "specialize": {
+     "steps": 4,
+     "declarations": 4
+    },
+    "use": {
+     "steps": 4,
+     "declarations": 4
+    },
+    "case": {
+     "steps": 2,
+     "declarations": 1
+    },
+    "congr!": {
+     "steps": 2,
+     "declarations": 1
+    },
+    "extract_lets": {
+     "steps": 2,
+     "declarations": 2
+    },
+    "apply_fun": {
+     "steps": 1,
+     "declarations": 1
+    },
+    "match": {
+     "steps": 1,
+     "declarations": 1
+    }
+   },
+   "never": [
+    "refine'",
+    "cases'",
+    "induction'",
+    "exists",
+    "congrm",
+    "next",
+    "convert_to",
+    "nomatch",
+    "nofun",
+    "rcongr",
+    "and_intros",
+    "injection"
+   ]
+  },
+  "rewriting": {
+   "say": "rewrites with named equations, unfolds a definition, or restates the goal",
+   "steps": 58733,
+   "declarations": 13814,
+   "words": {
+    "rw": {
+     "steps": 42650,
+     "declarations": 12807
+    },
+    "change": {
+     "steps": 12872,
+     "declarations": 6102
+    },
+    "unfold": {
+     "steps": 1338,
+     "declarations": 1151
+    },
+    "rwa": {
+     "steps": 805,
+     "declarations": 714
+    },
+    "subst": {
+     "steps": 650,
+     "declarations": 554
+    },
+    "conv_lhs": {
+     "steps": 117,
+     "declarations": 107
+    },
+    "symm": {
+     "steps": 68,
+     "declarations": 62
+    },
+    "delta": {
+     "steps": 60,
+     "declarations": 43
+    },
+    "erw": {
+     "steps": 49,
+     "declarations": 40
+    },
+    "beta_reduce": {
+     "steps": 48,
+     "declarations": 37
+    },
+    "conv_rhs": {
+     "steps": 37,
+     "declarations": 36
+    },
+    "grw": {
+     "steps": 11,
+     "declarations": 8
+    },
+    "nth_rw": {
+     "steps": 8,
+     "declarations": 7
+    },
+    "lhs": {
+     "steps": 5,
+     "declarations": 4
+    },
+    "trans": {
+     "steps": 5,
+     "declarations": 4
+    },
+    "conv": {
+     "steps": 3,
+     "declarations": 3
+    },
+    "rhs": {
+     "steps": 3,
+     "declarations": 3
+    },
+    "arg": {
+     "steps": 2,
+     "declarations": 2
+    },
+    "enter": {
+     "steps": 2,
+     "declarations": 1
+    }
+   },
+   "never": [
+    "rewrite",
+    "nth_rewrite",
+    "subst_vars"
+   ]
+  },
+  "simp": {
+   "say": "rewrites to a normal form with the simp set, or closes the goal that way",
+   "steps": 27331,
+   "declarations": 9742,
+   "words": {
+    "simp": {
+     "steps": 16156,
+     "declarations": 7424
+    },
+    "simpa": {
+     "steps": 7587,
+     "declarations": 4472
+    },
+    "dsimp": {
+     "steps": 2762,
+     "declarations": 1555
+    },
+    "simp_rw": {
+     "steps": 804,
+     "declarations": 636
+    },
+    "simp_all": {
+     "steps": 22,
+     "declarations": 21
+    }
+   },
+   "never": [
+    "norm_num1",
+    "simp_arith"
+   ]
+  },
+  "order": {
+   "say": "proves an inequality or a sign: linear and nonlinear arithmetic, positivity, monotone congruence",
+   "steps": 15332,
+   "declarations": 4134,
+   "words": {
+    "linarith": {
+     "steps": 6804,
+     "declarations": 2350
+    },
+    "positivity": {
+     "steps": 4626,
+     "declarations": 2063
+    },
+    "omega": {
+     "steps": 1628,
+     "declarations": 863
+    },
+    "nlinarith": {
+     "steps": 1362,
+     "declarations": 892
+    },
+    "gcongr": {
+     "steps": 904,
+     "declarations": 554
+    },
+    "finiteness": {
+     "steps": 7,
+     "declarations": 7
+    },
+    "bound": {
+     "steps": 1,
+     "declarations": 1
+    }
+   },
+   "never": [
+    "mono"
+   ]
+  },
+  "algebra": {
+   "say": "normalises or decides an identity in a commutative ring, a field, a group or a module",
+   "steps": 12894,
+   "declarations": 4696,
+   "words": {
+    "norm_num": {
+     "steps": 6842,
+     "declarations": 2102
+    },
+    "ring": {
+     "steps": 4318,
+     "declarations": 2636
+    },
+    "field_simp": {
+     "steps": 1076,
+     "declarations": 866
+    },
+    "linear_combination": {
+     "steps": 267,
+     "declarations": 226
+    },
+    "ring_nf": {
+     "steps": 193,
+     "declarations": 162
+    },
+    "abel": {
+     "steps": 118,
+     "declarations": 98
+    },
+    "module": {
+     "steps": 41,
+     "declarations": 39
+    },
+    "group": {
+     "steps": 28,
+     "declarations": 27
+    },
+    "noncomm_ring": {
+     "steps": 3,
+     "declarations": 3
+    },
+    "match_scalars": {
+     "steps": 2,
+     "declarations": 2
+    },
+    "ring1": {
+     "steps": 2,
+     "declarations": 2
+    },
+    "abel_nf": {
+     "steps": 1,
+     "declarations": 1
+    },
+    "compute_degree": {
+     "steps": 1,
+     "declarations": 1
+    },
+    "compute_degree!": {
+     "steps": 1,
+     "declarations": 1
+    },
+    "ring_nf!": {
+     "steps": 1,
+     "declarations": 1
+    }
+   },
+   "never": [
+    "polyrith"
+   ]
+  },
+  "logic": {
+   "say": "reshapes the goal as logic: negation, contrapositive, contradiction, cases on a proposition, choice",
+   "steps": 6714,
+   "declarations": 4089,
+   "words": {
+    "by_cases": {
+     "steps": 2586,
+     "declarations": 1876
+    },
+    "classical": {
+     "steps": 2136,
+     "declarations": 2136
+    },
+    "choose": {
+     "steps": 796,
+     "declarations": 634
+    },
+    "by_contra": {
+     "steps": 766,
+     "declarations": 658
+    },
+    "by_contra!": {
+     "steps": 221,
+     "declarations": 201
+    },
+    "push": {
+     "steps": 102,
+     "declarations": 94
+    },
+    "exfalso": {
+     "steps": 47,
+     "declarations": 38
+    },
+    "choose!": {
+     "steps": 15,
+     "declarations": 14
+    },
+    "tauto": {
+     "steps": 12,
+     "declarations": 11
+    },
+    "contrapose!": {
+     "steps": 11,
+     "declarations": 11
+    },
+    "wlog": {
+     "steps": 11,
+     "declarations": 11
+    },
+    "contradiction": {
+     "steps": 4,
+     "declarations": 4
+    },
+    "contrapose": {
+     "steps": 3,
+     "declarations": 3
+    },
+    "push_neg": {
+     "steps": 3,
+     "declarations": 3
+    },
+    "absurd": {
+     "steps": 1,
+     "declarations": 1
+    }
+   },
+   "never": []
+  },
+  "analysis": {
+   "say": "discharges a side condition of analysis (continuity, measurability, differentiability) or works with filters",
+   "steps": 3851,
+   "declarations": 2403,
+   "words": {
+    "filter_upwards": {
+     "steps": 2634,
+     "declarations": 1794
+    },
+    "fun_prop": {
+     "steps": 1214,
+     "declarations": 878
+    },
+    "borelize": {
+     "steps": 3,
+     "declarations": 3
+    }
+   },
+   "never": [
+    "continuity",
+    "measurability"
+   ]
+  },
+  "search": {
+   "say": "closes the goal by a search or a decision procedure the author does not spell out",
+   "steps": 3837,
+   "declarations": 3151,
+   "words": {
+    "rfl": {
+     "steps": 2044,
+     "declarations": 1628
+    },
+    "decide": {
+     "steps": 1358,
+     "declarations": 1229
+    },
+    "infer_instance": {
+     "steps": 310,
+     "declarations": 257
+    },
+    "ac_rfl": {
+     "steps": 78,
+     "declarations": 71
+    },
+    "trivial": {
+     "steps": 18,
+     "declarations": 16
+    },
+    "assumption": {
+     "steps": 14,
+     "declarations": 12
+    },
+    "grind": {
+     "steps": 12,
+     "declarations": 12
+    },
+    "tfae_finish": {
+     "steps": 3,
+     "declarations": 3
+    }
+   },
+   "never": [
+    "aesop"
+   ]
+  },
+  "casts": {
+   "say": "moves coercions, or lifts a goal from one number type to a larger one",
+   "steps": 3441,
+   "declarations": 2015,
+   "words": {
+    "exact_mod_cast": {
+     "steps": 2265,
+     "declarations": 1471
+    },
+    "push_cast": {
+     "steps": 1116,
+     "declarations": 806
+    },
+    "norm_cast": {
+     "steps": 48,
+     "declarations": 42
+    },
+    "lift": {
+     "steps": 12,
+     "declarations": 12
+    }
+   },
+   "never": [
+    "assumption_mod_cast",
+    "zify",
+    "qify",
+    "rify"
+   ]
+  },
+  "combinators": {
+   "say": "runs other tactics: on every goal, repeatedly, or as alternatives",
+   "steps": 1730,
+   "declarations": 1056,
+   "words": {
+    "<;>": {
+     "steps": 1291,
+     "declarations": 809
+    },
+    "with_reducible": {
+     "steps": 172,
+     "declarations": 94
+    },
+    "with_reducible_and_instances": {
+     "steps": 129,
+     "declarations": 113
+    },
+    "with_unfolding_all": {
+     "steps": 48,
+     "declarations": 20
+    },
+    "first": {
+     "steps": 34,
+     "declarations": 33
+    },
+    "all_goals": {
+     "steps": 22,
+     "declarations": 16
+    },
+    "swap": {
+     "steps": 21,
+     "declarations": 19
+    },
+    "try": {
+     "steps": 10,
+     "declarations": 10
+    },
+    "iterate": {
+     "steps": 2,
+     "declarations": 1
+    },
+    "repeat'": {
+     "steps": 1,
+     "declarations": 1
+    }
+   },
+   "never": [
+    "repeat",
+    "any_goals",
+    "focus",
+    "on_goal",
+    "pick_goal",
+    "rotate_left",
+    "rotate_right"
+   ]
+  },
+  "trust": {
+   "say": "closes a goal without a kernel-checked proof term, or by trusting the compiler",
+   "steps": 14,
+   "declarations": 14,
+   "words": {
+    "sorry": {
+     "steps": 14,
+     "declarations": 14
+    }
+   },
+   "never": [
+    "admit",
+    "native_decide"
+   ]
+  },
+  "left-in": {
+   "say": "a search or a suggestion request left in the source: it asks the editor for a proof and is normally replaced by the answer",
+   "steps": 0,
+   "declarations": 0,
+   "words": {},
+   "never": [
+    "exact?",
+    "apply?",
+    "rw?",
+    "simp?",
+    "simp_all?",
+    "aesop?",
+    "hint",
+    "show_term"
+   ]
+  }
+ },
+ "unclassified": [
+  {
+   "word": "lit",
+   "steps": 706,
+   "declarations": 20,
+   "file": "RiemannMasullo/External/ZetaLab/HardyFirstZero/Boxes.lean",
+   "line": 31
+  },
+  {
+   "word": "map_mul'",
+   "steps": 21,
+   "declarations": 21,
+   "file": "RiemannMasullo/AppA_AlgebraicNT/Sec1.lean",
+   "line": 1371
+  },
+  {
+   "word": "map_smul'",
+   "steps": 16,
+   "declarations": 16,
+   "file": "RiemannMasullo/AppC_LCTVS/Sec2a_part2_F225_F227_Printed.lean",
+   "line": 1343
+  },
+  {
+   "word": "n",
+   "steps": 12,
+   "declarations": 4,
+   "file": "RiemannMasullo/AppB_AnalyticNT/Sec7b.lean",
+   "line": 1721
+  },
+  {
+   "word": "finiteLocalEulerFactor",
+   "steps": 9,
+   "declarations": 7,
+   "file": "RiemannMasullo/Ch05_ThetaZSpaces/Sec3b.lean",
+   "line": 11026
+  },
+  {
+   "word": "map_add'",
+   "steps": 9,
+   "declarations": 9,
+   "file": "RiemannMasullo/AppA_AlgebraicNT/Sec3.lean",
+   "line": 1197
+  },
+  {
+   "word": "open",
+   "steps": 8,
+   "declarations": 7,
+   "file": "RiemannMasullo/AppA_AlgebraicNT/Sec1.lean",
+   "line": 1067
+  },
+  {
+   "word": "B",
+   "steps": 7,
+   "declarations": 2,
+   "file": "RiemannMasullo/Ch02_AdelicTheta/Sec2a.lean",
+   "line": 243
+  },
+  {
+   "word": "A",
+   "steps": 6,
+   "declarations": 4,
+   "file": "RiemannMasullo/AppB_AnalyticNT/Sec7b.lean",
+   "line": 382
+  },
+  {
+   "word": "finitePlacePrincipalValue",
+   "steps": 6,
+   "declarations": 6,
+   "file": "RiemannMasullo/Ch05_ThetaZSpaces/Sec3a.lean",
+   "line": 16088
+  },
+  {
+   "word": "heckePrimePowerLogTerm",
+   "steps": 6,
+   "declarations": 2,
+   "file": "RiemannMasullo/AppB_AnalyticNT/Sec7b.lean",
+   "line": 2923
+  },
+  {
+   "word": "ideleClassNormTwist",
+   "steps": 6,
+   "declarations": 4,
+   "file": "RiemannMasullo/AppB_AnalyticNT/Sec6.lean",
+   "line": 69
+  },
+  {
+   "word": "sAdelePrincipalValue",
+   "steps": 6,
+   "declarations": 3,
+   "file": "RiemannMasullo/Ch05_ThetaZSpaces/Sec3a.lean",
+   "line": 1937
+  },
+  {
+   "word": "f",
+   "steps": 5,
+   "declarations": 5,
+   "file": "RiemannMasullo/Ch05_ThetaZSpaces/Sec2.lean",
+   "line": 3952
+  },
+  {
+   "word": "b",
+   "steps": 4,
+   "declarations": 4,
+   "file": "RiemannMasullo/Ch02_AdelicTheta/Sec2b.lean",
+   "line": 1365
+  },
+  {
+   "word": "right_inv",
+   "steps": 4,
+   "declarations": 4,
+   "file": "RiemannMasullo/Ch05_ThetaZSpaces/Sec3b.lean",
+   "line": 8928
+  },
+  {
+   "word": "canonicalIdeleNormSection_rightInverse",
+   "steps": 3,
+   "declarations": 3,
+   "file": "RiemannMasullo/Ch07_SchauderBasesZeta/Sec4.lean",
+   "line": 980
+  },
+  {
+   "word": "h",
+   "steps": 3,
+   "declarations": 3,
+   "file": "RiemannMasullo/Ch03_IdelicZeta/Sec4.lean",
+   "line": 3612
+  },
+  {
+   "word": "isProperMap_sIdeleQuotientNorm",
+   "steps": 3,
+   "declarations": 2,
+   "file": "RiemannMasullo/Ch07_SchauderBasesZeta/Sec3a.lean",
+   "line": 2973
+  },
+  {
+   "word": "left_inv",
+   "steps": 3,
+   "declarations": 3,
+   "file": "RiemannMasullo/Ch05_ThetaZSpaces/Sec3b.lean",
+   "line": 8928
+  },
+  {
+   "word": "map_one_left",
+   "steps": 3,
+   "declarations": 3,
+   "file": "RiemannMasullo/External/TauCeti/Topology/Homotopy/Path.lean",
+   "line": 460
+  },
+  {
+   "word": "map_zero_left",
+   "steps": 3,
+   "declarations": 3,
+   "file": "RiemannMasullo/External/TauCeti/Topology/Homotopy/Path.lean",
+   "line": 460
+  },
+  {
+   "word": "p",
+   "steps": 3,
+   "declarations": 2,
+   "file": "RiemannMasullo/AppB_AnalyticNT/Sec5_Printed.lean",
+   "line": 394
+  },
+  {
+   "word": "realHeckeCharacter_parameters",
+   "steps": 3,
+   "declarations": 3,
+   "file": "RiemannMasullo/Ch07_SchauderBasesZeta/Sec1b.lean",
+   "line": 1611
+  },
+  {
+   "word": "c",
+   "steps": 2,
+   "declarations": 2,
+   "file": "RiemannMasullo/AppB_AnalyticNT/Sec7a.lean",
+   "line": 589
+  },
+  {
+   "word": "complexHeckeCharacter_parameters",
+   "steps": 2,
+   "declarations": 2,
+   "file": "RiemannMasullo/Ch07_SchauderBasesZeta/Sec1b.lean",
+   "line": 1611
+  },
+  {
+   "word": "err",
+   "steps": 2,
+   "declarations": 1,
+   "file": "RiemannMasullo/AppC_LCTVS/Sec1.lean",
+   "line": 3833
+  },
+  {
+   "word": "error",
+   "steps": 2,
+   "declarations": 1,
+   "file": "RiemannMasullo/AppB_AnalyticNT/Sec7b.lean",
+   "line": 610
+  },
+  {
+   "word": "g",
+   "steps": 2,
+   "declarations": 2,
+   "file": "RiemannMasullo/AppE_TopologicalStacks/Sec1a.lean",
+   "line": 162
+  },
+  {
+   "word": "heckeLogDerivPolynomial",
+   "steps": 2,
+   "declarations": 1,
+   "file": "RiemannMasullo/AppB_AnalyticNT/Sec7b.lean",
+   "line": 610
+  }
+ ],
+ "unclassified_rest": {
+  "words": 75,
+  "steps": 84
+ },
+ "attributes": [
+  {
+   "attribute": "expose",
+   "uses": 393
+  },
+  {
+   "attribute": "simp",
+   "uses": 243
+  },
+  {
+   "attribute": "instance",
+   "uses": 118
+  },
+  {
+   "attribute": "instance_reducible",
+   "uses": 17
+  },
+  {
+   "attribute": "grind",
+   "uses": 8
+  },
+  {
+   "attribute": "to_additive",
+   "uses": 8
+  },
+  {
+   "attribute": "fun_prop",
+   "uses": 6
+  },
+  {
+   "attribute": "gcongr",
+   "uses": 6
+  },
+  {
+   "attribute": "no_expose",
+   "uses": 3
+  },
+  {
+   "attribute": "ext",
+   "uses": 2
+  },
+  {
+   "attribute": "to_fun",
+   "uses": 2
+  },
+  {
+   "attribute": "-instance",
+   "uses": 1
+  },
+  {
+   "attribute": "continuity",
+   "uses": 1
+  }
+ ],
+ "attributes_rest": 0,
+ "areas": {
+  "AppA_AlgebraicNT": {
+   "files": 16,
+   "declarations": 787,
+   "with_by": 576,
+   "steps": 15559,
+   "unclassified": 8,
+   "families": {
+    "algebra": 207,
+    "order": 230,
+    "casts": 130,
+    "logic": 250,
+    "analysis": 67,
+    "simp": 1113,
+    "search": 196,
+    "rewriting": 3260,
+    "structure": 10055,
+    "combinators": 43
+   }
+  },
+  "AppB_AnalyticNT": {
+   "files": 19,
+   "declarations": 1288,
+   "with_by": 1130,
+   "steps": 33964,
+   "unclassified": 35,
+   "families": {
+    "algebra": 1439,
+    "order": 2719,
+    "casts": 654,
+    "logic": 568,
+    "analysis": 518,
+    "simp": 2675,
+    "search": 160,
+    "rewriting": 5608,
+    "structure": 19390,
+    "combinators": 198
+   }
+  },
+  "AppC_LCTVS": {
+   "files": 21,
+   "declarations": 1217,
+   "with_by": 961,
+   "steps": 21040,
+   "unclassified": 13,
+   "families": {
+    "algebra": 231,
+    "order": 346,
+    "casts": 47,
+    "logic": 439,
+    "analysis": 195,
+    "simp": 1642,
+    "search": 161,
+    "rewriting": 3172,
+    "structure": 14719,
+    "combinators": 75
+   }
+  },
+  "AppD_SchwartzBruhat": {
+   "files": 14,
+   "declarations": 1651,
+   "with_by": 1321,
+   "steps": 25050,
+   "unclassified": 20,
+   "families": {
+    "algebra": 255,
+    "order": 393,
+    "casts": 69,
+    "logic": 412,
+    "analysis": 125,
+    "simp": 1775,
+    "search": 244,
+    "rewriting": 3612,
+    "structure": 18064,
+    "combinators": 81
+   }
+  },
+  "AppE_TopologicalStacks": {
+   "files": 3,
+   "declarations": 47,
+   "with_by": 30,
+   "steps": 438,
+   "unclassified": 1,
+   "families": {
+    "logic": 28,
+    "simp": 40,
+    "search": 5,
+    "rewriting": 49,
+    "structure": 309,
+    "combinators": 6
+   }
+  },
+  "Ch01_Introduction": {
+   "files": 2,
+   "declarations": 485,
+   "with_by": 463,
+   "steps": 12801,
+   "unclassified": 6,
+   "families": {
+    "algebra": 677,
+    "order": 933,
+    "casts": 119,
+    "logic": 337,
+    "analysis": 274,
+    "simp": 1393,
+    "search": 79,
+    "rewriting": 1698,
+    "structure": 7200,
+    "combinators": 85
+   }
+  },
+  "Ch02_AdelicTheta": {
+   "files": 9,
+   "declarations": 645,
+   "with_by": 551,
+   "steps": 9479,
+   "unclassified": 8,
+   "families": {
+    "algebra": 90,
+    "order": 255,
+    "casts": 32,
+    "logic": 212,
+    "analysis": 45,
+    "simp": 622,
+    "search": 117,
+    "rewriting": 1428,
+    "structure": 6653,
+    "combinators": 17
+   }
+  },
+  "Ch03_IdelicZeta": {
+   "files": 11,
+   "declarations": 1135,
+   "with_by": 835,
+   "steps": 17056,
+   "unclassified": 7,
+   "families": {
+    "algebra": 510,
+    "order": 630,
+    "casts": 114,
+    "logic": 371,
+    "analysis": 206,
+    "simp": 1440,
+    "search": 176,
+    "rewriting": 3083,
+    "structure": 10419,
+    "combinators": 100
+   }
+  },
+  "Ch04_PeriodicSchauderBases": {
+   "files": 14,
+   "declarations": 697,
+   "with_by": 597,
+   "steps": 10500,
+   "unclassified": 5,
+   "families": {
+    "algebra": 174,
+    "order": 272,
+    "casts": 117,
+    "logic": 153,
+    "analysis": 65,
+    "simp": 713,
+    "search": 82,
+    "rewriting": 1616,
+    "structure": 7234,
+    "combinators": 69
+   }
+  },
+  "Ch05_ThetaZSpaces": {
+   "files": 19,
+   "declarations": 2113,
+   "with_by": 1802,
+   "steps": 33145,
+   "unclassified": 28,
+   "families": {
+    "algebra": 834,
+    "order": 1028,
+    "casts": 212,
+    "logic": 718,
+    "analysis": 242,
+    "simp": 2201,
+    "search": 309,
+    "rewriting": 5670,
+    "structure": 21678,
+    "combinators": 225
+   }
+  },
+  "Ch06_LocalGlobal": {
+   "files": 8,
+   "declarations": 542,
+   "with_by": 469,
+   "steps": 11203,
+   "unclassified": 3,
+   "families": {
+    "algebra": 221,
+    "order": 261,
+    "casts": 85,
+    "logic": 277,
+    "analysis": 66,
+    "simp": 741,
+    "search": 130,
+    "rewriting": 1999,
+    "structure": 7313,
+    "combinators": 107
+   }
+  },
+  "Ch07_SchauderBasesZeta": {
+   "files": 17,
+   "declarations": 2020,
+   "with_by": 1698,
+   "steps": 37912,
+   "unclassified": 24,
+   "families": {
+    "algebra": 1022,
+    "order": 1266,
+    "casts": 503,
+    "logic": 854,
+    "analysis": 381,
+    "simp": 2969,
+    "search": 404,
+    "rewriting": 6822,
+    "structure": 23504,
+    "combinators": 162,
+    "trust": 1
+   }
+  },
+  "Ch08_PeriodicOrbits": {
+   "files": 5,
+   "declarations": 205,
+   "with_by": 164,
+   "steps": 2851,
+   "unclassified": 2,
+   "families": {
+    "algebra": 13,
+    "order": 33,
+    "casts": 33,
+    "logic": 81,
+    "analysis": 19,
+    "simp": 118,
+    "search": 43,
+    "rewriting": 689,
+    "structure": 1818,
+    "combinators": 2
+   }
+  },
+  "Ch09_HardySobolev": {
+   "files": 9,
+   "declarations": 486,
+   "with_by": 395,
+   "steps": 8981,
+   "unclassified": 4,
+   "families": {
+    "algebra": 236,
+    "order": 396,
+    "casts": 37,
+    "logic": 128,
+    "analysis": 223,
+    "simp": 617,
+    "search": 54,
+    "rewriting": 1562,
+    "structure": 5675,
+    "combinators": 49
+   }
+  },
+  "Ch10_TraceSpectral": {
+   "files": 32,
+   "declarations": 1668,
+   "with_by": 1392,
+   "steps": 26791,
+   "unclassified": 17,
+   "families": {
+    "algebra": 828,
+    "order": 1457,
+    "casts": 193,
+    "logic": 455,
+    "analysis": 317,
+    "simp": 1986,
+    "search": 163,
+    "rewriting": 4491,
+    "structure": 16754,
+    "combinators": 125,
+    "trust": 5
+   }
+  },
+  "Ch11_ShellStructure": {
+   "files": 20,
+   "declarations": 1006,
+   "with_by": 838,
+   "steps": 14825,
+   "unclassified": 11,
+   "families": {
+    "algebra": 337,
+    "order": 453,
+    "casts": 134,
+    "logic": 260,
+    "analysis": 166,
+    "simp": 1054,
+    "search": 148,
+    "rewriting": 2898,
+    "structure": 9305,
+    "combinators": 59
+   }
+  },
+  "Ch12_TraceGeometric": {
+   "files": 19,
+   "declarations": 532,
+   "with_by": 448,
+   "steps": 9843,
+   "unclassified": 3,
+   "families": {
+    "algebra": 273,
+    "order": 318,
+    "casts": 66,
+    "logic": 192,
+    "analysis": 187,
+    "simp": 906,
+    "search": 48,
+    "rewriting": 1650,
+    "structure": 6178,
+    "combinators": 21,
+    "trust": 1
+   }
+  },
+  "Ch13_ZerosHecke": {
+   "files": 6,
+   "declarations": 117,
+   "with_by": 108,
+   "steps": 2308,
+   "unclassified": 0,
+   "families": {
+    "algebra": 126,
+    "order": 106,
+    "casts": 22,
+    "logic": 53,
+    "analysis": 11,
+    "simp": 193,
+    "search": 23,
+    "rewriting": 435,
+    "structure": 1336,
+    "combinators": 3
+   }
+  },
+  "Ch14_Complements": {
+   "files": 2,
+   "declarations": 58,
+   "with_by": 52,
+   "steps": 1018,
+   "unclassified": 4,
+   "families": {
+    "algebra": 20,
+    "order": 65,
+    "casts": 17,
+    "logic": 22,
+    "analysis": 2,
+    "simp": 51,
+    "search": 5,
+    "rewriting": 160,
+    "structure": 670,
+    "combinators": 2
+   }
+  },
+  "Challenge": {
+   "files": 1,
+   "declarations": 7,
+   "with_by": 7,
+   "steps": 7,
+   "unclassified": 0,
+   "families": {
+    "trust": 7
+   }
+  },
+  "External": {
+   "files": 152,
+   "declarations": 4282,
+   "with_by": 3594,
+   "steps": 26919,
+   "unclassified": 743,
+   "families": {
+    "algebra": 4242,
+    "order": 1727,
+    "casts": 264,
+    "logic": 283,
+    "analysis": 352,
+    "simp": 2062,
+    "search": 1095,
+    "rewriting": 4126,
+    "structure": 11889,
+    "combinators": 136
+   }
+  },
+  "ForMathlib": {
+   "files": 277,
+   "declarations": 1832,
+   "with_by": 1568,
+   "steps": 31033,
+   "unclassified": 9,
+   "families": {
+    "algebra": 1159,
+    "order": 2444,
+    "casts": 593,
+    "logic": 621,
+    "analysis": 390,
+    "simp": 3020,
+    "search": 195,
+    "rewriting": 4694,
+    "structure": 17743,
+    "combinators": 165
+   }
+  },
+  "Main": {
+   "files": 1,
+   "declarations": 7,
+   "with_by": 0,
+   "steps": 0,
+   "unclassified": 0,
+   "families": {}
+  },
+  "RiemannMasulloClassField": {
+   "files": 1,
+   "declarations": 4,
+   "with_by": 3,
+   "steps": 37,
+   "unclassified": 0,
+   "families": {
+    "rewriting": 11,
+    "structure": 26
+   }
+  },
+  "Statements": {
+   "files": 1,
+   "declarations": 6,
+   "with_by": 0,
+   "steps": 0,
+   "unclassified": 0,
+   "families": {}
+  },
+  "scripts": {
+   "files": 5,
+   "declarations": 17,
+   "with_by": 0,
+   "steps": 0,
+   "unclassified": 0,
+   "families": {}
+  }
+ },
+ "files": [
+  {
+   "file": "RiemannMasullo/Ch05_ThetaZSpaces/Sec3a.lean",
+   "files": 1,
+   "declarations": 704,
+   "with_by": 619,
+   "steps": 12307,
+   "unclassified": 16,
+   "families": {
+    "algebra": 397,
+    "order": 682,
+    "casts": 97,
+    "logic": 274,
+    "analysis": 91,
+    "simp": 793,
+    "search": 110,
+    "rewriting": 2374,
+    "structure": 7413,
+    "combinators": 60
+   }
+  },
+  {
+   "file": "RiemannMasullo/Ch01_Introduction/Sec4.lean",
+   "files": 1,
+   "declarations": 431,
+   "with_by": 420,
+   "steps": 11829,
+   "unclassified": 6,
+   "families": {
+    "algebra": 611,
+    "order": 884,
+    "casts": 103,
+    "logic": 306,
+    "analysis": 265,
+    "simp": 1324,
+    "search": 65,
+    "rewriting": 1527,
+    "structure": 6656,
+    "combinators": 82
+   }
+  },
+  {
+   "file": "RiemannMasullo/AppB_AnalyticNT/Sec4b.lean",
+   "files": 1,
+   "declarations": 406,
+   "with_by": 379,
+   "steps": 11724,
+   "unclassified": 3,
+   "families": {
+    "algebra": 498,
+    "order": 590,
+    "casts": 239,
+    "logic": 214,
+    "analysis": 144,
+    "simp": 992,
+    "search": 69,
+    "rewriting": 2019,
+    "structure": 6901,
+    "combinators": 55
+   }
+  },
+  {
+   "file": "RiemannMasullo/Ch05_ThetaZSpaces/Sec3b.lean",
+   "files": 1,
+   "declarations": 382,
+   "with_by": 342,
+   "steps": 7665,
+   "unclassified": 8,
+   "families": {
+    "algebra": 126,
+    "order": 96,
+    "casts": 31,
+    "logic": 189,
+    "analysis": 63,
+    "simp": 663,
+    "search": 73,
+    "rewriting": 1297,
+    "structure": 5057,
+    "combinators": 62
+   }
+  },
+  {
+   "file": "RiemannMasullo/Ch07_SchauderBasesZeta/Sec3b.lean",
+   "files": 1,
+   "declarations": 267,
+   "with_by": 241,
+   "steps": 6822,
+   "unclassified": 1,
+   "families": {
+    "algebra": 143,
+    "order": 170,
+    "casts": 69,
+    "logic": 171,
+    "analysis": 49,
+    "simp": 463,
+    "search": 59,
+    "rewriting": 1302,
+    "structure": 4365,
+    "combinators": 29,
+    "trust": 1
+   }
+  },
+  {
+   "file": "RiemannMasullo/Ch07_SchauderBasesZeta/Sec4.lean",
+   "files": 1,
+   "declarations": 346,
+   "with_by": 298,
+   "steps": 6800,
+   "unclassified": 4,
+   "families": {
+    "algebra": 138,
+    "order": 228,
+    "casts": 54,
+    "logic": 157,
+    "analysis": 74,
+    "simp": 508,
+    "search": 44,
+    "rewriting": 1205,
+    "structure": 4356,
+    "combinators": 32
+   }
+  },
+  {
+   "file": "RiemannMasullo/Ch10_TraceSpectral/Sec2.lean",
+   "files": 1,
+   "declarations": 354,
+   "with_by": 308,
+   "steps": 5788,
+   "unclassified": 2,
+   "families": {
+    "algebra": 156,
+    "order": 320,
+    "casts": 37,
+    "logic": 104,
+    "analysis": 60,
+    "simp": 395,
+    "search": 25,
+    "rewriting": 911,
+    "structure": 3749,
+    "combinators": 26,
+    "trust": 3
+   }
+  },
+  {
+   "file": "RiemannMasullo/AppA_AlgebraicNT/Sec3.lean",
+   "files": 1,
+   "declarations": 287,
+   "with_by": 182,
+   "steps": 5521,
+   "unclassified": 1,
+   "families": {
+    "algebra": 59,
+    "order": 43,
+    "casts": 68,
+    "logic": 76,
+    "analysis": 13,
+    "simp": 320,
+    "search": 74,
+    "rewriting": 1238,
+    "structure": 3617,
+    "combinators": 12
+   }
+  },
+  {
+   "file": "RiemannMasullo/AppD_SchwartzBruhat/Sec1c.lean",
+   "files": 1,
+   "declarations": 322,
+   "with_by": 270,
+   "steps": 5041,
+   "unclassified": 5,
+   "families": {
+    "algebra": 31,
+    "order": 30,
+    "logic": 99,
+    "analysis": 19,
+    "simp": 350,
+    "search": 52,
+    "rewriting": 747,
+    "structure": 3700,
+    "combinators": 8
+   }
+  },
+  {
+   "file": "RiemannMasullo/AppD_SchwartzBruhat/Sec1a.lean",
+   "files": 1,
+   "declarations": 221,
+   "with_by": 177,
+   "steps": 4807,
+   "unclassified": 2,
+   "families": {
+    "algebra": 43,
+    "order": 86,
+    "casts": 10,
+    "logic": 105,
+    "analysis": 39,
+    "simp": 478,
+    "search": 55,
+    "rewriting": 805,
+    "structure": 3172,
+    "combinators": 12
+   }
+  },
+  {
+   "file": "RiemannMasullo/Ch03_IdelicZeta/Sec4.lean",
+   "files": 1,
+   "declarations": 316,
+   "with_by": 230,
+   "steps": 4767,
+   "unclassified": 5,
+   "families": {
+    "algebra": 184,
+    "order": 259,
+    "casts": 34,
+    "logic": 116,
+    "analysis": 37,
+    "simp": 393,
+    "search": 47,
+    "rewriting": 753,
+    "structure": 2904,
+    "combinators": 35
+   }
+  },
+  {
+   "file": "RiemannMasullo/Ch03_IdelicZeta/Sec3b.lean",
+   "files": 1,
+   "declarations": 248,
+   "with_by": 208,
+   "steps": 4153,
+   "unclassified": 2,
+   "families": {
+    "algebra": 126,
+    "order": 120,
+    "casts": 36,
+    "logic": 83,
+    "analysis": 91,
+    "simp": 387,
+    "search": 47,
+    "rewriting": 795,
+    "structure": 2447,
+    "combinators": 19
+   }
+  },
+  {
+   "file": "RiemannMasullo/Ch06_LocalGlobal/Sec2.lean",
+   "files": 1,
+   "declarations": 172,
+   "with_by": 142,
+   "steps": 4109,
+   "unclassified": 1,
+   "families": {
+    "algebra": 32,
+    "order": 60,
+    "casts": 15,
+    "logic": 126,
+    "analysis": 19,
+    "simp": 247,
+    "search": 57,
+    "rewriting": 736,
+    "structure": 2792,
+    "combinators": 24
+   }
+  },
+  {
+   "file": "RiemannMasullo/Ch02_AdelicTheta/Sec1.lean",
+   "files": 1,
+   "declarations": 316,
+   "with_by": 268,
+   "steps": 3813,
+   "unclassified": 1,
+   "families": {
+    "algebra": 25,
+    "order": 62,
+    "casts": 6,
+    "logic": 107,
+    "analysis": 25,
+    "simp": 233,
+    "search": 60,
+    "rewriting": 508,
+    "structure": 2778,
+    "combinators": 8
+   }
+  },
+  {
+   "file": "RiemannMasullo/AppD_SchwartzBruhat/Sec1b.lean",
+   "files": 1,
+   "declarations": 262,
+   "with_by": 204,
+   "steps": 3752,
+   "unclassified": 0,
+   "families": {
+    "algebra": 11,
+    "order": 15,
+    "casts": 3,
+    "logic": 94,
+    "analysis": 9,
+    "simp": 179,
+    "search": 39,
+    "rewriting": 474,
+    "structure": 2919,
+    "combinators": 9
+   }
+  },
+  {
+   "file": "RiemannMasullo/Ch03_IdelicZeta/Sec2.lean",
+   "files": 1,
+   "declarations": 293,
+   "with_by": 186,
+   "steps": 3692,
+   "unclassified": 0,
+   "families": {
+    "algebra": 90,
+    "order": 67,
+    "casts": 20,
+    "logic": 95,
+    "analysis": 49,
+    "simp": 378,
+    "search": 44,
+    "rewriting": 720,
+    "structure": 2213,
+    "combinators": 16
+   }
+  },
+  {
+   "file": "RiemannMasullo/Ch05_ThetaZSpaces/Sec4.lean",
+   "files": 1,
+   "declarations": 201,
+   "with_by": 178,
+   "steps": 3557,
+   "unclassified": 0,
+   "families": {
+    "algebra": 147,
+    "order": 93,
+    "casts": 23,
+    "logic": 55,
+    "analysis": 38,
+    "simp": 220,
+    "search": 15,
+    "rewriting": 512,
+    "structure": 2448,
+    "combinators": 6
+   }
+  },
+  {
+   "file": "RiemannMasullo/Ch06_LocalGlobal/Sec3.lean",
+   "files": 1,
+   "declarations": 136,
+   "with_by": 131,
+   "steps": 3556,
+   "unclassified": 1,
+   "families": {
+    "algebra": 135,
+    "order": 129,
+    "casts": 50,
+    "logic": 52,
+    "analysis": 37,
+    "simp": 296,
+    "search": 28,
+    "rewriting": 612,
+    "structure": 2200,
+    "combinators": 16
+   }
+  },
+  {
+   "file": "RiemannMasullo/AppB_AnalyticNT/Sec6.lean",
+   "files": 1,
+   "declarations": 106,
+   "with_by": 97,
+   "steps": 3552,
+   "unclassified": 4,
+   "families": {
+    "algebra": 122,
+    "order": 435,
+    "casts": 58,
+    "logic": 74,
+    "analysis": 37,
+    "simp": 214,
+    "search": 19,
+    "rewriting": 632,
+    "structure": 1922,
+    "combinators": 35
+   }
+  },
+  {
+   "file": "RiemannMasullo/AppC_LCTVS/Sec2b.lean",
+   "files": 1,
+   "declarations": 152,
+   "with_by": 132,
+   "steps": 3551,
+   "unclassified": 4,
+   "families": {
+    "algebra": 15,
+    "order": 60,
+    "casts": 6,
+    "logic": 53,
+    "analysis": 35,
+    "simp": 183,
+    "search": 41,
+    "rewriting": 562,
+    "structure": 2591,
+    "combinators": 1
+   }
+  },
+  {
+   "file": "RiemannMasullo/AppB_AnalyticNT/Sec7a.lean",
+   "files": 1,
+   "declarations": 97,
+   "with_by": 92,
+   "steps": 3455,
+   "unclassified": 1,
+   "families": {
+    "algebra": 193,
+    "order": 549,
+    "casts": 73,
+    "logic": 37,
+    "analysis": 28,
+    "simp": 117,
+    "search": 6,
+    "rewriting": 575,
+    "structure": 1863,
+    "combinators": 13
+   }
+  },
+  {
+   "file": "RiemannMasullo/AppD_SchwartzBruhat/Sec1d.lean",
+   "files": 1,
+   "declarations": 300,
+   "with_by": 225,
+   "steps": 3436,
+   "unclassified": 10,
+   "families": {
+    "algebra": 55,
+    "order": 74,
+    "casts": 10,
+    "logic": 45,
+    "analysis": 14,
+    "simp": 346,
+    "search": 48,
+    "rewriting": 546,
+    "structure": 2283,
+    "combinators": 5
+   }
+  },
+  {
+   "file": "RiemannMasullo/Ch12_TraceGeometric/Sec4.lean",
+   "files": 1,
+   "declarations": 158,
+   "with_by": 144,
+   "steps": 3424,
+   "unclassified": 1,
+   "families": {
+    "algebra": 67,
+    "order": 120,
+    "casts": 20,
+    "logic": 90,
+    "analysis": 25,
+    "simp": 320,
+    "search": 25,
+    "rewriting": 612,
+    "structure": 2140,
+    "combinators": 4
+   }
+  },
+  {
+   "file": "RiemannMasullo/Ch09_HardySobolev/Sec2.lean",
+   "files": 1,
+   "declarations": 210,
+   "with_by": 169,
+   "steps": 3342,
+   "unclassified": 4,
+   "families": {
+    "algebra": 69,
+    "order": 215,
+    "casts": 25,
+    "logic": 49,
+    "analysis": 91,
+    "simp": 202,
+    "search": 28,
+    "rewriting": 552,
+    "structure": 2094,
+    "combinators": 13
+   }
+  },
+  {
+   "file": "RiemannMasullo/AppB_AnalyticNT/Sec7b.lean",
+   "files": 1,
+   "declarations": 129,
+   "with_by": 119,
+   "steps": 3335,
+   "unclassified": 26,
+   "families": {
+    "algebra": 138,
+    "order": 326,
+    "casts": 99,
+    "logic": 63,
+    "analysis": 40,
+    "simp": 194,
+    "search": 16,
+    "rewriting": 575,
+    "structure": 1826,
+    "combinators": 32
+   }
+  },
+  {
+   "file": "RiemannMasullo/Ch07_SchauderBasesZeta/Sec3a.lean",
+   "files": 1,
+   "declarations": 215,
+   "with_by": 177,
+   "steps": 3326,
+   "unclassified": 9,
+   "families": {
+    "algebra": 51,
+    "order": 117,
+    "casts": 35,
+    "logic": 104,
+    "analysis": 41,
+    "simp": 246,
+    "search": 21,
+    "rewriting": 547,
+    "structure": 2135,
+    "combinators": 20
+   }
+  },
+  {
+   "file": "RiemannMasullo/AppC_LCTVS/Sec1.lean",
+   "files": 1,
+   "declarations": 131,
+   "with_by": 99,
+   "steps": 3176,
+   "unclassified": 3,
+   "families": {
+    "algebra": 7,
+    "order": 49,
+    "casts": 2,
+    "logic": 108,
+    "analysis": 4,
+    "simp": 162,
+    "search": 25,
+    "rewriting": 487,
+    "structure": 2327,
+    "combinators": 2
+   }
+  },
+  {
+   "file": "RiemannMasullo/AppD_SchwartzBruhat/Sec3a.lean",
+   "files": 1,
+   "declarations": 194,
+   "with_by": 142,
+   "steps": 3133,
+   "unclassified": 2,
+   "families": {
+    "algebra": 69,
+    "order": 135,
+    "casts": 23,
+    "logic": 30,
+    "analysis": 21,
+    "simp": 249,
+    "search": 33,
+    "rewriting": 398,
+    "structure": 2170,
+    "combinators": 3
+   }
+  },
+  {
+   "file": "RiemannMasullo/Ch10_TraceSpectral/Sec4a.lean",
+   "files": 1,
+   "declarations": 191,
+   "with_by": 164,
+   "steps": 3114,
+   "unclassified": 2,
+   "families": {
+    "algebra": 95,
+    "order": 149,
+    "casts": 5,
+    "logic": 58,
+    "analysis": 104,
+    "simp": 263,
+    "search": 14,
+    "rewriting": 471,
+    "structure": 1905,
+    "combinators": 48
+   }
+  },
+  {
+   "file": "RiemannMasullo/Ch07_SchauderBasesZeta/Sec1b.lean",
+   "files": 1,
+   "declarations": 170,
+   "with_by": 145,
+   "steps": 3077,
+   "unclassified": 2,
+   "families": {
+    "algebra": 70,
+    "order": 138,
+    "casts": 73,
+    "logic": 85,
+    "analysis": 40,
+    "simp": 281,
+    "search": 32,
+    "rewriting": 550,
+    "structure": 1794,
+    "combinators": 12
+   }
+  }
+ ],
+ "histogram": [
+  {
+   "from": 1,
+   "declarations": 1531
+  },
+  {
+   "from": 2,
+   "declarations": 2563
+  },
+  {
+   "from": 4,
+   "declarations": 3187
+  },
+  {
+   "from": 8,
+   "declarations": 4340
+  },
+  {
+   "from": 16,
+   "declarations": 4021
+  },
+  {
+   "from": 32,
+   "declarations": 2497
+  },
+  {
+   "from": 64,
+   "declarations": 755
+  },
+  {
+   "from": 128,
+   "declarations": 99
+  },
+  {
+   "from": 256,
+   "declarations": 9
+  },
+  {
+   "from": 512,
+   "declarations": 0
+  }
+ ],
+ "longest": [
+  {
+   "declaration": "RiemannMasullo.infiniteEigendistribution_eq_zero_of_gaussian_proof",
+   "module": "RiemannMasullo.Ch03_IdelicZeta.Sec4",
+   "file": "RiemannMasullo/Ch03_IdelicZeta/Sec4.lean",
+   "line": 5349,
+   "steps": 395,
+   "families": {
+    "algebra": 26,
+    "casts": 3,
+    "combinators": 2,
+    "logic": 7,
+    "order": 18,
+    "rewriting": 74,
+    "search": 3,
+    "simp": 42,
+    "structure": 220
+   }
+  },
+  {
+   "declaration": "RiemannMasullo.sLocalOrbitalPhase_sub_false_field",
+   "module": "RiemannMasullo.Ch07_SchauderBasesZeta.Sec3a_Printed",
+   "file": "RiemannMasullo/Ch07_SchauderBasesZeta/Sec3a_Printed.lean",
+   "line": 328,
+   "steps": 366,
+   "families": {
+    "algebra": 27,
+    "casts": 3,
+    "combinators": 2,
+    "logic": 4,
+    "order": 25,
+    "rewriting": 60,
+    "search": 12,
+    "simp": 32,
+    "structure": 201
+   }
+  },
+  {
+   "declaration": "RiemannMasullo.hasSum_heckeAsymptoticResidue",
+   "module": "RiemannMasullo.AppB_AnalyticNT.Sec4b",
+   "file": "RiemannMasullo/AppB_AnalyticNT/Sec4b.lean",
+   "line": 1398,
+   "steps": 357,
+   "families": {
+    "algebra": 11,
+    "casts": 14,
+    "combinators": 2,
+    "logic": 1,
+    "order": 83,
+    "rewriting": 32,
+    "search": 2,
+    "simp": 14,
+    "structure": 198
+   }
+  },
+  {
+   "declaration": "RiemannMasullo.exists_meromorphic_mellin_of_asymptoticExpansion",
+   "module": "RiemannMasullo.AppB_AnalyticNT.Sec2",
+   "file": "RiemannMasullo/AppB_AnalyticNT/Sec2.lean",
+   "line": 1579,
+   "steps": 322,
+   "families": {
+    "algebra": 4,
+    "analysis": 8,
+    "casts": 3,
+    "logic": 7,
+    "order": 5,
+    "rewriting": 37,
+    "simp": 48,
+    "structure": 210
+   }
+  },
+  {
+   "declaration": "RiemannMasullo.exists_idele_test_re_pos",
+   "module": "RiemannMasullo.Ch06_LocalGlobal.Sec2",
+   "file": "RiemannMasullo/Ch06_LocalGlobal/Sec2.lean",
+   "line": 2289,
+   "steps": 322,
+   "families": {
+    "algebra": 3,
+    "casts": 3,
+    "logic": 13,
+    "order": 7,
+    "rewriting": 54,
+    "search": 3,
+    "simp": 24,
+    "structure": 215
+   }
+  },
+  {
+   "declaration": "RiemannMasullo.idelicExplicitFormula_finiteMatching_primePowersLocal",
+   "module": "RiemannMasullo.AppB_AnalyticNT.Sec4b",
+   "file": "RiemannMasullo/AppB_AnalyticNT/Sec4b.lean",
+   "line": 12620,
+   "steps": 299,
+   "families": {
+    "algebra": 7,
+    "casts": 14,
+    "combinators": 2,
+    "logic": 8,
+    "order": 14,
+    "rewriting": 80,
+    "search": 5,
+    "simp": 11,
+    "structure": 158
+   }
+  },
+  {
+   "declaration": "RiemannMasullo.schwartzConv_gauss_tendsto",
+   "module": "RiemannMasullo.Ch03_IdelicZeta.Sec4",
+   "file": "RiemannMasullo/Ch03_IdelicZeta/Sec4.lean",
+   "line": 4819,
+   "steps": 289,
+   "families": {
+    "algebra": 28,
+    "casts": 2,
+    "logic": 1,
+    "order": 54,
+    "rewriting": 30,
+    "simp": 27,
+    "structure": 147
+   }
+  },
+  {
+   "declaration": "RiemannMasullo.trivialMultiplier_bounds",
+   "module": "RiemannMasullo.Ch10_TraceSpectral.Sec3_HeckeMultipliers",
+   "file": "RiemannMasullo/Ch10_TraceSpectral/Sec3_HeckeMultipliers.lean",
+   "line": 1051,
+   "steps": 278,
+   "families": {
+    "algebra": 13,
+    "casts": 6,
+    "order": 92,
+    "rewriting": 37,
+    "simp": 5,
+    "structure": 125
+   }
+  },
+  {
+   "declaration": "RiemannMasullo.sLocalAbsolutePW_principalValue_singleton",
+   "module": "RiemannMasullo.Ch07_SchauderBasesZeta.Sec3b",
+   "file": "RiemannMasullo/Ch07_SchauderBasesZeta/Sec3b.lean",
+   "line": 2242,
+   "steps": 273,
+   "families": {
+    "algebra": 4,
+    "casts": 3,
+    "logic": 3,
+    "rewriting": 95,
+    "search": 8,
+    "simp": 18,
+    "structure": 141,
+    "unclassified": 1
+   }
+  },
+  {
+   "declaration": "RiemannMasullo.Baker.explicit_core_aux",
+   "module": "RiemannMasullo.ForMathlib.NumberTheory.Transcendental.Baker.Explicit",
+   "file": "RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/Explicit.lean",
+   "line": 71,
+   "steps": 255,
+   "families": {
+    "algebra": 8,
+    "casts": 6,
+    "logic": 2,
+    "order": 58,
+    "rewriting": 56,
+    "simp": 1,
+    "structure": 124
+   }
+  },
+  {
+   "declaration": "RiemannMasullo.Printed.truncatedHardySobolevConvolution_diagonal_tendsto_false",
+   "module": "RiemannMasullo.Ch09_HardySobolev.Sec3_Printed",
+   "file": "RiemannMasullo/Ch09_HardySobolev/Sec3_Printed.lean",
+   "line": 970,
+   "steps": 244,
+   "families": {
+    "algebra": 9,
+    "analysis": 16,
+    "combinators": 2,
+    "logic": 3,
+    "order": 22,
+    "rewriting": 42,
+    "search": 3,
+    "simp": 10,
+    "structure": 137
+   }
+  },
+  {
+   "declaration": "RiemannMasullo.weilFundamentalDomain_integrable_iff",
+   "module": "RiemannMasullo.AppD_SchwartzBruhat.Sec1a",
+   "file": "RiemannMasullo/AppD_SchwartzBruhat/Sec1a.lean",
+   "line": 2985,
+   "steps": 240,
+   "families": {
+    "casts": 1,
+    "rewriting": 36,
+    "search": 1,
+    "simp": 30,
+    "structure": 172
+   }
+  },
+  {
+   "declaration": "RiemannMasullo.finiteHeckeL_zeroFreeRegion_eventual",
+   "module": "RiemannMasullo.AppB_AnalyticNT.Sec6",
+   "file": "RiemannMasullo/AppB_AnalyticNT/Sec6.lean",
+   "line": 2320,
+   "steps": 239,
+   "families": {
+    "algebra": 15,
+    "casts": 1,
+    "combinators": 4,
+    "logic": 5,
+    "order": 46,
+    "rewriting": 44,
+    "simp": 3,
+    "structure": 121
+   }
+  },
+  {
+   "declaration": "RiemannMasullo.Printed.isDDoublePrimeSequence_quotient_iff_false",
+   "module": "RiemannMasullo.AppA_AlgebraicNT.Sec5a_Printed",
+   "file": "RiemannMasullo/AppA_AlgebraicNT/Sec5a_Printed.lean",
+   "line": 52,
+   "steps": 234,
+   "families": {
+    "algebra": 2,
+    "casts": 1,
+    "combinators": 7,
+    "logic": 2,
+    "order": 7,
+    "rewriting": 33,
+    "search": 7,
+    "simp": 35,
+    "structure": 140
+   }
+  },
+  {
+   "declaration": "RiemannMasullo.introTrace_finiteL_inv_horizontal_growth_heights",
+   "module": "RiemannMasullo.Ch01_Introduction.Sec4",
+   "file": "RiemannMasullo/Ch01_Introduction/Sec4.lean",
+   "line": 15425,
+   "steps": 231,
+   "families": {
+    "algebra": 15,
+    "combinators": 3,
+    "logic": 1,
+    "order": 47,
+    "rewriting": 38,
+    "structure": 127
+   }
+  },
+  {
+   "declaration": "RiemannMasullo.introTraceApprox_rat_archimedean_tendsto_atTop",
+   "module": "RiemannMasullo.Ch01_Introduction.Sec4",
+   "file": "RiemannMasullo/Ch01_Introduction/Sec4.lean",
+   "line": 1714,
+   "steps": 226,
+   "families": {
+    "algebra": 20,
+    "analysis": 4,
+    "casts": 3,
+    "combinators": 2,
+    "logic": 6,
+    "order": 19,
+    "rewriting": 27,
+    "search": 4,
+    "simp": 20,
+    "structure": 121
+   }
+  },
+  {
+   "declaration": "RiemannMasullo.isBigO_rpow_of_verticalStrip_of_le",
+   "module": "RiemannMasullo.AppB_AnalyticNT.Sec1",
+   "file": "RiemannMasullo/AppB_AnalyticNT/Sec1.lean",
+   "line": 284,
+   "steps": 225,
+   "families": {
+    "algebra": 13,
+    "analysis": 1,
+    "order": 40,
+    "rewriting": 46,
+    "simp": 4,
+    "structure": 121
+   }
+  },
+  {
+   "declaration": "RiemannMasullo.exists_subspace_ball_eq_of_localSubgroup",
+   "module": "RiemannMasullo.ForMathlib.Analysis.Normed.Module.LocalSubgroup",
+   "file": "RiemannMasullo/ForMathlib/Analysis/Normed/Module/LocalSubgroup.lean",
+   "line": 107,
+   "steps": 223,
+   "families": {
+    "algebra": 2,
+    "analysis": 1,
+    "casts": 3,
+    "logic": 7,
+    "order": 2,
+    "rewriting": 18,
+    "search": 1,
+    "simp": 30,
+    "structure": 159
+   }
+  },
+  {
+   "declaration": "RiemannMasullo.modulatedSobolev_leftTranslation",
+   "module": "RiemannMasullo.Ch09_HardySobolev.Sec1",
+   "file": "RiemannMasullo/Ch09_HardySobolev/Sec1.lean",
+   "line": 2013,
+   "steps": 212,
+   "families": {
+    "algebra": 3,
+    "analysis": 7,
+    "order": 6,
+    "rewriting": 35,
+    "search": 1,
+    "simp": 33,
+    "structure": 127
+   }
+  },
+  {
+   "declaration": "RiemannMasullo.norm_rectInterpolant_gaussian_le",
+   "module": "RiemannMasullo.ForMathlib.Analysis.Complex.RectangleInterpolation",
+   "file": "RiemannMasullo/ForMathlib/Analysis/Complex/RectangleInterpolation.lean",
+   "line": 662,
+   "steps": 210,
+   "families": {
+    "algebra": 8,
+    "combinators": 2,
+    "logic": 3,
+    "order": 52,
+    "rewriting": 32,
+    "simp": 3,
+    "structure": 110
+   }
+  },
+  {
+   "declaration": "RiemannMasullo.elementaryCyclicPrimitive",
+   "module": "RiemannMasullo.Ch04_PeriodicSchauderBases.Sec5",
+   "file": "RiemannMasullo/Ch04_PeriodicSchauderBases/Sec5.lean",
+   "line": 3935,
+   "steps": 209,
+   "families": {
+    "algebra": 3,
+    "casts": 2,
+    "combinators": 1,
+    "logic": 4,
+    "order": 23,
+    "rewriting": 26,
+    "search": 1,
+    "simp": 22,
+    "structure": 127
+   }
+  },
+  {
+   "declaration": "RiemannMasullo.uniformMultiplier_bounds",
+   "module": "RiemannMasullo.Ch10_TraceSpectral.Sec3_HeckeMultipliers",
+   "file": "RiemannMasullo/Ch10_TraceSpectral/Sec3_HeckeMultipliers.lean",
+   "line": 1349,
+   "steps": 207,
+   "families": {
+    "algebra": 3,
+    "casts": 4,
+    "order": 72,
+    "rewriting": 21,
+    "simp": 3,
+    "structure": 104
+   }
+  },
+  {
+   "declaration": "RiemannMasullo.finiteConnesWeilPrincipalValue_unitsIndicator",
+   "module": "RiemannMasullo.AppB_AnalyticNT.Sec4b",
+   "file": "RiemannMasullo/AppB_AnalyticNT/Sec4b.lean",
+   "line": 7697,
+   "steps": 206,
+   "families": {
+    "algebra": 6,
+    "casts": 9,
+    "logic": 5,
+    "rewriting": 62,
+    "simp": 14,
+    "structure": 110
+   }
+  },
+  {
+   "declaration": "RiemannMasullo.spectralStripConvolution_exists_clusterBoundaryData",
+   "module": "RiemannMasullo.Ch10_TraceSpectral.Sec3_TraceClass",
+   "file": "RiemannMasullo/Ch10_TraceSpectral/Sec3_TraceClass.lean",
+   "line": 859,
+   "steps": 206,
+   "families": {
+    "algebra": 5,
+    "casts": 5,
+    "logic": 7,
+    "order": 34,
+    "rewriting": 25,
+    "simp": 9,
+    "structure": 121
+   }
+  }
+ ],
+ "findings": [
+  {
+   "word": "sorry",
+   "family": "trust",
+   "file": "Challenge.lean",
+   "module": "Challenge",
+   "declaration": "riemannHypothesis",
+   "line": 11,
+   "steps": 1
+  },
+  {
+   "word": "sorry",
+   "family": "trust",
+   "file": "Challenge.lean",
+   "module": "Challenge",
+   "declaration": "riemannZeta_eq_zero_re",
+   "line": 13,
+   "steps": 1
+  },
+  {
+   "word": "sorry",
+   "family": "trust",
+   "file": "Challenge.lean",
+   "module": "Challenge",
+   "declaration": "LFunction_ne_zero_of_half_lt_re",
+   "line": 15,
+   "steps": 1
+  },
+  {
+   "word": "sorry",
+   "family": "trust",
+   "file": "Challenge.lean",
+   "module": "Challenge",
+   "declaration": "LFunction_eq_zero_re",
+   "line": 17,
+   "steps": 1
+  },
+  {
+   "word": "sorry",
+   "family": "trust",
+   "file": "Challenge.lean",
+   "module": "Challenge",
+   "declaration": "LFunction_eq_zero_re_of_isPrimitive",
+   "line": 19,
+   "steps": 1
+  },
+  {
+   "word": "sorry",
+   "family": "trust",
+   "file": "Challenge.lean",
+   "module": "Challenge",
+   "declaration": "dedekindZeta_zeros_re",
+   "line": 21,
+   "steps": 1
+  },
+  {
+   "word": "sorry",
+   "family": "trust",
+   "file": "Challenge.lean",
+   "module": "Challenge",
+   "declaration": "heckeLFunction_zeros_re",
+   "line": 23,
+   "steps": 1
+  },
+  {
+   "word": "sorry",
+   "family": "trust",
+   "file": "RiemannMasullo/Ch07_SchauderBasesZeta/Sec3b.lean",
+   "module": "RiemannMasullo.Ch07_SchauderBasesZeta.Sec3b",
+   "declaration": "RiemannMasullo.sLocalPWOrbital_bases_bounded_interpolation_laurent_other_prime_shift_minima",
+   "line": 5950,
+   "steps": 1
+  },
+  {
+   "word": "sorry",
+   "family": "trust",
+   "file": "RiemannMasullo/Ch10_TraceSpectral/Sec2.lean",
+   "module": "RiemannMasullo.Ch10_TraceSpectral.Sec2",
+   "declaration": "RiemannMasullo.spectralStripJet_order_and_margin_multiplicity_bounded",
+   "line": 8584,
+   "steps": 1
+  },
+  {
+   "word": "sorry",
+   "family": "trust",
+   "file": "RiemannMasullo/Ch10_TraceSpectral/Sec2.lean",
+   "module": "RiemannMasullo.Ch10_TraceSpectral.Sec2",
+   "declaration": "RiemannMasullo.spectralStripJet_multiple_zero_bounded_height_representatives",
+   "line": 8594,
+   "steps": 1
+  },
+  {
+   "word": "sorry",
+   "family": "trust",
+   "file": "RiemannMasullo/Ch10_TraceSpectral/Sec2.lean",
+   "module": "RiemannMasullo.Ch10_TraceSpectral.Sec2",
+   "declaration": "RiemannMasullo.spectralStripJet_multiple_real_zeros_finite",
+   "line": 8607,
+   "steps": 1
+  },
+  {
+   "word": "sorry",
+   "family": "trust",
+   "file": "RiemannMasullo/Ch10_TraceSpectral/Sec3.lean",
+   "module": "RiemannMasullo.Ch10_TraceSpectral.Sec3",
+   "declaration": "RiemannMasullo.spectralStripConvolution_traceCauchy_compact_block_series",
+   "line": 1827,
+   "steps": 1
+  },
+  {
+   "word": "sorry",
+   "family": "trust",
+   "file": "RiemannMasullo/Ch10_TraceSpectral/Sec4b_Isolated.lean",
+   "module": "RiemannMasullo.Ch10_TraceSpectral.Sec4b_Isolated",
+   "declaration": "RiemannMasullo.Isolated.spectralStripGeometricKernel_blocks_bddAbove",
+   "line": 949,
+   "steps": 1
+  },
+  {
+   "word": "sorry",
+   "family": "trust",
+   "file": "RiemannMasullo/Ch12_TraceGeometric/Sec5.lean",
+   "module": "RiemannMasullo.Ch12_TraceGeometric.Sec5",
+   "declaration": "RiemannMasullo.traceFormula_exteriorZeros",
+   "line": 98,
+   "steps": 1
+  }
+ ],
+ "join": {
+  "deps": 22569,
+  "counted": 22854,
+  "both": 22487,
+  "both_with_steps": 18905,
+  "same_line": true,
+  "deps_only": {
+   "abbrev": 1,
+   "def": 9,
+   "theorem": 72
+  },
+  "deps_only_found": {
+   "same_line": 79,
+   "next_line": 3,
+   "nowhere": []
+  },
+  "counted_only": {
+   "not_read": {
+    "Challenge": 7,
+    "RiemannMasulloClassField": 4,
+    "scripts": 17
+   },
+   "no_name": 268,
+   "dot": 42,
+   "other": [
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.OneVariableFactorization.dm_real_assembled",
+     2679
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.OneVariableFactorization.exists_bound_of_continuous_of_outer",
+     2501
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.OneVariableFactorization.exists_bound_theta_mul",
+     2565
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.OneVariableFactorization.exists_cutoff",
+     2515
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.OneVariableFactorization.hasCompactSupport_of_outer",
+     2561
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.OneVariableFactorization.isOpen_abs_lt",
+     2497
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.OneVariableFactorization.isOpen_lt_abs",
+     2499
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.OneVariableFactorization.iteratedDeriv_eq_zero_of_eqOn_const",
+     2488
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.OneVariableFactorization.iteratedDeriv_eq_zero_of_eqOn_zero",
+     2478
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.OneVariableFactorization.lamOf",
+     2557
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.OneVariableFactorization.tendsto_integral_cutoff_ker_mul_recursion",
+     2580
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.OneVariableFactorization.theta_eq_zero_of_outer",
+     2552
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.OneVariableFactorization.uOf_lamOf",
+     2559
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.Operators.contDiff_deriv_of_smooth",
+     2378
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.Operators.deriv_deriv_opSum",
+     2309
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.Operators.deriv_sum_smul_iteratedDeriv",
+     2296
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.Operators.differentiable_iteratedDeriv_of_smooth",
+     2293
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.Operators.hasCompactSupport_iteratedDeriv_of_cs",
+     2385
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.Operators.hasCompactSupport_ofReal_comp",
+     2371
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.Operators.hasDerivAt_ofReal_comp_of_smooth",
+     2380
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.Operators.integral_ofReal_mul_deriv_eq_neg",
+     2395
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.Operators.integral_ofReal_mul_iteratedDeriv_eq",
+     2415
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.Operators.integral_ofReal_mul_recursion_eq",
+     2431
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.Operators.natCast_lt_coe_top",
+     2280
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.Operators.opSum",
+     2287
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.Operators.opSum_of_recursion",
+     2315
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.Operators.opSum_of_recursion_complex",
+     2354
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.OneVariableFactorization.Operators.opSum_of_recursion_real",
+     2359
+    ],
+    [
+     "RiemannMasullo.External.FermatDixmierMalliavin.OneVariable",
+     "DixmierMalliavin.OneVariableFactorization.exists_contDiff_tendsto_integral_mul",
+     2710
+    ]
+   ]
+  }
+ }
+}
