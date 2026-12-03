@@ -33,9 +33,9 @@ import subprocess
 
 import lib
 
-MASULLO_COMMIT = "72a10ffc48c00276d45acb98b24a10816b253c54"
+MASULLO_COMMIT = "92d03a684e51c46cbe466ba47d71c1f8c3b335ac"
 PAPER_SHA256 = "e039d3f6cf0a4b14f03c7edb85097752dd65c0a2fe543c76fe992be234f97bf5"
-DEPS_SHA256 = "1b9e9843ac495f3ca2d80fae937f49774a60819268d83f895e0978966b188fa4"
+DEPS_SHA256 = "a39ffc62dfc5c1337ca9a5172b4e518d8c211ec9217e2a5493eaaec91d59db55"
 
 REPO = "mccorvie/riemann-masullo"
 URL = f"https://github.com/{REPO}"

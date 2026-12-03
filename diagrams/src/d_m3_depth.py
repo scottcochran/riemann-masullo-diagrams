@@ -21,18 +21,18 @@ ID = "M3"
 SLUG = "depth"
 
 # What the build expects the sources to say at MASULLO_COMMIT.
-N_ITEMS = 1251
+N_ITEMS = 1253
 # depth below the targets -> items; None: no declaration of the item is below a target
 EXPECTED_DEPTHS = {1: 1,
  2: 2,
  3: 14,
- 4: 34,
+ 4: 33,
  5: 14,
  6: 7,
  7: 7,
- 8: 16,
+ 8: 17,
  9: 19,
- 10: 7,
+ 10: 6,
  11: 2,
  12: 4,
  13: 11,
@@ -40,16 +40,17 @@ EXPECTED_DEPTHS = {1: 1,
  15: 6,
  19: 1,
  20: 10,
- 21: 7,
+ 21: 6,
  22: 5,
- 23: 7,
- 24: 2,
- None: 1063}
+ 23: 6,
+ 24: 1,
+ 25: 1,
+ None: 1068}
 # state -> items
-COUNTS = {'open': 7, 'rests': 37, 'proved': 1207}
+COUNTS = {'open': 5, 'rests': 22, 'proved': 1226}
 # chapter of the item's number -> (items, of them below a target)
 CHAPTERS = {'1': (9, 1),
- '2': (58, 11),
+ '2': (58, 10),
  '3': (88, 29),
  '4': (90, 0),
  '5': (76, 0),
@@ -57,19 +58,19 @@ CHAPTERS = {'1': (9, 1),
  '7': (83, 0),
  '8': (11, 0),
  '9': (47, 0),
- '10': (81, 0),
+ '10': (83, 0),
  '11': (49, 0),
  '12': (44, 1),
  '13': (3, 0),
  '14': (2, 0),
  'A': (121, 44),
  'B': (116, 0),
- 'C': (191, 46),
+ 'C': (191, 44),
  'D': (144, 55),
  'E': (10, 0),
  'none': (1, 0)}
 # Checked value -> (entries placed on an item, items they are on); and the entries placed on no item
-ERRATA = {'Lean': (82, 101), 'reviewed': (613, 407), 'integrator': (1, 5), 'reported': (0, 0)}
+ERRATA = {'Lean': (247, 241), 'reviewed': (455, 347), 'integrator': (0, 0), 'reported': (0, 0)}
 UNPLACED = 53
 
 W = 2000

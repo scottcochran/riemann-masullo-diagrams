@@ -8,9 +8,7 @@ CHAPTER = "Ch01_Introduction"
 
 ITEMS = {'Sec4.lean': ['text:1.4.1', 'text:1.4.2', 'section:1.4.3', 'text:1.4.3', 'text:1.4.5', 'text:1.4.6', 'text:1.4.7'],
  'Sec4_Printed.lean': ['text:1.4', 'text:1.4.4']}
-EXPECTED = [('text:1.4', 'text:1.4.5'),
- ('text:1.4', 'text:1.4.7'),
- ('text:1.4.1', 'text:1.4.5'),
+EXPECTED = [('text:1.4.1', 'text:1.4.5'),
  ('text:1.4.2', 'text:1.4.5'),
  ('text:1.4.2', 'text:1.4.6'),
  ('text:1.4.3', 'section:1.4.3'),
@@ -25,7 +23,7 @@ OUTSIDE = {'text:1.4.1': {'Ch02_AdelicTheta': 1,
                 'Ch06_LocalGlobal': 1,
                 'Ch10_TraceSpectral': 2,
                 'Ch12_TraceGeometric': 1,
-                'AppA_AlgebraicNT': 8,
+                'AppA_AlgebraicNT': 7,
                 'AppB_AnalyticNT': 6,
                 'AppD_SchwartzBruhat': 5,
                 'ForMathlib': 2},
@@ -44,7 +42,7 @@ OUTSIDE = {'text:1.4.1': {'Ch02_AdelicTheta': 1,
                 'Ch10_TraceSpectral': 1,
                 'Ch12_TraceGeometric': 1,
                 'AppA_AlgebraicNT': 10,
-                'AppB_AnalyticNT': 14,
+                'AppB_AnalyticNT': 13,
                 'AppD_SchwartzBruhat': 2,
                 'ForMathlib': 7},
  'text:1.4.5': {'Ch03_IdelicZeta': 13,
@@ -90,12 +88,13 @@ DEVIATIONS = {'text:1.4.1': (5, 77),
  'text:1.4.5': (6, 76),
  'text:1.4.7': (6, 15),
  'text:1.4.4': (1, 7)}
-ERRATA = {'text:1.4.1': {'reviewed': ['F250', 'F251', 'F252', 'F253', 'F254', 'I374']},
- 'text:1.4.3': {'reviewed': ['F255', 'I374', 'I378', 'R2']},
- 'text:1.4.5': {'reviewed': ['F256', 'I376']},
+ERRATA = {'text:1.4.1': {'Lean': ['F250', 'F251', 'F252', 'F253', 'F254'], 'reviewed': ['I374']},
+ 'text:1.4.3': {'Lean': ['F255', 'F278'], 'reviewed': ['I374', 'I378']},
+ 'text:1.4.5': {'Lean': ['F256'], 'reviewed': ['I376']},
  'text:1.4.6': {'reviewed': ['F257', 'I354', 'I377', 'I403']},
- 'text:1.4': {'reviewed': ['F249', 'I353']},
- 'text:1.4.4': {'reviewed': ['F253', 'I375']}}
+ 'text:1.4.7': {'reviewed': ['I433']},
+ 'text:1.4': {'Lean': ['F249'], 'reviewed': ['I353']},
+ 'text:1.4.4': {'Lean': ['F253', 'F279'], 'reviewed': ['I375']}}
 
 # item -> the URL of each paper its entries' ERRATA.md rows link -> the entries that link it
 ERRATA_PAPERS = {}

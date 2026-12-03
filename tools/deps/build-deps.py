@@ -17,12 +17,22 @@ Two steps:
    DATA_DIR/deps-raw.ndjson (about 30 MB; kept outside the repository).
 2. **Fold.** The constants are folded into the declarations a person wrote, by the rule of riemann-masullo's
    `scripts/progress/build.py` (`Library._find_user_declarations`, `_owners`, `_closure`, `_dependencies`),
-   ported here: a constant is user-written when a declaration keyword stands between the start of its range and
-   its name in the source file; every other constant (a `_proof_n`, a matcher, a projection, an anonymous
-   instance) is owned by the nearest user declaration whose name is a prefix of its own, and edges are followed
-   through what is owned or owned by no one. A declaration is open when its own term or the term of a constant
-   it owns names `sorryAx` (build.py's `sorry_term`; build.py prefers the build's `declaration uses sorry`
-   warnings, which a build cache does not carry, and cross-checks them against this).
+   ported here with one difference, below: a constant is user-written when a declaration keyword stands between
+   the start of its range and its name in the source file; every other constant (a `_proof_n`, a matcher, a
+   projection, an anonymous instance) is owned by the nearest user declaration whose name is a prefix of its
+   own. A declaration is open when its own term or the term of a constant it owns names `sorryAx` (build.py's
+   `sorry_term`; build.py prefers the build's `declaration uses sorry` warnings, which a build cache does not
+   carry, and cross-checks them against this).
+
+   **Where this leaves build.py's rule.** An edge is followed through every constant no person wrote, to the
+   user declarations its own type and body name. build.py's `_closure` stops at a constant another declaration
+   owns and records a use of the owner. Lean shares auxiliary constants between declarations: a definition can
+   name `X._proof_2` without naming `X`, and then rests on what `X._proof_2` names, not on everything `X` does.
+   At `92d03a6`, build.py's rule put an open declaration below 19 declarations whose terms reach none, among
+   them `Printed.orbitalTracesOnPaleyWienerLevels_false`, for which Lean's `#print axioms` shows no `sorryAx`.
+   Here an owned constant counts as a use of its owner only when its own term names `sorryAx`: the owner is
+   then the open declaration. `check_reach` compares the result with the constants' own closure, for every
+   declaration, and the tool stops on a difference.
 
 The derived file holds, for every user declaration in name order: its name, kind, module, line, whether it is
 open, its `Paper:` reference as printed, its `Gap:`, `Classical input:` and `Deviation:` text (each read from a
@@ -160,11 +170,13 @@ def fold(checkout, rows):
             if r is None:
                 continue
             own = owner.get(c)
-            if own is not None and own != me:
-                found.add(own)
-                continue
-            if r.get("s") and own is None:
-                hidden = True
+            if r.get("s"):
+                if own is None:
+                    hidden = True
+                elif own != me:           # an open constant another declaration owns: that declaration is open
+                    found.add(own)
+            # Not build.py's rule: a constant another declaration owns (a shared `_proof_n`, a matcher) is followed
+            # to what it names itself, and is not a use of its owner (the module docstring says why).
             todo.extend(r.get("t", []))
             todo.extend(r.get("v", []))
         return found, hidden
@@ -208,7 +220,41 @@ def fold(checkout, rows):
         out.append(e)
     if hidden_any:
         die(f"a sorryAx in a constant no declaration owns, below {hidden_any[:5]}: the fold would lose it")
+    check_reach(rows, out, aux_of)
     return out
+
+
+def check_reach(rows, decls, aux_of):
+    """The fold against the constants themselves, for every declaration: a declaration is open or has an open
+    declaration below it in the folded graph exactly when its constant, or one it owns, reaches a constant whose
+    term names `sorryAx` through the types and bodies of the export. Stops on a difference, naming the first few."""
+    users = collections.defaultdict(list)             # constant -> the constants that name it
+    for name, r in rows.items():
+        for c in r.get("t", []) + r.get("v", []):
+            users[c].append(name)
+    reach = {n for n, r in rows.items() if r.get("s")}
+    todo = list(reach)
+    while todo:
+        for u in users.get(todo.pop(), []):
+            if u not in reach:
+                reach.add(u)
+                todo.append(u)
+    used_by = collections.defaultdict(list)           # declaration -> the declarations that use it directly
+    for i, d in enumerate(decls):
+        for j in d["stmt"] + d["proof"]:
+            used_by[j].append(i)
+    folded = {i for i, d in enumerate(decls) if d.get("open")}
+    todo = list(folded)
+    while todo:
+        for u in used_by.get(todo.pop(), []):
+            if u not in folded:
+                folded.add(u)
+                todo.append(u)
+    wrong = [d["n"] for i, d in enumerate(decls)
+             if (i in folded) != any(c in reach for c in [d["n"]] + aux_of.get(d["n"], []))]
+    if wrong:
+        die(f"the fold and the constants disagree on whether something open is reached, for {len(wrong)} "
+            f"declarations: {wrong[:5]}")
 
 
 def main():

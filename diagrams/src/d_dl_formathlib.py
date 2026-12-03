@@ -267,6 +267,43 @@ DECLS = {'file:RiemannMasullo/ForMathlib/Algebra/Module/ZLattice/Quotient.lean':
                                                                             'private '
                                                                             'RiemannMasullo.integral_zpow_deriv',
                                                                             'RiemannMasullo.rectangleIntegral_sub_zpow_of_ne'],
+ 'file:RiemannMasullo/ForMathlib/Analysis/Complex/RectangleInterpolation.lean': ['RiemannMasullo.differentiableOn_intervalIntegral_of_continuousOn',
+                                                                                 'RiemannMasullo.dslope_eq_intervalIntegral_deriv',
+                                                                                 'RiemannMasullo.continuous_dslope_uncurry',
+                                                                                 'RiemannMasullo.differentiable_dslope_of_differentiable',
+                                                                                 'RiemannMasullo.norm_dslope_le_of_norm_deriv_le',
+                                                                                 'RiemannMasullo.rectBoundary',
+                                                                                 'RiemannMasullo.isClosed_rectBoundary',
+                                                                                 'RiemannMasullo.mem_rectBoundary_iff',
+                                                                                 'RiemannMasullo.mem_rectBoundary_horizontal',
+                                                                                 'RiemannMasullo.mem_rectBoundary_vertical',
+                                                                                 'RiemannMasullo.reProdIm_diff_subset_rectBoundary',
+                                                                                 'RiemannMasullo.rectangleIntegral_mk',
+                                                                                 'RiemannMasullo.rectangleIntegral_congr_of_eqOn_rectBoundary',
+                                                                                 'RiemannMasullo.norm_rectangleIntegral_le',
+                                                                                 'RiemannMasullo.rectangleIntegral_sub_const_mul',
+                                                                                 'RiemannMasullo.rectangleIntegral_eq_zero_of_differentiable',
+                                                                                 'RiemannMasullo.rectangleIntegral_sub_inv_of_notMem',
+                                                                                 'RiemannMasullo.rectangleIntegral_div_sub',
+                                                                                 'RiemannMasullo.rectInterpolant',
+                                                                                 'RiemannMasullo.rectCauchyRemainder',
+                                                                                 'RiemannMasullo.differentiable_rectInterpolant',
+                                                                                 'RiemannMasullo.differentiableOn_rectCauchyRemainder',
+                                                                                 'RiemannMasullo.rectInterpolant_eq_of_notMem',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.iteratedDeriv_rectInterpolant_aux',
+                                                                                 'RiemannMasullo.iteratedDeriv_rectInterpolant_of_mem',
+                                                                                 'RiemannMasullo.iteratedDeriv_rectInterpolant_of_notMem',
+                                                                                 'RiemannMasullo.norm_rectInterpolant_le',
+                                                                                 'RiemannMasullo.norm_rectCauchyRemainder_le',
+                                                                                 'RiemannMasullo.norm_cexp_sub_mul_I_sq',
+                                                                                 'RiemannMasullo.one_add_abs_pow_mul_exp_neg_sq_le',
+                                                                                 'RiemannMasullo.norm_deriv_le_of_strip_growth',
+                                                                                 'RiemannMasullo.rectInterpolantGaussianConstant',
+                                                                                 'RiemannMasullo.rectInterpolantGaussianConstant_eq',
+                                                                                 'RiemannMasullo.rectInterpolantGaussianConstant_nonneg',
+                                                                                 'RiemannMasullo.rectInterpolantGaussianConstant_pos',
+                                                                                 'RiemannMasullo.norm_rectInterpolant_gaussian_le'],
  'file:RiemannMasullo/ForMathlib/Analysis/Complex/StripMultiplier.lean': ['RiemannMasullo.integral_energy_le_of_diagonal',
                                                                           'RiemannMasullo.re_sq_sub_sq',
                                                                           'RiemannMasullo.re_sq_sub_sq_pos',
@@ -309,6 +346,44 @@ DECLS = {'file:RiemannMasullo/ForMathlib/Algebra/Module/ZLattice/Quotient.lean':
                                                                                  'RiemannMasullo.hasDerivAt_verticalCauchyIntegral',
                                                                                  'RiemannMasullo.verticalCauchy_lpBound'],
  'file:RiemannMasullo/ForMathlib/Analysis/Distribution/ContDiffMapSupportedIn.lean': ['RiemannMasullo.supportedToSchwartzCLM'],
+ 'file:RiemannMasullo/ForMathlib/Analysis/Distribution/DixmierMalliavin.lean': ['private '
+                                                                                'RiemannMasullo.dixmierMalliavin_real_log',
+                                                                                'private '
+                                                                                'RiemannMasullo.dixmierMalliavin_real_term',
+                                                                                'RiemannMasullo.dixmierMalliavin_real_two_terms',
+                                                                                'RiemannMasullo.dixmierMalliavin_real',
+                                                                                'private '
+                                                                                'RiemannMasullo.dixmierMalliavin_pi_log',
+                                                                                'RiemannMasullo.dixmierMalliavin_pi_direction',
+                                                                                'private '
+                                                                                'RiemannMasullo.dmCoordMeasure',
+                                                                                'private '
+                                                                                'RiemannMasullo.dmCoordMeasure_sigmaFinite',
+                                                                                'private '
+                                                                                'RiemannMasullo.dmCoordMeasure_finiteOnCompacts',
+                                                                                'private '
+                                                                                'RiemannMasullo.dmCoordMeasure_probability',
+                                                                                'private '
+                                                                                'RiemannMasullo.dmCoordMeasure_ae_zero',
+                                                                                'private '
+                                                                                'RiemannMasullo.dmCoordMeasure_map_update',
+                                                                                'private '
+                                                                                'RiemannMasullo.dmCoordMeasure_integral_step',
+                                                                                'private '
+                                                                                'RiemannMasullo.dmCoordMeasure_kernel',
+                                                                                'private '
+                                                                                'RiemannMasullo.dixmierMalliavin_pi_action_partial',
+                                                                                'RiemannMasullo.dixmierMalliavin_pi_action',
+                                                                                'RiemannMasullo.dixmierMalliavin_pi',
+                                                                                'RiemannMasullo.dixmierMalliavin_action',
+                                                                                'RiemannMasullo.integral_comp_neg_of_isAddHaarMeasure',
+                                                                                'private '
+                                                                                'RiemannMasullo.dixmierMalliavin_arg_div',
+                                                                                'private '
+                                                                                'RiemannMasullo.dixmierMalliavin_arg_exp',
+                                                                                'RiemannMasullo.dixmierMalliavin_periodic_direction',
+                                                                                'RiemannMasullo.contDiff_tsum_translates',
+                                                                                'RiemannMasullo.integral_eq_integral_of_tsum_int_translates'],
  'file:RiemannMasullo/ForMathlib/Analysis/Distribution/SchwartzJetClosure.lean': ['private '
                                                                                   'RiemannMasullo.lineProfile_bounded_chain',
                                                                                   'private '
@@ -649,6 +724,20 @@ DECLS = {'file:RiemannMasullo/ForMathlib/Algebra/Module/ZLattice/Quotient.lean':
                                                                       'RiemannMasullo.intervalExtension_real',
                                                                       'private RiemannMasullo.memLp_dilate',
                                                                       'RiemannMasullo.paleyWiener_interval'],
+ 'file:RiemannMasullo/ForMathlib/Analysis/Fourier/PaleyWienerStrip.lean': ['private '
+                                                                           'RiemannMasullo.exists_laplaceKernel_of_strip_bound_integrable',
+                                                                           'private '
+                                                                           'RiemannMasullo.exists_laplaceKernel_of_strip_bound_shift',
+                                                                           'RiemannMasullo.integrable_abs_pow_mul_exp_neg_mul_abs',
+                                                                           'RiemannMasullo.integrable_one_add_abs_rpow_mul_exp_neg_mul_abs',
+                                                                           'private '
+                                                                           'RiemannMasullo.exists_laplaceKernel_of_strip_bound_kernel',
+                                                                           'private '
+                                                                           'RiemannMasullo.exists_laplaceKernel_of_strip_bound_laplace',
+                                                                           'RiemannMasullo.iteratedDeriv_bilateralLaplace',
+                                                                           'private '
+                                                                           'RiemannMasullo.exists_laplaceKernel_of_strip_bound_memLp',
+                                                                           'RiemannMasullo.exists_laplaceKernel_of_strip_bound'],
  'file:RiemannMasullo/ForMathlib/Analysis/Fourier/PoissonSummation.lean': ['RiemannMasullo.schwartz_contDiff_periodization',
                                                                            'RiemannMasullo.summable_norm_fourier_int_of_isBigO',
                                                                            'RiemannMasullo.integral_periodization_mul_exp_int',
@@ -962,6 +1051,14 @@ DECLS = {'file:RiemannMasullo/ForMathlib/Algebra/Module/ZLattice/Quotient.lean':
  'file:RiemannMasullo/ForMathlib/Analysis/SpecialFunctions/Gamma/Bounds.lean': ['RiemannMasullo.norm_Gamma_le_real_Gamma',
                                                                                 'RiemannMasullo.exists_norm_inv_Gamma_le_exp_mul_abs_im',
                                                                                 'RiemannMasullo.inv_Gammaℝ_add_isBigO_exp'],
+ 'file:RiemannMasullo/ForMathlib/Analysis/SpecialFunctions/Gamma/Deligne.lean': ['RiemannMasullo.inv_Gammaℝ_eq_inv_Gammaℝ_add_two_mul',
+                                                                                 'RiemannMasullo.inv_Gammaℂ_eq_inv_Gammaℂ_add_one_mul',
+                                                                                 'RiemannMasullo.inv_Gammaℝ_eq_inv_Gammaℝ_add_mul_prod',
+                                                                                 'RiemannMasullo.inv_Gammaℂ_eq_inv_Gammaℂ_add_mul_prod',
+                                                                                 'RiemannMasullo.norm_prod_add_mul_div_two_pi_le',
+                                                                                 'RiemannMasullo.pow_le_norm_prod_add_mul_div_two_pi',
+                                                                                 'RiemannMasullo.norm_div_pow_le_norm_prod_add_mul_div_two_pi',
+                                                                                 'RiemannMasullo.pow_le_norm_prod_add_mul_div_two_pi_of_im'],
  'file:RiemannMasullo/ForMathlib/Analysis/SpecialFunctions/Gamma/Digamma.lean': ['private '
                                                                                  'RiemannMasullo.digammaKernel',
                                                                                  'private '
@@ -1046,6 +1143,134 @@ DECLS = {'file:RiemannMasullo/ForMathlib/Algebra/Module/ZLattice/Quotient.lean':
                                                                                'RiemannMasullo.existsUnique_complexUnits_quasiCharacter_parameters',
                                                                                'RiemannMasullo.existsUnique_complexUnits_character_parameters'],
  'file:RiemannMasullo/ForMathlib/Analysis/SpecialFunctions/Pow/Integral.lean': ['RiemannMasullo.lintegral_ennreal_rpow_eq_lintegral_meas_lt_mul'],
+ 'file:RiemannMasullo/ForMathlib/Analysis/SpecialFunctions/Pow/SeparatedTaylor.lean': ['RiemannMasullo.TranslationWeight.polynomialWeight',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.logSlope',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.cellPolynomial',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.cellTaylor',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.cellDefect',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.bracket',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.invRoot',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.bpos',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.bracket_pos',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.ppos',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.cpos',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.polynomialWeight_hasDerivAt',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.bracket_sq',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.abs_le_square',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.bracket_compare',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.slope_bound',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.slope_diff_bound',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.nearby_quadratic',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.nearby_power',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.cell_as_power',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.inv_root_bound',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.cell_hasDerivAt',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.cellTaylor_hasDerivAt',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.change_on_window',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.continuous_p',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.Controls',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.controls_uniform',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.leftCoeff',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.rightCoeff',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.leftMaskAt',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.rightMaskAt',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.coefficient_bounds',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.masks_bound',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.masks_sum',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.scalarDefect',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.cellDefect_eq_scalarDefect',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.measurable_six',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.measurable_logSlope',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.measurable_mask_vectors',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.measurable_cellPolynomial_comp',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.measurable_cellTaylor_comp',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.measurable_invRoot_comp',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.masks_measurable',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.anchor',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.measurable_anchor',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.center',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.measurable_center',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.center_distance',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.memLp_two_of_bracket_bound',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.exists_six_cell_masks',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.radiusCells',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.modulus',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.colors',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.offsets',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.mask',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.modulus_pos',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.residue_mem_colors',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.measurable_mask',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.mask_zero_or_one',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.floor_sub_mem_offsets',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.anchor_eq_of_same_color',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.mask_product_eq',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.sum_mask_mul',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.TranslationWeight.abs_mask_mul_le',
+                                                                                       'RiemannMasullo.TranslationWeight.exists_finite_polynomialWeight_masks'],
  'file:RiemannMasullo/ForMathlib/Analysis/SpecialFunctions/Trigonometric/HyperbolicCardinal.lean': ['RiemannMasullo.GeometricHat.profile',
                                                                                                     'private '
                                                                                                     'RiemannMasullo.GeometricHat.scaled_hyperbolic',
@@ -1159,6 +1384,359 @@ DECLS = {'file:RiemannMasullo/ForMathlib/Algebra/Module/ZLattice/Quotient.lean':
                                                                              'private '
                                                                              'RiemannMasullo.oddDirichlet_shift_impossible',
                                                                              'RiemannMasullo.dirichletFive_positiveOrder'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Arithmetic/CoprimeLogSum.lean': ['private '
+                                                                                               'RiemannMasullo.Selberg.sum_multiples',
+                                                                                               'private '
+                                                                                               'RiemannMasullo.Selberg.logSum_eq_sum_untwisted',
+                                                                                               'RiemannMasullo.Selberg.coprime_logSum'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Arithmetic/EnergyOne.lean': ['RiemannMasullo.Selberg.energy_one'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Arithmetic/EnergyRows.lean': ['private '
+                                                                                            'RiemannMasullo.Selberg.gcd_rpow_eq_sum',
+                                                                                            'private '
+                                                                                            'RiemannMasullo.Selberg.fourSum_pair_mul',
+                                                                                            'RiemannMasullo.Selberg.energy_rows'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Arithmetic/JordanSum.lean': ['private '
+                                                                                           'RiemannMasullo.Selberg.jordan_mul',
+                                                                                           'private '
+                                                                                           'RiemannMasullo.Selberg.sum_jordan_prime_pow',
+                                                                                           'private '
+                                                                                           'RiemannMasullo.Selberg.sum_jordan_mul',
+                                                                                           'RiemannMasullo.Selberg.jordan_sum'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Arithmetic/MassAverage.lean': ['private '
+                                                                                             'RiemannMasullo.Selberg.sum_divisor_weights',
+                                                                                             'RiemannMasullo.Selberg.mass_average'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Arithmetic/MassMajorant.lean': ['private '
+                                                                                              'RiemannMasullo.Selberg.large_mass_factor',
+                                                                                              'private '
+                                                                                              'RiemannMasullo.Selberg.prod_one_add_inv_sqrt_le',
+                                                                                              'RiemannMasullo.Selberg.mass_majorant'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Arithmetic/RemovePrimes.lean': ['private '
+                                                                                              'RiemannMasullo.Selberg.coprime_of_smooth',
+                                                                                              'RiemannMasullo.Selberg.remove_primes'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Arithmetic/RowBound.lean': ['RiemannMasullo.Selberg.row_bound'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Arithmetic/RowFactor.lean': ['private '
+                                                                                           'RiemannMasullo.Selberg.mem_quotient_cutoff',
+                                                                                           'private '
+                                                                                           'RiemannMasullo.Selberg.sum_smooth_split',
+                                                                                           'private '
+                                                                                           'RiemannMasullo.Selberg.sum_tapered',
+                                                                                           'RiemannMasullo.Selberg.row_factor'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Arithmetic/SmoothMassBound.lean': ['RiemannMasullo.Selberg.smooth_mass_bound'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Arithmetic/SmoothPairBound.lean': ['private '
+                                                                                                 'RiemannMasullo.Selberg.sum_abs_pairs_le_inv',
+                                                                                                 'RiemannMasullo.Selberg.smooth_pair_bound'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Arithmetic/SmoothSplit.lean': ['private '
+                                                                                             'RiemannMasullo.Selberg.smooth_dvd_left',
+                                                                                             'RiemannMasullo.Selberg.smooth_split'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Arithmetic/TaperSpec.lean': ['RiemannMasullo.Selberg.taper_spec'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Arithmetic/UntwistedLogSum.lean': ['private '
+                                                                                                 'RiemannMasullo.Selberg.log_increment_le',
+                                                                                                 'RiemannMasullo.Selberg.untwisted_logSum'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/BulkLower.lean': ['private '
+                                                                                'RiemannMasullo.spectralLineJet_centered_mode',
+                                                                                'RiemannMasullo.spectralLineJet_mollifier_norm',
+                                                                                'private '
+                                                                                'RiemannMasullo.spectralLineJet_cutoff_mollified_mean',
+                                                                                'RiemannMasullo.spectralLineJet_mollified_zeta_dyadic_mean',
+                                                                                'private '
+                                                                                'RiemannMasullo.spectralLineJet_selberg_gamma_dyadic_lower',
+                                                                                'private '
+                                                                                'RiemannMasullo.spectralLineJet_mollifier_as_phases',
+                                                                                'RiemannMasullo.spectralLineJet_selberg_mollified_bulk_lower'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Definitions.lean': ['RiemannMasullo.Selberg.alpha',
+                                                                                  'RiemannMasullo.Selberg.posHalf',
+                                                                                  'RiemannMasullo.Selberg.D',
+                                                                                  'RiemannMasullo.Selberg.beta',
+                                                                                  'RiemannMasullo.Selberg.H',
+                                                                                  'RiemannMasullo.Selberg.angle',
+                                                                                  'RiemannMasullo.Selberg.signal',
+                                                                                  'RiemannMasullo.Selberg.bd',
+                                                                                  'RiemannMasullo.Selberg.smooth',
+                                                                                  'RiemannMasullo.Selberg.smoothMass',
+                                                                                  'RiemannMasullo.Selberg.logSum',
+                                                                                  'RiemannMasullo.Selberg.row',
+                                                                                  'RiemannMasullo.Selberg.jordan',
+                                                                                  'RiemannMasullo.Selberg.fourSum',
+                                                                                  'RiemannMasullo.Selberg.coef',
+                                                                                  'RiemannMasullo.Selberg.ratio',
+                                                                                  'RiemannMasullo.Selberg.energy',
+                                                                                  'RiemannMasullo.Selberg.psi',
+                                                                                  'RiemannMasullo.Selberg.K',
+                                                                                  'RiemannMasullo.Selberg.osc',
+                                                                                  'RiemannMasullo.Selberg.ft',
+                                                                                  'RiemannMasullo.Selberg.dual',
+                                                                                  'RiemannMasullo.Selberg.g',
+                                                                                  'RiemannMasullo.Selberg.constTerm',
+                                                                                  'RiemannMasullo.Selberg.J',
+                                                                                  'RiemannMasullo.Selberg.theta',
+                                                                                  'RiemannMasullo.Selberg.gaussC',
+                                                                                  'RiemannMasullo.Selberg.errorC',
+                                                                                  'RiemannMasullo.Selberg.scale',
+                                                                                  'RiemannMasullo.Selberg.diag',
+                                                                                  'RiemannMasullo.Selberg.pairInt',
+                                                                                  'RiemannMasullo.Selberg.freq',
+                                                                                  'RiemannMasullo.Selberg.pair',
+                                                                                  'RiemannMasullo.Selberg.mult',
+                                                                                  'RiemannMasullo.Selberg.dualMass',
+                                                                                  'RiemannMasullo.Selberg.win',
+                                                                                  'RiemannMasullo.Selberg.second'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/DistinctCount.lean': ['private '
+                                                                                    'RiemannMasullo.spectralLineJet_window_continuous',
+                                                                                    'private '
+                                                                                    'RiemannMasullo.spectralLineJet_window_mass',
+                                                                                    'private '
+                                                                                    'RiemannMasullo.spectralLineJet_zero_of_window_cancellation',
+                                                                                    'private '
+                                                                                    'RiemannMasullo.spectralLineJet_window_cs',
+                                                                                    'private '
+                                                                                    'RiemannMasullo.spectralLineJet_window_count_bound',
+                                                                                    'private '
+                                                                                    'RiemannMasullo.spectralLineJet_count_of_window_moments',
+                                                                                    'private '
+                                                                                    'RiemannMasullo.spectralLineJet_selberg_mollified_window_moments',
+                                                                                    'RiemannMasullo.spectralLineJet_rational_critical_zero_count'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Fourier/ArchimedeanNormalization.lean': ['private '
+                                                                                                       'RiemannMasullo.Selberg.norm_gamma_critical_line',
+                                                                                                       'RiemannMasullo.Selberg.archimedean_normalization'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Fourier/DualEnvelope.lean': ['private '
+                                                                                           'RiemannMasullo.Selberg.angle_bounds',
+                                                                                           'private '
+                                                                                           'RiemannMasullo.Selberg.translated_decay',
+                                                                                           'RiemannMasullo.Selberg.dual_envelope'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Fourier/DualFormula.lean': ['private '
+                                                                                          'RiemannMasullo.Selberg.pos_of_mem_D',
+                                                                                          'private '
+                                                                                          'RiemannMasullo.Selberg.angle_mem_strip',
+                                                                                          'private '
+                                                                                          'RiemannMasullo.Selberg.kernel_reflect',
+                                                                                          'private '
+                                                                                          'RiemannMasullo.Selberg.weighted_kernel',
+                                                                                          'RiemannMasullo.Selberg.dual_formula'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Fourier/DualTransform.lean': ['private '
+                                                                                            'RiemannMasullo.Selberg.angle_mem_strip',
+                                                                                            'private '
+                                                                                            'RiemannMasullo.Selberg.integrable_shifted_kernel',
+                                                                                            'private '
+                                                                                            'RiemannMasullo.Selberg.osc_add',
+                                                                                            'private '
+                                                                                            'RiemannMasullo.Selberg.ft_sum_translates',
+                                                                                            'private '
+                                                                                            'RiemannMasullo.Selberg.mollifier_phase_sum',
+                                                                                            'RiemannMasullo.Selberg.dual_transform'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Fourier/KernelBound.lean': ['private '
+                                                                                          'RiemannMasullo.Selberg.norm_psi_exp_le',
+                                                                                          'private '
+                                                                                          'RiemannMasullo.Selberg.kernel_bound_of_cos_pos',
+                                                                                          'RiemannMasullo.Selberg.kernel_bound'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Fourier/KernelRealTransform.lean': ['private '
+                                                                                                  'RiemannMasullo.Selberg.psi_real_eq_evenKernel',
+                                                                                                  'private '
+                                                                                                  'RiemannMasullo.Selberg.hasMellin_one_Ioi',
+                                                                                                  'private '
+                                                                                                  'RiemannMasullo.Selberg.mellin_corrected_theta',
+                                                                                                  'private '
+                                                                                                  'RiemannMasullo.Selberg.theta_density',
+                                                                                                  'RiemannMasullo.Selberg.kernel_real_transform'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Fourier/KernelSymmetry.lean': ['private '
+                                                                                             'RiemannMasullo.Selberg.thetaArg_im_pos',
+                                                                                             'private '
+                                                                                             'RiemannMasullo.Selberg.K_eq_theta',
+                                                                                             'private '
+                                                                                             'RiemannMasullo.Selberg.theta_neg',
+                                                                                             'RiemannMasullo.Selberg.kernel_symmetry'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Fourier/ShiftTransform.lean': ['private '
+                                                                                             'RiemannMasullo.Selberg.integrable_strip_majorant',
+                                                                                             'private '
+                                                                                             'RiemannMasullo.Selberg.integral_horizontal_shift',
+                                                                                             'private '
+                                                                                             'RiemannMasullo.Selberg.strip_height_lt',
+                                                                                             'private '
+                                                                                             'RiemannMasullo.Selberg.fourier_kernel_bound',
+                                                                                             'RiemannMasullo.Selberg.shift_transform'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Gaussian/DiagonalSplit.lean': ['private '
+                                                                                             'RiemannMasullo.Selberg.norm_pairInt_le',
+                                                                                             'private '
+                                                                                             'RiemannMasullo.Selberg.pairInt_zero_phase',
+                                                                                             'private '
+                                                                                             'RiemannMasullo.Selberg.scale_sq',
+                                                                                             'private '
+                                                                                             'RiemannMasullo.Selberg.pair_series_split',
+                                                                                             'RiemannMasullo.Selberg.diagonal_split'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Gaussian/DiagonalUpper.lean': ['private '
+                                                                                             'RiemannMasullo.Selberg.scale_pos',
+                                                                                             'private '
+                                                                                             'RiemannMasullo.Selberg.abs_coef_le_one',
+                                                                                             'private '
+                                                                                             'RiemannMasullo.Selberg.weighted_theta_upper',
+                                                                                             'RiemannMasullo.Selberg.diagonal_upper'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Gaussian/GapHarmonic.lean': ['private '
+                                                                                           'RiemannMasullo.Selberg.inv_sq_gap_le',
+                                                                                           'RiemannMasullo.Selberg.gap_harmonic'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Gaussian/GaussianExpansion.lean': ['private '
+                                                                                                 'RiemannMasullo.Selberg.osc_angle_sq',
+                                                                                                 'private '
+                                                                                                 'RiemannMasullo.Selberg.rotatedTerm',
+                                                                                                 'private '
+                                                                                                 'RiemannMasullo.Selberg.psi_rotated',
+                                                                                                 'private '
+                                                                                                 'RiemannMasullo.Selberg.pairKernel',
+                                                                                                 'private '
+                                                                                                 'RiemannMasullo.Selberg.pairKernel_factor',
+                                                                                                 'private '
+                                                                                                 'RiemannMasullo.Selberg.norm_pairKernel',
+                                                                                                 'private '
+                                                                                                 'RiemannMasullo.Selberg.weightedProduct',
+                                                                                                 'private '
+                                                                                                 'RiemannMasullo.Selberg.sum_pairKernel',
+                                                                                                 'private '
+                                                                                                 'RiemannMasullo.Selberg.integrable_pair_series',
+                                                                                                 'private '
+                                                                                                 'RiemannMasullo.Selberg.weightedProduct_integral',
+                                                                                                 'private '
+                                                                                                 'RiemannMasullo.Selberg.norm_g_sq_expand',
+                                                                                                 'RiemannMasullo.Selberg.gaussian_expansion'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Gaussian/GaussianHarmonic.lean': ['private '
+                                                                                                'RiemannMasullo.Selberg.exp_neg_le_inv_eighth',
+                                                                                                'private '
+                                                                                                'RiemannMasullo.Selberg.gaussian_harmonic_term_le',
+                                                                                                'RiemannMasullo.Selberg.gaussian_harmonic'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Gaussian/OffDiagonal.lean': ['private '
+                                                                                           'RiemannMasullo.Selberg.decay',
+                                                                                           'private '
+                                                                                           'RiemannMasullo.Selberg.harmonicTerm',
+                                                                                           'private '
+                                                                                           'RiemannMasullo.Selberg.freq_lower',
+                                                                                           'private '
+                                                                                           'RiemannMasullo.Selberg.pairInt_le_gap',
+                                                                                           'private '
+                                                                                           'RiemannMasullo.Selberg.lowerMajorant',
+                                                                                           'private '
+                                                                                           'RiemannMasullo.Selberg.lowerMajorant_nonneg',
+                                                                                           'private '
+                                                                                           'RiemannMasullo.Selberg.lowerMajorant_row',
+                                                                                           'private '
+                                                                                           'RiemannMasullo.Selberg.lowerMajorant_sum',
+                                                                                           'private '
+                                                                                           'RiemannMasullo.Selberg.pair_le_majorants',
+                                                                                           'private '
+                                                                                           'RiemannMasullo.Selberg.off_pair_series_le',
+                                                                                           'private '
+                                                                                           'RiemannMasullo.Selberg.abs_coef_le_one',
+                                                                                           'private '
+                                                                                           'RiemannMasullo.Selberg.abs_sum_D_le',
+                                                                                           'RiemannMasullo.Selberg.off_diagonal'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Gaussian/OscillatoryPair.lean': ['private '
+                                                                                               'RiemannMasullo.Selberg.pairInt_eq_linear_phase',
+                                                                                               'private '
+                                                                                               'RiemannMasullo.Selberg.linear_phase_bound',
+                                                                                               'RiemannMasullo.Selberg.oscillatory_pair'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Gaussian/PairSummable.lean': ['private '
+                                                                                            'RiemannMasullo.Selberg.freq_sq_lower',
+                                                                                            'private '
+                                                                                            'RiemannMasullo.Selberg.exists_pair_majorant',
+                                                                                            'RiemannMasullo.Selberg.pair_integrable',
+                                                                                            'RiemannMasullo.Selberg.pair_summable'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Gaussian/Resonance.lean': ['private '
+                                                                                         'RiemannMasullo.Selberg.freq_eq_iff_cross_mul',
+                                                                                         'private '
+                                                                                         'RiemannMasullo.Selberg.tsum_coprime_pairs',
+                                                                                         'RiemannMasullo.Selberg.resonance'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Gaussian/ThetaError.lean': ['RiemannMasullo.Selberg.theta_error'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Gaussian/ThetaMellinError.lean': ['private '
+                                                                                                'RiemannMasullo.Selberg.weightedError',
+                                                                                                'private '
+                                                                                                'RiemannMasullo.Selberg.measurable_weightedError',
+                                                                                                'private '
+                                                                                                'RiemannMasullo.Selberg.abs_weightedError_le',
+                                                                                                'private '
+                                                                                                'RiemannMasullo.Selberg.integral_weightedError',
+                                                                                                'RiemannMasullo.Selberg.theta_mellin_error'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Gaussian/WeightedGaussian.lean': ['private '
+                                                                                                'RiemannMasullo.Selberg.inv_pow_le_scale',
+                                                                                                'RiemannMasullo.Selberg.weighted_gaussian'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/HalfCoefficients.lean': ['private '
+                                                                                       'RiemannMasullo.spectralLineJet_selbergHalfCoeff',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.spectralLineJet_selbergHalfCoeff_bound',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.spectralLineJet_selbergHalfCoeff_square',
+                                                                                       'RiemannMasullo.spectralLineJet_selbergHalfMoebius',
+                                                                                       'RiemannMasullo.spectralLineJet_selbergHalfMoebius_mult',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.spectralLineJet_selbergHalfMoebius_prime_pow',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.spectralLineJet_dirichlet_prime_power',
+                                                                                       'RiemannMasullo.spectralLineJet_selbergHalfMoebius_spec',
+                                                                                       'RiemannMasullo.spectralLineJet_selbergHalfZeta',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.spectralLineJet_selberg_half_local_mass',
+                                                                                       'RiemannMasullo.spectralLineJet_selbergHalfZeta_spec',
+                                                                                       'RiemannMasullo.spectralLineJet_selberg_hyperbola_sum',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.spectralLineJet_selberg_half_harmonic',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.spectralLineJet_selberg_half_logderiv',
+                                                                                       'RiemannMasullo.spectralLineJet_selberg_half_le_one',
+                                                                                       'private '
+                                                                                       'RiemannMasullo.spectralLineJet_selberg_half_log_sum',
+                                                                                       'RiemannMasullo.spectralLineJet_selberg_half_sum',
+                                                                                       'RiemannMasullo.spectralLineJet_selbergHalfMoebius_reciprocal_sum'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Moments/AbsoluteSecond.lean': ['private '
+                                                                                             'RiemannMasullo.Selberg.tapered_dual_integrable',
+                                                                                             'RiemannMasullo.Selberg.absolute_second'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Moments/Bulk.lean': ['RiemannMasullo.Selberg.bulk'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Moments/ChooseWindow.lean': ['RiemannMasullo.Selberg.choose_window'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Moments/DualTotal.lean': ['private '
+                                                                                        'RiemannMasullo.Selberg.remove_exp_weight',
+                                                                                        'RiemannMasullo.Selberg.dual_total'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Moments/DualWeighted.lean': ['private '
+                                                                                           'RiemannMasullo.Selberg.constTerm_bound',
+                                                                                           'private '
+                                                                                           'RiemannMasullo.Selberg.weighted_sub_sq_le',
+                                                                                           'private '
+                                                                                           'RiemannMasullo.Selberg.dualMass_le',
+                                                                                           'RiemannMasullo.Selberg.dual_weighted'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Moments/DualWindowMass.lean': ['private '
+                                                                                             'RiemannMasullo.Selberg.integrable_sq_of_envelope',
+                                                                                             'RiemannMasullo.Selberg.dual_window_mass'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Moments/GaussianBessel.lean': ['private '
+                                                                                             'RiemannMasullo.Selberg.gaussianKernel',
+                                                                                             'private '
+                                                                                             'RiemannMasullo.Selberg.integral_gaussian_phase',
+                                                                                             'private '
+                                                                                             'RiemannMasullo.Selberg.gaussianKernel_integral',
+                                                                                             'private '
+                                                                                             'RiemannMasullo.Selberg.osc_norm',
+                                                                                             'private '
+                                                                                             'RiemannMasullo.Selberg.osc_sub',
+                                                                                             'private '
+                                                                                             'RiemannMasullo.Selberg.ft_sq_as_integral',
+                                                                                             'private '
+                                                                                             'RiemannMasullo.Selberg.gaussian_energy_eq',
+                                                                                             'private '
+                                                                                             'RiemannMasullo.Selberg.gaussian_pair_bound',
+                                                                                             'RiemannMasullo.Selberg.gaussian_bessel'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Moments/IntervalBessel.lean': ['private '
+                                                                                             'RiemannMasullo.Selberg.continuous_ft_and_norm_le',
+                                                                                             'RiemannMasullo.Selberg.interval_bessel'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Moments/Moments.lean': ['RiemannMasullo.Selberg.moments'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Moments/MultLaplace.lean': ['private '
+                                                                                          'RiemannMasullo.Selberg.norm_osc',
+                                                                                          'private '
+                                                                                          'RiemannMasullo.Selberg.norm_mult_le_length',
+                                                                                          'private '
+                                                                                          'RiemannMasullo.Selberg.norm_mult_mul_abs_le_two',
+                                                                                          'RiemannMasullo.Selberg.mult_laplace'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Moments/SignedSecond.lean': ['private '
+                                                                                           'RiemannMasullo.Selberg.integrable_envelope_factor',
+                                                                                           'private '
+                                                                                           'RiemannMasullo.Selberg.window_integrability',
+                                                                                           'RiemannMasullo.Selberg.signed_second'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Moments/WindowTransform.lean': ['RiemannMasullo.Selberg.window_transform'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/Weight.lean': ['RiemannMasullo.spectralLineJet_selbergWeight',
+                                                                             'RiemannMasullo.spectralLineJet_selbergWeight_spec'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/LSeries/Selberg/WindowBasic.lean': ['RiemannMasullo.spectralLineJet_selberg_continuousWindow',
+                                                                                  'RiemannMasullo.spectralLineJet_selberg_window_L2'],
  'file:RiemannMasullo/ForMathlib/NumberTheory/LinearFormsInLogarithms.lean': ['private '
                                                                               'RiemannMasullo.baker_two_logarithms_dependent_degree_zero',
                                                                               'private '
@@ -1356,6 +1934,453 @@ DECLS = {'file:RiemannMasullo/ForMathlib/Algebra/Module/ZLattice/Quotient.lean':
                                                                                     'RiemannMasullo.galois_split_density',
                                                                                     'RiemannMasullo.tendsto_split_primeIdealZetaSum_div',
                                                                                     'RiemannMasullo.infinite_rational_primes_splitting_completely'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/AuxArith.lean': ['RiemannMasullo.Baker.cexp_linear_combination_num',
+                                                                                    'private '
+                                                                                    'RiemannMasullo.Baker.auxArith_sum_range',
+                                                                                    'RiemannMasullo.Baker.baker_algterm_rearrange',
+                                                                                    'private '
+                                                                                    'RiemannMasullo.Baker.auxArith_sum_binom_fact_le',
+                                                                                    'RiemannMasullo.Baker.baker_dsum_intpoly',
+                                                                                    'RiemannMasullo.Baker.baker_gammaprod_intpoly',
+                                                                                    'RiemannMasullo.Baker.baker_algterm_intpoly',
+                                                                                    'RiemannMasullo.Baker.baker_algterm_linear',
+                                                                                    'RiemannMasullo.Baker.baker_algterm_restrict',
+                                                                                    'RiemannMasullo.Baker.baker_alg_restrict',
+                                                                                    'RiemannMasullo.Baker.nsum_restriction',
+                                                                                    'RiemannMasullo.Baker.baker_lemma4_arith',
+                                                                                    'private '
+                                                                                    'RiemannMasullo.Baker.auxArith_sum_intpoly',
+                                                                                    'RiemannMasullo.Baker.baker_alg_intpoly',
+                                                                                    'RiemannMasullo.Baker.baker_lemma5_arith',
+                                                                                    'RiemannMasullo.Baker.vsum_poly_pow_subst',
+                                                                                    'RiemannMasullo.Baker.baker_alg_zero',
+                                                                                    'RiemannMasullo.Baker.cexp_linear_combination_rational',
+                                                                                    'RiemannMasullo.Baker.cexp_div_pow',
+                                                                                    'private '
+                                                                                    'RiemannMasullo.Baker.auxArith_feldman_delta_bound',
+                                                                                    'private '
+                                                                                    'RiemannMasullo.Baker.auxArith_feldman_basis_bound',
+                                                                                    'RiemannMasullo.Baker.baker_lemma7_arith'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/Auxiliary.lean': ['RiemannMasullo.Baker.bakerIndex',
+                                                                                     'RiemannMasullo.Baker.bakerGamma',
+                                                                                     'RiemannMasullo.Baker.bakerTerm',
+                                                                                     'RiemannMasullo.Baker.bakerAux',
+                                                                                     'RiemannMasullo.Baker.bakerOmega',
+                                                                                     'RiemannMasullo.Baker.bakerAlgterm',
+                                                                                     'RiemannMasullo.Baker.bakerAlg',
+                                                                                     'RiemannMasullo.Baker.mem_bakerIndex',
+                                                                                     'RiemannMasullo.Baker.card_baker_index',
+                                                                                     'RiemannMasullo.Baker.cproduct_pow_increment',
+                                                                                     'private '
+                                                                                     'RiemannMasullo.Baker.auxiliary_differentiable_feldmanBasis',
+                                                                                     'private '
+                                                                                     'RiemannMasullo.Baker.auxiliary_differentiable_baker_g',
+                                                                                     'RiemannMasullo.Baker.holomorphic_on_baker_g',
+                                                                                     'private '
+                                                                                     'RiemannMasullo.Baker.auxiliary_hasDerivAt',
+                                                                                     'RiemannMasullo.Baker.baker_term_has_derivative',
+                                                                                     'RiemannMasullo.Baker.baker_aux_has_derivative',
+                                                                                     'RiemannMasullo.Baker.baker_aux_holomorphic',
+                                                                                     'RiemannMasullo.Baker.baker_aux_derivative',
+                                                                                     'RiemannMasullo.Baker.higher_complex_derivative_cexp_linear',
+                                                                                     'RiemannMasullo.Baker.fact_le_pow',
+                                                                                     'private '
+                                                                                     'RiemannMasullo.Baker.auxiliary_sum_binom_fact_pow_le',
+                                                                                     'RiemannMasullo.Baker.baker_term_explicit',
+                                                                                     'RiemannMasullo.Baker.baker_dpart_bound',
+                                                                                     'RiemannMasullo.Baker.baker_gamma_bound',
+                                                                                     'RiemannMasullo.Baker.baker_omega_split',
+                                                                                     'RiemannMasullo.Baker.baker_omega_bound_delta',
+                                                                                     'RiemannMasullo.Baker.norm_cexp_le',
+                                                                                     'RiemannMasullo.Baker.baker_term_bound',
+                                                                                     'private '
+                                                                                     'RiemannMasullo.Baker.auxiliary_sum_bound',
+                                                                                     'RiemannMasullo.Baker.baker_aux_bound',
+                                                                                     'RiemannMasullo.Baker.norm_cexp_sub_1_le',
+                                                                                     'RiemannMasullo.Baker.baker_term_algterm',
+                                                                                     'RiemannMasullo.Baker.baker_algterm_bound',
+                                                                                     'RiemannMasullo.Baker.baker_aux_alg_approx'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/Bounds.lean': ['RiemannMasullo.Baker.real_le_1_mul',
+                                                                                  'RiemannMasullo.Baker.real_two_pow_le_exp',
+                                                                                  'RiemannMasullo.Baker.real_le_exp_self',
+                                                                                  'RiemannMasullo.Baker.fact_le_self_exp',
+                                                                                  'RiemannMasullo.Baker.product_ge_1',
+                                                                                  'RiemannMasullo.Baker.card_baker_index_exp_bound',
+                                                                                  'private '
+                                                                                  'RiemannMasullo.Baker.bounds_baker_powers_exp_bound',
+                                                                                  'private '
+                                                                                  'RiemannMasullo.Baker.bounds_baker_aux_bound_pos',
+                                                                                  'private '
+                                                                                  'RiemannMasullo.Baker.bounds_baker_aux_exp_common',
+                                                                                  'RiemannMasullo.Baker.baker_aux_exp_bound',
+                                                                                  'RiemannMasullo.Baker.baker_approx_exp_bound',
+                                                                                  'private '
+                                                                                  'RiemannMasullo.Baker.bounds_liouville_product_bound',
+                                                                                  'private '
+                                                                                  'RiemannMasullo.Baker.bounds_liouville_exp_arith',
+                                                                                  'private '
+                                                                                  'RiemannMasullo.Baker.bounds_liouville_exp_identity',
+                                                                                  'RiemannMasullo.Baker.liouville_exp_lower',
+                                                                                  'RiemannMasullo.Baker.liouville_exp_lower_mono'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/CoreBounds.lean': ['RiemannMasullo.Baker.bakerUb',
+                                                                                      'RiemannMasullo.Baker.bakerErr',
+                                                                                      'RiemannMasullo.Baker.bakerPbound',
+                                                                                      'RiemannMasullo.Baker.bakerNmax',
+                                                                                      'RiemannMasullo.Baker.bakerLiou5',
+                                                                                      'RiemannMasullo.Baker.bakerLiou7',
+                                                                                      'RiemannMasullo.Baker.bakerVb'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/Delta.lean': ['RiemannMasullo.Baker.nproduct_shift_binom',
+                                                                                 'RiemannMasullo.Baker.binom_le_exp',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.delta_fact_dvd_nproduct_ap',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.delta_iteratedDeriv_sub_const',
+                                                                                 'RiemannMasullo.Baker.higher_complex_derivative_mul_sub_factor',
+                                                                                 'RiemannMasullo.Baker.higher_complex_derivative_mul_linear_factor',
+                                                                                 'RiemannMasullo.Baker.higher_complex_derivative_lmul',
+                                                                                 'RiemannMasullo.Baker.cproduct_linear_derivative_integer_gen',
+                                                                                 'RiemannMasullo.Baker.cproduct_linear_derivative_integer',
+                                                                                 'RiemannMasullo.Baker.feldmanDelta',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.delta_differentiable_feldmanDelta',
+                                                                                 'RiemannMasullo.Baker.feldman_delta_num',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.delta_feldman_delta_bound',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.delta_feldman_delta_rational',
+                                                                                 'RiemannMasullo.Baker.feldmanBasis',
+                                                                                 'RiemannMasullo.Baker.feldman_basis_cproduct',
+                                                                                 'RiemannMasullo.Baker.holomorphic_on_feldman_basis',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.delta_feldman_basis_num',
+                                                                                 'RiemannMasullo.Baker.feldman_basis_deriv_integer',
+                                                                                 'RiemannMasullo.Baker.feldman_basis_rational',
+                                                                                 'RiemannMasullo.Baker.feldman_basis_polyfun',
+                                                                                 'RiemannMasullo.Baker.feldman_basis_deriv_bound_uniform',
+                                                                                 'RiemannMasullo.Baker.numseg_common_multiple',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.delta_shifted_common_multiple',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.delta_binom_upper_bound_exp',
+                                                                                 'RiemannMasullo.Baker.shifted_common_multiple_bound'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/Estimates.lean': ['RiemannMasullo.Baker.bakerLu',
+                                                                                     'RiemannMasullo.Baker.bakerLw',
+                                                                                     'RiemannMasullo.Baker.bakerL7',
+                                                                                     'RiemannMasullo.Baker.log_le_self',
+                                                                                     'private '
+                                                                                     'RiemannMasullo.Baker.estimates_log_two_le_one',
+                                                                                     'private '
+                                                                                     'RiemannMasullo.Baker.estimates_log_num_suc_le',
+                                                                                     'private '
+                                                                                     'RiemannMasullo.Baker.estimates_log_pow4',
+                                                                                     'private '
+                                                                                     'RiemannMasullo.Baker.estimates_pow4_ge_one',
+                                                                                     'private '
+                                                                                     'RiemannMasullo.Baker.estimates_prod_pos',
+                                                                                     'private '
+                                                                                     'RiemannMasullo.Baker.estimates_prod_subset_le',
+                                                                                     'RiemannMasullo.Baker.baker_nmax_log',
+                                                                                     'private '
+                                                                                     'RiemannMasullo.Baker.estimates_hnl_le',
+                                                                                     'private '
+                                                                                     'RiemannMasullo.Baker.estimates_log_card_le',
+                                                                                     'private '
+                                                                                     'RiemannMasullo.Baker.estimates_log_x_bound',
+                                                                                     'private '
+                                                                                     'RiemannMasullo.Baker.estimates_log_2h_le',
+                                                                                     'private '
+                                                                                     'RiemannMasullo.Baker.estimates_sum_if_split',
+                                                                                     'private '
+                                                                                     'RiemannMasullo.Baker.estimates_sum_if_le',
+                                                                                     'private '
+                                                                                     'RiemannMasullo.Baker.estimates_log_pi_le',
+                                                                                     'private '
+                                                                                     'RiemannMasullo.Baker.estimates_log_kd_le',
+                                                                                     'RiemannMasullo.Baker.baker_pbound_log_le',
+                                                                                     'RiemannMasullo.Baker.baker_ub_log_le',
+                                                                                     'RiemannMasullo.Baker.baker_err_le_ub',
+                                                                                     'private '
+                                                                                     'RiemannMasullo.Baker.estimates_exp_ratio_lower',
+                                                                                     'private '
+                                                                                     'RiemannMasullo.Baker.estimates_liou5_log_le',
+                                                                                     'RiemannMasullo.Baker.baker_liou5_exp_lower',
+                                                                                     'private '
+                                                                                     'RiemannMasullo.Baker.estimates_liou7_log_le',
+                                                                                     'RiemannMasullo.Baker.baker_liou7_exp_lower'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/ExpPoly.lean': ['RiemannMasullo.Baker.complex_polyfun_truncate',
+                                                                                   'RiemannMasullo.Baker.complex_polyfun_shift',
+                                                                                   'RiemannMasullo.Baker.complex_polyfun_shift1',
+                                                                                   'private '
+                                                                                   'RiemannMasullo.Baker.expolyPoly',
+                                                                                   'private '
+                                                                                   'RiemannMasullo.Baker.expoly_eval',
+                                                                                   'private '
+                                                                                   'RiemannMasullo.Baker.expoly_coeff',
+                                                                                   'private '
+                                                                                   'RiemannMasullo.Baker.expoly_core',
+                                                                                   'RiemannMasullo.Baker.expoly_uniqueness',
+                                                                                   'RiemannMasullo.Baker.expoly_uniqueness_uniform',
+                                                                                   'RiemannMasullo.Baker.expoly_uniqueness_polyfun',
+                                                                                   'RiemannMasullo.Baker.expoly_uniqueness_nodes',
+                                                                                   'RiemannMasullo.Baker.complex_polyfun_distinct_degrees',
+                                                                                   'RiemannMasullo.Baker.complex_polyfun_distinct_degrees_fun'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/Explicit.lean': ['RiemannMasullo.Baker.bakerQreq',
+                                                                                    'RiemannMasullo.Baker.bakerCexp',
+                                                                                    'RiemannMasullo.Baker.log_ca_le_sa',
+                                                                                    'private '
+                                                                                    'RiemannMasullo.Baker.explicit_core_aux',
+                                                                                    'RiemannMasullo.Baker.baker_core_explicit',
+                                                                                    'RiemannMasullo.Baker.independent_imp_small',
+                                                                                    'RiemannMasullo.Baker.logs_nonzero_of_independent',
+                                                                                    'RiemannMasullo.Baker.lmin_exists',
+                                                                                    'RiemannMasullo.Baker.baker_core_exists'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/Extrap.lean': ['RiemannMasullo.Baker.higher_complex_derivative_vsum',
+                                                                                  'RiemannMasullo.Baker.higher_complex_derivative_lincomb',
+                                                                                  'RiemannMasullo.Baker.nsum_increment',
+                                                                                  'RiemannMasullo.Baker.derivative_family_bound_coeff',
+                                                                                  'private '
+                                                                                  'RiemannMasullo.Baker.extrap_real_abs_sub_num_ge_1',
+                                                                                  'private '
+                                                                                  'RiemannMasullo.Baker.extrap_norm_natCast_sub',
+                                                                                  'private '
+                                                                                  'RiemannMasullo.Baker.extrap_nproduct_shift_binom',
+                                                                                  'private '
+                                                                                  'RiemannMasullo.Baker.extrap_nproduct_shift_delete_bound',
+                                                                                  'private '
+                                                                                  'RiemannMasullo.Baker.extrap_prod_cast_Icc',
+                                                                                  'private '
+                                                                                  'RiemannMasullo.Baker.extrap_product_abs_diff_delete',
+                                                                                  'private '
+                                                                                  'RiemannMasullo.Baker.extrap_real_pow_ratio_inv_le',
+                                                                                  'private '
+                                                                                  'RiemannMasullo.Baker.extrap_circle_nodes_lower_bound',
+                                                                                  'private '
+                                                                                  'RiemannMasullo.Baker.extrap_small_circle_nodes_upper_bound',
+                                                                                  'private '
+                                                                                  'RiemannMasullo.Baker.extrap_taylor_coeff_sum_bound',
+                                                                                  'private '
+                                                                                  'RiemannMasullo.Baker.extrap_interpolation_nodes_bound',
+                                                                                  'private '
+                                                                                  'RiemannMasullo.Baker.extrap_integer_nodes_product_ratio',
+                                                                                  'private '
+                                                                                  'RiemannMasullo.Baker.extrap_interpolation_main_term_bound',
+                                                                                  'private '
+                                                                                  'RiemannMasullo.Baker.extrap_norm_cproduct_integer_nodes',
+                                                                                  'private '
+                                                                                  'RiemannMasullo.Baker.extrap_product_integer_nodes_delete',
+                                                                                  'RiemannMasullo.Baker.integer_nodes_interpolation_bound',
+                                                                                  'RiemannMasullo.Baker.extrapolation_step_coeff',
+                                                                                  'RiemannMasullo.Baker.extrapolation_induction_coeff',
+                                                                                  'RiemannMasullo.Baker.extrapolation_induction',
+                                                                                  'RiemannMasullo.Baker.rational_extrapolation_coeff_gen',
+                                                                                  'RiemannMasullo.Baker.rational_extrapolation_coeff',
+                                                                                  'RiemannMasullo.Baker.rational_extrapolation',
+                                                                                  'RiemannMasullo.Baker.rational_extrapolation_all'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/Heights.lean': ['private '
+                                                                                   'RiemannMasullo.Baker.heights_prod_split',
+                                                                                   'private '
+                                                                                   'RiemannMasullo.Baker.heights_sum_split',
+                                                                                   'RiemannMasullo.Baker.baker_extra_nproduct_le',
+                                                                                   'RiemannMasullo.Baker.product_pow_cond_split',
+                                                                                   'RiemannMasullo.Baker.baker_extra_logsum_le',
+                                                                                   'RiemannMasullo.Baker.liouville_exp_enlarge',
+                                                                                   'RiemannMasullo.Baker.intpoly_liouville_exp_mono',
+                                                                                   'RiemannMasullo.Baker.baker_extra_merge',
+                                                                                   'RiemannMasullo.Baker.baker_extra_bounds'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/IntPoly.lean': ['RiemannMasullo.Baker.intpoly',
+                                                                                   'private '
+                                                                                   'RiemannMasullo.Baker.intpoly_of_finset',
+                                                                                   'RiemannMasullo.Baker.intpoly_eq',
+                                                                                   'RiemannMasullo.Baker.intpoly_mono',
+                                                                                   'RiemannMasullo.Baker.intpoly_eq_on',
+                                                                                   'RiemannMasullo.Baker.intpoly_bound_pos',
+                                                                                   'RiemannMasullo.Baker.intpoly_const',
+                                                                                   'RiemannMasullo.Baker.intpoly_var',
+                                                                                   'RiemannMasullo.Baker.intpoly_add',
+                                                                                   'RiemannMasullo.Baker.intpoly_mul',
+                                                                                   'RiemannMasullo.Baker.intpoly_neg',
+                                                                                   'RiemannMasullo.Baker.intpoly_sub',
+                                                                                   'RiemannMasullo.Baker.intpoly_pow',
+                                                                                   'RiemannMasullo.Baker.intpoly_vsum',
+                                                                                   'RiemannMasullo.Baker.intpoly_cproduct',
+                                                                                   'RiemannMasullo.Baker.intpoly_bound',
+                                                                                   'RiemannMasullo.Baker.intpoly_monomial',
+                                                                                   'RiemannMasullo.Baker.intpoly_cmul',
+                                                                                   'RiemannMasullo.Baker.intpoly_num_mul',
+                                                                                   'RiemannMasullo.Baker.intpoly_linear',
+                                                                                   'RiemannMasullo.Baker.cartesianProduct',
+                                                                                   'RiemannMasullo.Baker.mem_cartesianProduct',
+                                                                                   'RiemannMasullo.Baker.restriction_mem_cartesianProduct',
+                                                                                   'RiemannMasullo.Baker.vsum_cproduct_cartesian_product',
+                                                                                   'RiemannMasullo.Baker.card_cartesian_product',
+                                                                                   'RiemannMasullo.Baker.card_cartesian_product_numseg',
+                                                                                   'private '
+                                                                                   'RiemannMasullo.Baker.intpoly_aux_esymm',
+                                                                                   'private '
+                                                                                   'RiemannMasullo.Baker.intpoly_aux_psum',
+                                                                                   'private '
+                                                                                   'RiemannMasullo.Baker.intpoly_aux_newton_psum',
+                                                                                   'private '
+                                                                                   'RiemannMasullo.Baker.intpoly_aux_newton_esymm',
+                                                                                   'RiemannMasullo.Baker.power_sums_integer_lower_bound',
+                                                                                   'RiemannMasullo.Baker.intpoly_cartesian_sum_integer',
+                                                                                   'RiemannMasullo.Baker.intpoly_liouville_monic',
+                                                                                   'private '
+                                                                                   'RiemannMasullo.Baker.intpoly_aux_enum',
+                                                                                   'RiemannMasullo.Baker.integer_poly_roots_scaled',
+                                                                                   'RiemannMasullo.Baker.integer_poly_root_bound',
+                                                                                   'RiemannMasullo.Baker.intpoly_scale',
+                                                                                   'private '
+                                                                                   'RiemannMasullo.Baker.intpoly_aux_liouville_ineq',
+                                                                                   'RiemannMasullo.Baker.intpoly_liouville'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/NumericDmax.lean': ['RiemannMasullo.Baker.baker_params_mono',
+                                                                                       'RiemannMasullo.Baker.baker_lpar_mono',
+                                                                                       'RiemannMasullo.Baker.small_independent_mono',
+                                                                                       'RiemannMasullo.Baker.baker_core_numeric_dmax',
+                                                                                       'RiemannMasullo.Baker.real_num_ceil'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/Param.lean': ['RiemannMasullo.Baker.bakerA',
+                                                                                 'RiemannMasullo.Baker.bakerC',
+                                                                                 'RiemannMasullo.Baker.bakerKpar',
+                                                                                 'RiemannMasullo.Baker.bakerLpar',
+                                                                                 'RiemannMasullo.Baker.bakerJ',
+                                                                                 'RiemannMasullo.Baker.bakerE1',
+                                                                                 'RiemannMasullo.Baker.baker_c_eq',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.param_log_two_le_one',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.param_pow_count_le',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.param_div_suc_le',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.param_log_pow_add1_le',
+                                                                                 'RiemannMasullo.Baker.baker_kpar_real',
+                                                                                 'RiemannMasullo.Baker.baker_lpar_real',
+                                                                                 'RiemannMasullo.Baker.baker_par_pos',
+                                                                                 'RiemannMasullo.Baker.baker_c_pos',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.param_step_core',
+                                                                                 'RiemannMasullo.Baker.baker_step_num',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.param_l7_core',
+                                                                                 'RiemannMasullo.Baker.baker_l7_bound',
+                                                                                 'RiemannMasullo.Baker.baker_j_exp',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.param_pow6_le',
+                                                                                 'RiemannMasullo.Baker.baker_kl_le',
+                                                                                 'RiemannMasullo.Baker.baker_x7_le',
+                                                                                 'RiemannMasullo.Baker.baker_lmax_le',
+                                                                                 'RiemannMasullo.Baker.baker_lw_pos',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.param_l7_power_core',
+                                                                                 'RiemannMasullo.Baker.baker_l7_power_num',
+                                                                                 'RiemannMasullo.Baker.baker_lemma7_num',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.param_two_le_exp_one',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.param_exp_neg_one_le',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.param_exp_neg_three_le',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.param_exp_neg_two_lt',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.param_nat_le_exp',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.param_two_pow_le_exp',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.param_num_mul_16_pow_le_exp',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.param_term2_exp_le',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.param_term12_exp_le',
+                                                                                 'RiemannMasullo.Baker.baker_l_le_k',
+                                                                                 'RiemannMasullo.Baker.baker_siegel_num',
+                                                                                 'RiemannMasullo.Baker.baker_llam_lt',
+                                                                                 'RiemannMasullo.Baker.baker_x7_le_r',
+                                                                                 'RiemannMasullo.Baker.baker_s_half',
+                                                                                 'RiemannMasullo.Baker.baker_zbound',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.param_inv_pow_exp',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.param_ratio',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.param_kpow_le',
+                                                                                 'RiemannMasullo.Baker.baker_kap_le_j',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.param_units_core',
+                                                                                 'RiemannMasullo.Baker.baker_units',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.param_step_assemble',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.param_lem7_assemble',
+                                                                                 'private '
+                                                                                 'RiemannMasullo.Baker.param_err_bound',
+                                                                                 'RiemannMasullo.Baker.baker_core_numeric'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/ParametricCore.lean': ['private '
+                                                                                          'RiemannMasullo.Baker.parametricCore_card_ge_one',
+                                                                                          'private '
+                                                                                          'RiemannMasullo.Baker.parametricCore_aux_ub',
+                                                                                          'private '
+                                                                                          'RiemannMasullo.Baker.parametricCore_aux_err',
+                                                                                          'RiemannMasullo.Baker.cproduct_lg_pow_lower',
+                                                                                          'RiemannMasullo.Baker.norm_lower_from_approx',
+                                                                                          'RiemannMasullo.Baker.baker_dichotomy',
+                                                                                          'RiemannMasullo.Baker.baker_core_parametric'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/Residue.lean': ['private '
+                                                                                   'RiemannMasullo.Baker.residue_iterate_dslope_expansion',
+                                                                                   'private '
+                                                                                   'RiemannMasullo.Baker.residue_iterate_dslope_self',
+                                                                                   'private '
+                                                                                   'RiemannMasullo.Baker.residue_iterate_dslope_differentiableOn',
+                                                                                   'RiemannMasullo.Baker.holomorphic_taylor_expansion',
+                                                                                   'private '
+                                                                                   'RiemannMasullo.Baker.residue_not_mem_of_mem_sphere',
+                                                                                   'private '
+                                                                                   'RiemannMasullo.Baker.residue_singular_parts_circlepath',
+                                                                                   'private '
+                                                                                   'RiemannMasullo.Baker.residue_principal_part_integral',
+                                                                                   'RiemannMasullo.Baker.residue_principal_parts_circlepath',
+                                                                                   'private '
+                                                                                   'RiemannMasullo.Baker.residue_prod_pow_ne_zero',
+                                                                                   'private '
+                                                                                   'RiemannMasullo.Baker.residue_differentiableOn_inv_linear_prod',
+                                                                                   'private '
+                                                                                   'RiemannMasullo.Baker.residue_differentiableOn_div_prod_pow',
+                                                                                   'RiemannMasullo.Baker.residue_cproduct_circlepath',
+                                                                                   'RiemannMasullo.Baker.higher_complex_derivative_mul_div_fact',
+                                                                                   'RiemannMasullo.Baker.interpolation_residue_circlepath',
+                                                                                   'RiemannMasullo.Baker.interpolation_residue_sum_bound',
+                                                                                   'RiemannMasullo.Baker.interpolation_residue_bound'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/Sec4.lean': ['RiemannMasullo.Baker.complex_polyfun_vsum',
+                                                                                'RiemannMasullo.Baker.complex_polyfun_scale_arg',
+                                                                                'RiemannMasullo.Baker.feldman_basis_degree_inj',
+                                                                                'RiemannMasullo.Baker.feldman_basis_degree_bound',
+                                                                                'RiemannMasullo.Baker.baker_nodes_coincide',
+                                                                                'private '
+                                                                                'RiemannMasullo.Baker.sec4_vsum_num_comb_sub_norm_le',
+                                                                                'RiemannMasullo.Baker.baker_integer_relation'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/Siegel.lean': ['private '
+                                                                                  'RiemannMasullo.Baker.siegel_aux_main',
+                                                                                  'RiemannMasullo.Baker.siegel_lemma',
+                                                                                  'RiemannMasullo.Baker.siegel_lemma_half',
+                                                                                  'RiemannMasullo.Baker.power_reduction',
+                                                                                  'RiemannMasullo.Baker.intpoly_reduce',
+                                                                                  'RiemannMasullo.Baker.algebraic_siegel'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/TwoLogarithms.lean': ['private '
+                                                                                         'RiemannMasullo.Baker.twolog_rel',
+                                                                                         'private '
+                                                                                         'RiemannMasullo.Baker.twolog_Icc',
+                                                                                         'RiemannMasullo.Baker.baker_two_logarithms',
+                                                                                         'RiemannMasullo.Baker.not_liouville_log_div_log_of_independent'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/BakerCoreBridge.lean': ['RiemannMasullo.Baker.intpoly_of_intPoly',
+                                                                                     'RiemannMasullo.Baker.bakerCoreExists'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/BakerLowerBound.lean': ['RiemannMasullo.Baker.IntPoly',
+                                                                                     'RiemannMasullo.Baker.BakerCoreExists',
+                                                                                     'RiemannMasullo.Baker.intPoly_var',
+                                                                                     'RiemannMasullo.Baker.inv_sq_le_norm_of_root',
+                                                                                     'private '
+                                                                                     'RiemannMasullo.Baker.bakerCore_prefix',
+                                                                                     'RiemannMasullo.Baker.lowerBound_independent_of_bakerCore',
+                                                                                     'RiemannMasullo.Baker.bakerFeldmanIndependentThree_of_bakerCore'],
  'file:RiemannMasullo/ForMathlib/NumberTheory/WeilBound/Bombieri.lean': ['RiemannMasullo.WeilBound.ι_injective',
                                                                          'RiemannMasullo.WeilBound.isDomain_of_baseChange',
                                                                          'RiemannMasullo.WeilBound.finrank_unknowns',
@@ -1462,6 +2487,8 @@ DECLS = {'file:RiemannMasullo/ForMathlib/Algebra/Module/ZLattice/Quotient.lean':
  'file:RiemannMasullo/ForMathlib/Topology/Algebra/InfiniteSum/NatInt.lean': ['private '
                                                                              'RiemannMasullo.exists_perm_finset_range',
                                                                              'RiemannMasullo.hasSum_of_summable_conditional_permutations'],
+ 'file:RiemannMasullo/ForMathlib/Topology/Algebra/InfiniteSum/PolynomialCount.lean': ['RiemannMasullo.summable_of_encard_le_of_norm_le',
+                                                                                      'RiemannMasullo.summable_prod_int_of_encard_le_of_norm_le'],
  'file:RiemannMasullo/ForMathlib/Topology/Algebra/InfiniteSum/Real.lean': ['RiemannMasullo.exists_pos_tendsto_zero_summable_div'],
  'file:RiemannMasullo/ForMathlib/Topology/Algebra/Module/ContinuousLinearMap/Quotient.lean': ['RiemannMasullo.exists_ker_quotientAction',
                                                                                               'RiemannMasullo.exists_ker_quotientEquiv_of_rightInverse',
@@ -1565,7 +2592,71 @@ DECLS = {'file:RiemannMasullo/ForMathlib/Algebra/Module/ZLattice/Quotient.lean':
  'file:RiemannMasullo/ForMathlib/Topology/MetricSpace/CompactQuotient.lean': ['RiemannMasullo.exists_isCompact_image_eq_of_isOpenQuotientMap'],
  'file:RiemannMasullo/ForMathlib/Topology/UniformSpace/CompactConvergence.lean': ['RiemannMasullo.isUniformAddGroup_continuousMap',
                                                                                   'RiemannMasullo.isComplete_continuousMap_of_isComplete_eval']}
-DEVIATING = {'file:RiemannMasullo/ForMathlib/Topology/Algebra/RestrictedProduct/TopologicalSpace.lean': ['RiemannMasullo.isCompact_closure_restrictedProduct_iff',
+DEVIATING = {'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/AuxArith.lean': ['RiemannMasullo.Baker.baker_algterm_restrict',
+                                                                                    'RiemannMasullo.Baker.baker_alg_restrict',
+                                                                                    'RiemannMasullo.Baker.nsum_restriction',
+                                                                                    'RiemannMasullo.Baker.baker_lemma4_arith',
+                                                                                    'RiemannMasullo.Baker.baker_alg_intpoly',
+                                                                                    'RiemannMasullo.Baker.baker_lemma5_arith',
+                                                                                    'RiemannMasullo.Baker.vsum_poly_pow_subst',
+                                                                                    'RiemannMasullo.Baker.baker_alg_zero',
+                                                                                    'RiemannMasullo.Baker.baker_lemma7_arith'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/Auxiliary.lean': ['RiemannMasullo.Baker.bakerTerm',
+                                                                                     'RiemannMasullo.Baker.bakerAlgterm'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/Bounds.lean': ['RiemannMasullo.Baker.product_ge_1',
+                                                                                  'RiemannMasullo.Baker.baker_aux_exp_bound',
+                                                                                  'RiemannMasullo.Baker.baker_approx_exp_bound',
+                                                                                  'RiemannMasullo.Baker.liouville_exp_lower',
+                                                                                  'RiemannMasullo.Baker.liouville_exp_lower_mono'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/Estimates.lean': ['RiemannMasullo.Baker.baker_pbound_log_le',
+                                                                                     'RiemannMasullo.Baker.baker_liou5_exp_lower',
+                                                                                     'RiemannMasullo.Baker.baker_liou7_exp_lower'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/ExpPoly.lean': ['RiemannMasullo.Baker.expoly_uniqueness',
+                                                                                   'RiemannMasullo.Baker.expoly_uniqueness_uniform',
+                                                                                   'RiemannMasullo.Baker.expoly_uniqueness_polyfun',
+                                                                                   'RiemannMasullo.Baker.expoly_uniqueness_nodes',
+                                                                                   'RiemannMasullo.Baker.complex_polyfun_distinct_degrees',
+                                                                                   'RiemannMasullo.Baker.complex_polyfun_distinct_degrees_fun'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/Explicit.lean': ['RiemannMasullo.Baker.baker_core_explicit',
+                                                                                    'RiemannMasullo.Baker.independent_imp_small',
+                                                                                    'RiemannMasullo.Baker.logs_nonzero_of_independent',
+                                                                                    'RiemannMasullo.Baker.baker_core_exists'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/Extrap.lean': ['RiemannMasullo.Baker.derivative_family_bound_coeff',
+                                                                                  'RiemannMasullo.Baker.integer_nodes_interpolation_bound',
+                                                                                  'RiemannMasullo.Baker.extrapolation_step_coeff',
+                                                                                  'RiemannMasullo.Baker.extrapolation_induction_coeff',
+                                                                                  'RiemannMasullo.Baker.extrapolation_induction',
+                                                                                  'RiemannMasullo.Baker.rational_extrapolation_coeff_gen',
+                                                                                  'RiemannMasullo.Baker.rational_extrapolation_coeff',
+                                                                                  'RiemannMasullo.Baker.rational_extrapolation',
+                                                                                  'RiemannMasullo.Baker.rational_extrapolation_all'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/Heights.lean': ['RiemannMasullo.Baker.intpoly_liouville_exp_mono',
+                                                                                   'RiemannMasullo.Baker.baker_extra_merge',
+                                                                                   'RiemannMasullo.Baker.baker_extra_bounds'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/IntPoly.lean': ['RiemannMasullo.Baker.intpoly',
+                                                                                   'RiemannMasullo.Baker.cartesianProduct',
+                                                                                   'RiemannMasullo.Baker.vsum_cproduct_cartesian_product',
+                                                                                   'RiemannMasullo.Baker.intpoly_liouville_monic',
+                                                                                   'RiemannMasullo.Baker.intpoly_liouville'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/NumericDmax.lean': ['RiemannMasullo.Baker.small_independent_mono',
+                                                                                       'RiemannMasullo.Baker.baker_core_numeric_dmax'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/Param.lean': ['RiemannMasullo.Baker.baker_core_numeric'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/ParametricCore.lean': ['RiemannMasullo.Baker.baker_dichotomy'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/Residue.lean': ['RiemannMasullo.Baker.residue_principal_parts_circlepath',
+                                                                                   'RiemannMasullo.Baker.residue_cproduct_circlepath',
+                                                                                   'RiemannMasullo.Baker.interpolation_residue_circlepath'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/Sec4.lean': ['RiemannMasullo.Baker.complex_polyfun_vsum',
+                                                                                'RiemannMasullo.Baker.complex_polyfun_scale_arg',
+                                                                                'RiemannMasullo.Baker.feldman_basis_degree_inj',
+                                                                                'RiemannMasullo.Baker.feldman_basis_degree_bound',
+                                                                                'RiemannMasullo.Baker.baker_nodes_coincide',
+                                                                                'RiemannMasullo.Baker.baker_integer_relation'],
+ 'file:RiemannMasullo/ForMathlib/NumberTheory/Transcendental/Baker/Siegel.lean': ['RiemannMasullo.Baker.siegel_lemma',
+                                                                                  'RiemannMasullo.Baker.siegel_lemma_half',
+                                                                                  'RiemannMasullo.Baker.power_reduction',
+                                                                                  'RiemannMasullo.Baker.intpoly_reduce',
+                                                                                  'RiemannMasullo.Baker.algebraic_siegel'],
+ 'file:RiemannMasullo/ForMathlib/Topology/Algebra/RestrictedProduct/TopologicalSpace.lean': ['RiemannMasullo.isCompact_closure_restrictedProduct_iff',
                                                                                              'RiemannMasullo.restrictedProductCongr',
                                                                                              'RiemannMasullo.restrictedProductSplitFinset']}
 OUTSIDE_ITEMS = {'file:RiemannMasullo/ForMathlib/Analysis/Distribution/TestFunction/Schwartz.lean': {'AppC_LCTVS': ['definition:C.1.3.1',

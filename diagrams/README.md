@@ -2,11 +2,11 @@
 
 Forty-six generated SVG posters of
 [riemann-masullo](https://github.com/mccorvie/riemann-masullo), the Lean formalisation of A. M. Masullo's
-manuscript, at `MASULLO_COMMIT` = `72a10ff`. They have clickable links, adapt to light and dark, and are meant to
+manuscript, at `MASULLO_COMMIT` = `92d03a6`. They have clickable links, adapt to light and dark, and are meant to
 be opened on their own and zoomed.
 
 Nothing here builds the Lean. The posters read riemann-masullo's `comparator.json`, `Main.lean`, `ERRATA.md`,
-`paper/README.md` and its transcription of the manuscript, and [`src/deps.json`](src/deps.json): 21,342
+`paper/README.md` and its transcription of the manuscript, and [`src/deps.json`](src/deps.json): 22,569
 declarations and what each uses, read by riemann-masullo's own `Deps.lean` from its compiled library, outside
 this build ([tools/deps/README.md](../tools/deps/README.md)). A dependency is what the elaborated terms reach: a
 fact about the Lean, not about the paper. The errata are reported and checked by AI agents; in ERRATA.md's words,
@@ -38,7 +38,7 @@ Four families; the table below names each poster.
 |---|---|---|---|
 | M1 | [What the seven target theorems rest on](M1-floor-2026.11.25.svg) | What the seven targets rest on: the one open declaration below them, its cone up to the targets, the rest by chapter. | comparator.json, Main.lean, ERRATA.md (the row of the floor, "Shown to be as strong as a target"), deps.json |
 | M2 | [The steps with no known repair, and what the Lean shows of each](M2-no-repair-2026.11.25.svg) | The 28 rows of "Where no repair is known yet", by what the Lean shows of each; the chain to the nearest target; the open declarations no row names. | ERRATA.md (rows, its count of them, its sorting of the open rows, "Steps since proved"), deps.json |
-| M3 | [The paper by depth below the targets](M3-depth-2026.11.25.svg) | The 1,251 paper items the docstrings name, by chapter and depth below the targets, with their state and their errata's Checked values. | ERRATA.md (every entry), deps.json |
+| M3 | [The paper by depth below the targets](M3-depth-2026.11.25.svg) | The 1,253 paper items the docstrings name, by chapter and depth below the targets, with their state and their errata's Checked values. | ERRATA.md (every entry), deps.json |
 | M4 | [The formalisation by chapter, and which chapters use which](M4-chapters-2026.11.25.svg) | The 20 module directories: their items, declarations, states, deviations, printed claims and errata, and which directories' items use which. | ERRATA.md (every entry), deps.json |
 | M5 | [The printed claims the Lean refutes](M5-refuted-2026.11.25.svg) | The 312 refutations `Printed.<name>_false`, what each rests on, the entries that name them, and their Checked values against ERRATA.md's rule for "Lean". | ERRATA.md (every entry, every column), deps.json |
 | C1 to C14, CA to CE, L1 | [Chapter 1 · `Ch01_Introduction`, item by item](C1-ch01-introduction-2026.11.25.svg) to [`ForMathlib`, file by file](L1-formathlib-2026.11.25.svg) | One module directory each, item by item: a band per module, a card per item, with the items it uses and is used by. | ERRATA.md (every entry), deps.json |
@@ -85,7 +85,7 @@ Before any poster, `rm.load()` checks that:
   `MASULLO_COMMIT`;
 - `Main.lean` declares exactly the theorems comparator.json names, each closed;
 - ERRATA.md's "Where no repair is known yet" has its four columns, and the rows read agree with the file's own
-  sentence counting them ("Sixteen of the twenty-eight rows…", "The twelve that are still open").
+  sentence counting them ("Seventeen of the twenty-eight rows…", "The eleven that are still open").
 
 Then each poster, against its literals:
 
@@ -101,7 +101,7 @@ Then each poster, against its literals:
 | | `AS_STRONG` | "Shown to be as strong as a target" names other theorems, or one now rests on something open |
 | M2 | `GAPS` | an open row names another set of open declarations (recorded by hand, each traced to the row's line) |
 | | `CONES` | an open step's cone, the targets it reaches, or whether it stays in `_Isolated` files changes |
-| | `CLASSES` | an open row moves between groups; also checked against ERRATA.md's own sorting ("For four of the twelve…", "For two more", "The remaining six", "(one, three and one)") |
+| | `CLASSES` | an open row moves between groups; also checked against ERRATA.md's own sorting ("For four of the eleven…", "For one more", "The remaining six", "(one, three and one)") |
 | | `SETTLED` | a settled row's "Steps since proved" names other theorems, or what they rest on moves |
 | | `UNNAMED` | another open declaration is named by no open row, or the lines naming one move; and each such must be a classical input |
 | | `CHAINS` | the shortest chain from an open step to the nearest target changes |
