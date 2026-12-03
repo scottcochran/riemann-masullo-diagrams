@@ -19,7 +19,7 @@ SLUG = "floor"
 # What the build expects the sources to say at MASULLO_COMMIT. A change in any of these fails the build; set it
 # to what the sources now say, traced to deps.json or ERRATA.md, and re-read the text it stands behind.
 # the reader's totals: declarations in deps.json, of them open, with a Gap: line, with a Classical input: line, vendored
-TOTALS = {"decls": 21342, "open": 16, "open_gap": 10, "open_classical": 6, "vendored": 4275}
+TOTALS = {"decls": 22569, "open": 7, "open_gap": 7, "open_classical": 0, "vendored": 4275}
 TARGETS = ["riemannHypothesis", "riemannZeta_eq_zero_re", "LFunction_ne_zero_of_half_lt_re", "LFunction_eq_zero_re",
            "LFunction_eq_zero_re_of_isPrimitive", "dedekindZeta_zeros_re", "heckeLFunction_zeros_re"]
 # target -> the open declarations below it
@@ -31,10 +31,10 @@ FLOOR = {'LFunction_eq_zero_re': ['RiemannMasullo.traceFormula_exteriorZeros'],
  'riemannHypothesis': ['RiemannMasullo.traceFormula_exteriorZeros'],
  'riemannZeta_eq_zero_re': ['RiemannMasullo.traceFormula_exteriorZeros']}
 # target -> (declarations below it of the project, vendored declarations below it)
-N_BELOW = {"riemannHypothesis": (1494, 0), "riemannZeta_eq_zero_re": (1494, 0),
-           "LFunction_ne_zero_of_half_lt_re": (1497, 92), "LFunction_eq_zero_re": (1496, 92),
-           "LFunction_eq_zero_re_of_isPrimitive": (1494, 92), "dedekindZeta_zeros_re": (1487, 0),
-           "heckeLFunction_zeros_re": (1489, 0)}
+N_BELOW = {"riemannHypothesis": (1489, 0), "riemannZeta_eq_zero_re": (1489, 0),
+           "LFunction_ne_zero_of_half_lt_re": (1491, 92), "LFunction_eq_zero_re": (1490, 92),
+           "LFunction_eq_zero_re_of_isPrimitive": (1488, 92), "dedekindZeta_zeros_re": (1481, 0),
+           "heckeLFunction_zeros_re": (1483, 0)}
 # the ERRATA.md row each declaration of the floor stands for, by its item
 ROW = {"RiemannMasullo.traceFormula_exteriorZeros": "Theorem 12.5.1.1, pp. 519–520"}
 # every declaration whose terms reach the floor: the cone, up to and including the targets
@@ -90,10 +90,10 @@ EXPECTED = [('RiemannMasullo.LFunction_eq_zero_re', 'LFunction_eq_zero_re'),
  ('private RiemannMasullo.introTrace_combined_overlap_of_exterior_cancellation',
   'private RiemannMasullo.introTrace_combined_limit_extension_analytic')]
 # chapter -> (declarations below some target, of them below the floor's own statement, of them resting on the floor)
-BY_CHAPTER = {"AppA_AlgebraicNT": (312, 308, 0), "AppC_LCTVS": (120, 120, 0), "AppD_SchwartzBruhat": (457, 457, 0),
-              "Ch01_Introduction": (8, 0, 1), "Ch02_AdelicTheta": (136, 134, 0), "Ch03_IdelicZeta": (210, 157, 0),
+BY_CHAPTER = {"AppA_AlgebraicNT": (312, 308, 0), "AppC_LCTVS": (117, 117, 0), "AppD_SchwartzBruhat": (457, 457, 0),
+              "Ch01_Introduction": (8, 0, 1), "Ch02_AdelicTheta": (135, 133, 0), "Ch03_IdelicZeta": (210, 157, 0),
               "Ch06_LocalGlobal": (2, 1, 0), "Ch09_HardySobolev": (1, 0, 0), "Ch10_TraceSpectral": (5, 2, 0),
-              "Ch12_TraceGeometric": (30, 0, 0), "Ch13_ZerosHecke": (21, 0, 7), "ForMathlib": (205, 191, 0),
+              "Ch12_TraceGeometric": (30, 0, 0), "Ch13_ZerosHecke": (21, 0, 7), "ForMathlib": (204, 190, 0),
               "Statements": (6, 0, 0)}
 # what ERRATA.md's "Shown to be as strong as a target" names, -> the open declarations below each
 AS_STRONG = {"traceFormula_exteriorZeros_rat_iff_dirichletGRH": [],

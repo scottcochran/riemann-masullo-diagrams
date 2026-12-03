@@ -28,28 +28,20 @@ SLUG = "no-repair"
 GAPS = {
     "Theorem 7.1.2.3, pp. 318, 322–323": [],
     "Theorem 7.3.3.4, pp. 360–363": [
-        "private RiemannMasullo.Isolated.LogarithmicForm.circle_independent_power_separation",
-        "private RiemannMasullo.Isolated.LogarithmicForm.positive_independent_power_separation",
-        "private RiemannMasullo.baker_two_logarithms_not_liouville_of_independent",
         "private RiemannMasullo.sLocalPWOrbital_bases_bounded_interpolation_laurent_other_prime_shift_minima"],
     "Remark 10.2.1.5, p. 444, and Proposition 10.2.2.2, pp. 446–447": [
         "private RiemannMasullo.spectralStripJet_multiple_real_zeros_finite",
         "private RiemannMasullo.spectralStripJet_multiple_zero_bounded_height_representatives",
         "private RiemannMasullo.spectralStripJet_order_and_margin_multiplicity_bounded"],
     "Theorems 10.3.1.1(1) and 10.3.2.1(1), (10.3.1.23), (10.3.2.1), pp. 448, 452–455": [
-        "RiemannMasullo.Isolated.spectralStripConvolution_finiteGram_bound",
         "private RiemannMasullo.spectralStripConvolution_traceCauchy_compact_block_series"],
     "Theorems 10.4.2.1, 10.4.2.2 and 10.4.2.8, pp. 459–464, and Theorem 10.4.3.5, pp. 471–473": [
-        "RiemannMasullo.Isolated.spectralStripConvolution_hilbertSchmidt_of_le_one",
-        "RiemannMasullo.Isolated.spectralStripGeometricKernel_blocks_bddAbove",
-        "private RiemannMasullo.Isolated.ConvolutionFactorization.elementary_compact_convolution_factorization"],
+        "RiemannMasullo.Isolated.spectralStripGeometricKernel_blocks_bddAbove"],
     "(11.3.1.3)–(11.3.1.4), p. 494": [],
     "Proposition 12.2.2.2(2), p. 508, as used in Theorem 11.3.2.1, p. 495": [],
     "§12.3, p. 514": [],
     "Theorem 12.4.1.1, p. 515": [],
     "Theorem 12.4.1.1, pp. 515–517": [],
-    "Theorem 12.5.1.1, (12.5.1.4), p. 520, with Definition 10.4.3.7, p. 473": [
-        "RiemannMasullo.Isolated.exists_projectiveKernel_stripTestAction_spectralProjection"],
     "Theorem 12.5.1.1, pp. 519–520": ["RiemannMasullo.traceFormula_exteriorZeros"],
 }
 # open row -> its group: "targets" (a named step's cone reaches a target), "named" (a named step lies outside the
@@ -65,30 +57,21 @@ CLASSES = {
     "§12.3, p. 514": "unstated",
     "Theorem 12.4.1.1, p. 515": "unstated",
     "Theorem 12.4.1.1, pp. 515–517": "unstated",
-    "Theorem 12.5.1.1, (12.5.1.4), p. 520, with Definition 10.4.3.7, p. 473": "isolated",
     "Theorem 12.5.1.1, pp. 519–520": "targets",
 }
 # open declaration -> (its cone's size, the targets it reaches, whether the cone stays in _Isolated files)
 CONES = {
-    "private RiemannMasullo.Isolated.LogarithmicForm.circle_independent_power_separation": (3, 0, True),
-    "private RiemannMasullo.Isolated.LogarithmicForm.positive_independent_power_separation": (1, 0, True),
-    "private RiemannMasullo.baker_two_logarithms_not_liouville_of_independent": (8, 0, False),
     "private RiemannMasullo.sLocalPWOrbital_bases_bounded_interpolation_laurent_other_prime_shift_minima": (5, 0, False),
     "private RiemannMasullo.spectralStripJet_multiple_real_zeros_finite": (5, 0, False),
     "private RiemannMasullo.spectralStripJet_multiple_zero_bounded_height_representatives": (5, 0, False),
     "private RiemannMasullo.spectralStripJet_order_and_margin_multiplicity_bounded": (4, 0, False),
-    "RiemannMasullo.Isolated.spectralStripConvolution_finiteGram_bound": (2, 0, True),
-    "private RiemannMasullo.spectralStripConvolution_traceCauchy_compact_block_series": (92, 0, False),
-    "RiemannMasullo.Isolated.spectralStripConvolution_hilbertSchmidt_of_le_one": (7, 0, True),
+    "private RiemannMasullo.spectralStripConvolution_traceCauchy_compact_block_series": (67, 0, False),
     "RiemannMasullo.Isolated.spectralStripGeometricKernel_blocks_bddAbove": (2, 0, True),
-    "private RiemannMasullo.Isolated.ConvolutionFactorization.elementary_compact_convolution_factorization": (16, 0, True),
-    "RiemannMasullo.Isolated.exists_projectiveKernel_stripTestAction_spectralProjection": (1, 0, True),
     "RiemannMasullo.traceFormula_exteriorZeros": (22, 7, False),
 }
 # settled row -> (how, as ERRATA.md says, {theorem "Steps since proved" names for it: the open declarations below})
-SETTLED = {'Lemma 5.3.1.5, p. 242': ('from a published theorem',
-                           {'RiemannMasullo.sLocalThetaPrincipalValue_isClosedEmbedding': ['private '
-                                                                                           'RiemannMasullo.sLocalMellinSchwartzBounds_meyer_infinite_span_outside_real_profiles']}),
+SETTLED = {'Lemma 5.3.1.5, p. 242': ('by another route',
+                           {'RiemannMasullo.sLocalThetaPrincipalValue_isClosedEmbedding': []}),
  'Proposition 11.2.0.1, p. 484, and Theorem 11.2.0.2, pp. 485–486': ('by another route',
                                                                      {'RiemannMasullo.orbitalMarkushevichBasis': [],
                                                                       'private RiemannMasullo.orbitalMarkushevichBasis_singleJet_denseSpan': [],
@@ -96,6 +79,11 @@ SETTLED = {'Lemma 5.3.1.5, p. 242': ('from a published theorem',
  'Theorem 11.1.2.1(2)–(3), pp. 481–483': ('by another route',
                                           {'RiemannMasullo.sLocalCarvingLimit_eq_closedSpan': [],
                                            'RiemannMasullo.sLocalUncutCarving_lt': []}),
+ 'Theorem 12.5.1.1, (12.5.1.4), p. 520, with Definition 10.4.3.7, p. 473': ('by '
+                                                                            'another '
+                                                                            'route',
+                                                                            {'RiemannMasullo.Isolated.exists_projectiveKernel_stripTestAction_spectralProjection': [],
+                                                                             'RiemannMasullo.Isolated.hasSum_stripZeros_neg_integral_smoothenedDiagonal_of_vanishing': []}),
  'Theorem 5.2.1.1(1), p. 230': ('by another route',
                                 {'RiemannMasullo.sLocalAdelicThetaSpace_strictLF': [],
                                  'RiemannMasullo.sLocalThetaToGlobal_isEmbedding': []}),
@@ -110,16 +98,14 @@ SETTLED = {'Lemma 5.3.1.5, p. 242': ('from a published theorem',
                                  'RiemannMasullo.globalConverse_normTwist': []}),
  'Theorem 7.3.1.2(1), p. 341': ('by another route',
                                 {'RiemannMasullo.sLocalOrbitalPrincipalValue_eq_poleBound': []}),
- 'Theorem 7.3.1.6(2)–(3), pp. 345, 349–350': ('from another step of this list',
-                                              {'RiemannMasullo.sLocalPWOrbital_biorthogonal_growth': ['private '
-                                                                                                      'RiemannMasullo.sLocalMellinSchwartzBounds_meyer_infinite_span_outside_real_profiles']}),
+ 'Theorem 7.3.1.6(2)–(3), pp. 345, 349–350': ('by another route',
+                                              {'RiemannMasullo.sLocalPWOrbital_biorthogonal_growth': []}),
  'Theorem 7.4.1.1(2), (7.4.1.2), pp. 366–367': ('by another route',
                                                 {'RiemannMasullo.exists_spectralNuclearityBiorthogonal_vectors': [],
                                                  'RiemannMasullo.spectralNuclearity_trace': [],
                                                  'RiemannMasullo.spectralNuclearity_trace_of_jet_action': []}),
- 'Theorem 7.4.2.1(2), p. 367': ('from another step of this list',
-                                {'RiemannMasullo.finiteNuclearity_trace': ['private '
-                                                                           'RiemannMasullo.sLocalMellinSchwartzBounds_meyer_infinite_span_outside_real_profiles']}),
+ 'Theorem 7.4.2.1(2), p. 367': ('by another route',
+                                {'RiemannMasullo.finiteNuclearity_trace': []}),
  'Theorem 7.4.3.1(2)–(5), (7.4.3.11), pp. 371–372': ('by another route',
                                                      {'RiemannMasullo.archNuclearityMellin_range': [],
                                                       'RiemannMasullo.archNuclearityQuotient_jetEquiv': []}),
@@ -135,8 +121,7 @@ SETTLED = {'Lemma 5.3.1.5, p. 242': ('from a published theorem',
  '§1.4.5, pp. 29–30': ('from another step of this list',
                        {'RiemannMasullo.introTrace_combined_limit_extension': ['RiemannMasullo.traceFormula_exteriorZeros']})}
 # the open declarations no open row names -> the ERRATA.md lines that name them in code
-UNNAMED = {'private RiemannMasullo.sLocalMellinSchwartzBounds_meyer_infinite_span_outside_real_profiles': [164, 165, 179],
- 'private RiemannMasullo.spectralLineJet_rational_critical_zero_count': []}
+UNNAMED = {}
 # the shortest chain from each open step that reaches a target, up to the nearest target
 CHAINS = {'RiemannMasullo.traceFormula_exteriorZeros': ['RiemannMasullo.traceFormula_exteriorZeros',
                                                'RiemannMasullo.heckeL_zero_re_eq_half',
@@ -327,10 +312,15 @@ def build():
         y += 36
 
     # the open declarations no open row names
-    y += c.heading(x0, y, f"Open declarations no open row names: {len(unnamed)}")
-    y += c.para(x0, y, x1 - x0, f"The library has {len(m.opens)} open declarations. These are the ones not named in "
+    y += c.heading(x0, y, f"Open declarations no open row names: {len(unnamed) or 'none'}")
+    # Guarded by UNNAMED: empty when every open declaration is named in an open row, and then nothing is quoted.
+    y += c.para(x0, y, x1 - x0, f"The library has {len(m.opens)} open declarations. " + (
+                "These are the ones not named in "
                 "any open row above. Each is a published theorem the Lean takes as known (its docstring's "
-                "`Classical input:` line, quoted), not a gap of the paper, and not checked by Lean.",
+                "`Classical input:` line, quoted), not a gap of the paper, and not checked by Lean." if unnamed else
+                "Every one is named in an open row above, so none is drawn here. An open declaration that no open "
+                "row named would be a published theorem the Lean takes as known (a `Classical input:` line), and "
+                "would be quoted here."),
                 size=13.5, color="muted") + 14
     for k, lines in unnamed.items():
         d = by_key[k]

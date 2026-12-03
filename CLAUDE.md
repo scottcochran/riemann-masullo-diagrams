@@ -38,7 +38,7 @@ And:
 
 ## House style
 
-As riemann-diagrams': plain and exact. Give numbers with what they count ("16 of the 21,342 declarations"), name
+As riemann-diagrams': plain and exact. Give numbers with what they count ("7 of the 22,569 declarations"), name
 pins by name and value, and say what was not checked. No praise words, no hype. Commit subjects are
 `<area>: <what changed>` or `Phase <n>: <poster>, <what it shows>`. The body says what moved and what the build now
 checks.

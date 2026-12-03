@@ -1,14 +1,14 @@
 {
- "masullo_commit": "72a10ffc48c00276d45acb98b24a10816b253c54",
+ "masullo_commit": "92d03a684e51c46cbe466ba47d71c1f8c3b335ac",
  "toolchain": "leanprover/lean4:v4.36.0",
  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
  "deps_lean_sha256": "7ab60c368bca34919e1aec1a3e3a1eca893705240733d96dfc710cacf2756d76",
- "build_from": "artifact main-state 14988454572 of Main state run 45538898020 at 72a10ffc, zip sha256:2e8ab5c380a334991cf9dd15dae54f37c3b2485fcec81139700b3eb7078da281, build.tar.zst sha256:ad5c6d2c12b2543b82d1cdd44f94b6b4d761009a7f96dcfe117fd25c113bfb81",
+ "build_from": "artifact main-state 15694545130 of Main state run 47053083570 at 92d03a68, zip sha256:cd21a6096f153ae625ee70592faf71b3bb47751c55f7fec0c5e9c7a1e0e55537, build.tar.zst sha256:d11954edb48db2a2855ae15ceaed3350a27e5c82a3ee307772c8e14086b0d58f",
  "raw": {
-  "constants": 46003,
-  "sha256": "5a73f55a4e8be27749930604866add06d29b3e8c5eb9da9fc34f8d24aabd825f"
+  "constants": 48555,
+  "sha256": "f35493d4a886be64f5d2513e565fc2b5c1cf8ce9ea43729b841392d25dcdca37"
  },
- "decls": 21342,
- "open": 16,
- "deps_sha256": "1b9e9843ac495f3ca2d80fae937f49774a60819268d83f895e0978966b188fa4"
+ "decls": 22569,
+ "open": 7,
+ "deps_sha256": "a39ffc62dfc5c1337ca9a5172b4e518d8c211ec9217e2a5493eaaec91d59db55"
 }

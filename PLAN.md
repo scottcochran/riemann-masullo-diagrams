@@ -660,6 +660,48 @@ Only B1 differs from `v0.5.4`: each linked entry's text opens the work.
   `pins.json` and the site naming `v0.5.5`. Each SVG as the site serves it, under `diagrams/`, is byte-identical
   to the tag's.
 
+### The first move of the pin, and the fold's rule
+
+Added 2026.12.03 at the custodian's request: riemann-masullo's `main` was 46 commits past the pin.
+
+**Done** (2026.12.03, on `pin-92d03a68`, not yet merged). `MASULLO_COMMIT` moved from `72a10ff` to `92d03a6`
+(2026-12-02 22:50 −08:00), the head of `main`. `PAPER_SHA256` stays: of the files the posters read (`rm.READS`),
+only `ERRATA.md` changed. 108 Lean files changed, so `deps.json` was rebuilt from riemann-masullo's own saved
+build at `92d03a6` (`tools/deps/README.md` has the artifact, its digests and the counts).
+
+- **What the sources now say.** 22,569 declarations (21,342 before), 7 of them open (16). No open declaration is
+  a classical input any more: the 6 that were are proved or gone. ERRATA.md marks 17 of its 28 rows settled (16)
+  and 249 entries "Lean" (84), with none left at "integrator".
+- **The fold no longer follows `build.py`'s rule in one place**, at the custodian's decision. M5 stopped on entry
+  F244: ERRATA.md marks it "Lean", and `deps.json` put the open gap under Theorem 10.3.2.1(1) below its
+  refutation, `Printed.orbitalTracesOnPaleyWienerLevels_false`. Lean's `#print axioms` shows no `sorryAx` for it.
+  The file was wrong: `build.py`'s rule charges a use of a shared auxiliary constant (`X._proof_2`) to the whole
+  of `X`. A use is now followed through every constant no person wrote (`tools/deps/README.md`, "What the fold
+  does"). At this pin that takes an open declaration from below 19 declarations, drops 4,525 direct uses and adds
+  1,309. The tool now compares the fold with the constants for every declaration (`check_reach`).
+- **The posters before this were over-counted the same way.** At `72a10ff` too, the constants below that
+  refutation name no `sorryAx`, and `v0.2.0` to `v0.5.5` draw it as resting on the gap. How many declarations
+  were over-counted at `72a10ff` was not computed. Those releases stand as published.
+- **M2.** 11 rows open and 17 settled. The row of (12.5.1.4) moved to the settled ones. Of the open rows, 1 is
+  under the targets, 3 are named in Lean, 1 is stated only in files nothing imports and 6 are not stated, as
+  ERRATA.md's own paragraph counts them. `GAPS` was set by hand from lines 114, 120, 121, 122 and 131. No open
+  declaration is left that no open row names, and the last band says so in new words, guarded by `UNNAMED`.
+- **M5.** 309 of the 312 refutations rest on nothing open. Each of the 249 entries checked "Lean" names one with
+  nothing open below it, F244 among them. The check that stopped the build is as it was.
+- **The other posters.** M1 is as before but for its counts: one open declaration under all seven targets, a cone
+  of 22, and 1,508 declarations below the targets (1,513). M3 has 1,253 items (1,251), 185 of them below a target.
+  M4 has 1,547 items and 18,281 declarations (1,463 and 17,054). L1 has 277 files (199).
+- **Checks.** The generator exits 0 with no WARNING, ERROR or NOTE. `determinism.py`: 47 files byte-identical over
+  two rounds. `check-links.py`: 56,616 links, 705 of them out to an allowed address. `check-expectations.py`: 253
+  expectations under 38 names, as before, so no check was removed. 41 of the 46 posters changed beyond the pin
+  and its date; CE, D14, DA, DD and DE did not. M1, M2, M3 and M5 were looked at in both themes.
+- **Not checked.** `check_reach` compares reaching something open, not each direct use. riemann-masullo's own
+  `Library` class was not run at this pin. The page's luminance (`diagrams/PAGE.md`) was not measured again.
+  `DATE` stays `2026.11.25`, so each footer still says "generated 2026.11.25" beside a state of 2026-12-02.
+- **The release.** A pin move is MINOR by Phase 6's table. The fold's rule is part of where the dependency data
+  comes from, which the table gives to MAJOR. Which it is, is the custodian's to say in the tag message.
+- **riemann-masullo's progress page** uses the same rule in `build.py`. Whether to report it there is Open, 5.
+
 ## Risks
 
 - **The source moves fast.** At `5c81fc0` (2026.11.23) `ERRATA.md` marked none of its 28 rows settled; at

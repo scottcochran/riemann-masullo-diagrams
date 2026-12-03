@@ -6,7 +6,7 @@ maintained by that project.**
 Posters of what, in riemann-masullo's Lean formalisation of A. M. Masullo's *The Music of the Primes*, rests on
 the steps no one knows how to repair: which declarations depend on each open step, how far up each reaches, and
 which of the seven target theorems it reaches. Each poster is generated from riemann-masullo at a pinned commit,
-`MASULLO_COMMIT` = `72a10ff` (2026-11-24), and its build fails when the sources no longer say what it draws.
+`MASULLO_COMMIT` = `92d03a6` (2026-12-02), and its build fails when the sources no longer say what it draws.
 
 The project's own progress page already draws, per section and declaration, what is stated, open and proved.
 These posters draw what it does not: the cone of each open step across sections, the whole paper by depth below
@@ -19,29 +19,30 @@ https://scottcochran.github.io/riemann-masullo-diagrams/.
 
 - [M1, what the seven target theorems rest on](diagrams/M1-floor-2026.11.25.svg). All seven rest in Lean on one
   open declaration, `traceFormula_exteriorZeros`, the recorded gap for Theorem 12.5.1.1. The poster draws it,
-  its `Gap:` line and errata row, the 22 declarations that rest on it up to the targets, and the 1,513
+  its `Gap:` line and errata row, the 22 declarations that rest on it up to the targets, and the 1,508
   declarations below the targets by chapter.
 - [M2, the steps with no known repair](diagrams/M2-no-repair-2026.11.25.svg). The 28 rows of ERRATA.md's "Where no
   repair is known yet", grouped by what the Lean shows of each:
   - 1 open row that the targets rest on;
   - 3 open rows named in Lean;
-  - 2 open rows stated only in files nothing imports;
+  - 1 open row stated only in files nothing imports;
   - 6 open rows not stated in Lean;
-  - 16 settled rows, each checked against what its named theorems rest on.
+  - 17 settled rows, each checked against what its named theorems rest on.
 
-  It also draws the two open declarations that no row names.
-- [M3, the paper by depth](diagrams/M3-depth-2026.11.25.svg). The 1,251 manuscript items that a `Paper:` line
-  names, as marks by chapter and by depth below the targets, with their errata's Checked values. 188 are below a
-  target; the other 1,063 are not reached from the targets at the pin.
+  Its last band is for the open declarations that no open row names. At this pin there are none: each of the 7
+  open declarations is named in an open row.
+- [M3, the paper by depth](diagrams/M3-depth-2026.11.25.svg). The 1,253 manuscript items that a `Paper:` line
+  names, as marks by chapter and by depth below the targets, with their errata's Checked values. 185 are below a
+  target; the other 1,068 are not reached from the targets at the pin.
 - [M4, the formalisation by chapter](diagrams/M4-chapters-2026.11.25.svg). The 20 module directories, with their
-  1,463 items and 17,054 declarations, the state of their items, their deviations from the print and their errata;
+  1,547 items and 18,281 declarations, the state of their items, their deviations from the print and their errata;
   and the matrix of which directories' items use which. Each row opens its chapter poster.
 - [M5, the printed claims the Lean refutes](diagrams/M5-refuted-2026.11.25.svg). All 312 refutations
-  (`Printed.<name>_false`), what each rests on, and the ERRATA.md entries that name them. Each of the 84 entries
+  (`Printed.<name>_false`), what each rests on, and the ERRATA.md entries that name them. Each of the 249 entries
   checked "Lean" names a refutation with nothing open below it, as ERRATA.md's rule asks.
 - The chapter posters, one per module directory, item by item: the progress map's view of each section, pinned.
   Each module is a band and each paper item a card, with its declarations, state, deviations, errata, and the
-  items it uses and is used by. 1,410 of the 1,463 cards quote, in italics, the first sentence of the Lean's own
+  items it uses and is used by. 1,444 of the 1,547 cards quote, in italics, the first sentence of the Lean's own
   docstring for the item: the formalisers' description of what the Lean states.
   - [C1](diagrams/C1-ch01-introduction-2026.11.25.svg) to [C14](diagrams/C14-ch14-complements-2026.11.25.svg),
     the chapters.
@@ -50,8 +51,8 @@ https://scottcochran.github.io/riemann-masullo-diagrams/.
   - [L1](diagrams/L1-formathlib-2026.11.25.svg), `ForMathlib`, file by file.
 
   M4 links to every one of them.
-- The declarations posters, D1 to D14, DA to DE and DL, one per directory: every one of the 17,054 declarations,
-  item by item, with its kind, file, line and state, and the 1,383 `Deviation:` lines quoted. They expand the
+- The declarations posters, D1 to D14, DA to DE and DL, one per directory: every one of the 18,281 declarations,
+  item by item, with its kind, file, line and state, and the 1,471 `Deviation:` lines quoted. They expand the
   chapter cards: a card's count of declarations opens its item's table, and its count of deviations the quoted
   lines.
 - [B1, the works the manuscript cites](diagrams/B1-bibliography-2026.11.25.svg). The manuscript's bibliography, as
@@ -68,7 +69,7 @@ https://scottcochran.github.io/riemann-masullo-diagrams/.
 | The manuscript | its hash, as `paper/README.md` states it; the PDF is never read | `PAPER_SHA256` |
 | riemann-masullo's transcription of it | `transcription/README.md`, which must name the PDF by `PAPER_SHA256`, and `transcription/chapters/`: the bibliography, and the bracketed citations in the text (B1, and the chapter cards' "Its pages cite") | `MASULLO_COMMIT`, `PAPER_SHA256` |
 | The links to the works | `diagrams/src/papers.toml`, this repository's, written by `tools/link-papers.py` | the file itself |
-| The dependency data | `diagrams/src/deps.json`: 21,342 declarations, what each uses, and their `Paper:`, `Gap:`, `Classical input:` and `Deviation:` lines and docstring descriptions, read by riemann-masullo's own `Deps.lean` from its compiled library, outside the build ([tools/deps/README.md](tools/deps/README.md)) | `DEPS_SHA256` |
+| The dependency data | `diagrams/src/deps.json`: 22,569 declarations, what each uses, and their `Paper:`, `Gap:`, `Classical input:` and `Deviation:` lines and docstring descriptions, read by riemann-masullo's own `Deps.lean` from its compiled library, outside the build ([tools/deps/README.md](tools/deps/README.md)) | `DEPS_SHA256` |
 
 The pins are in `diagrams/src/rm.py`. No Lean is built here. A dependency is what the elaborated terms reach: a
 fact about the Lean, not about the paper. The errata are reported and checked by AI agents. In ERRATA.md's words,
