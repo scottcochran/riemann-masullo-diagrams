@@ -102,7 +102,11 @@ Rules 9 and 10 read "The manuscript is not quoted" and "A cone is of the formali
   A fix there does not reach here until it is copied again, on purpose.
 - **The `proof-posters` plugin:** enabled through `.claude/settings.json` and configured by this repository's
   own `proof-posters.toml`. It provides `moving-pins`, `recording-expectations`, `extracting-lean-deps` and
-  `cutting-releases`, and, since Phase 8, `linking-papers` for the links B1 draws.
+  `cutting-releases`, and, since Phase 8, `linking-papers` for the links B1 draws. Since 2026.12.03 the settings
+  pin it to its release tag `proof-posters-v0.5.0` (riemann-diagrams commit `3306a66270`), the plugin's first
+  tagged release, by a `ref` on the marketplace's source; before then they followed riemann-diagrams' `main`,
+  and the install here was 0.4.2. 0.5.0 adds `reading-tactics`, which no poster here uses, and its tag message
+  says a project on 0.4.2 has nothing to change.
 - **The same discipline:** pins, recorded expectations, CI regenerating at the pins, releases from signed tags
   that the custodian pushes, and the house style of `riemann-diagrams`' `CLAUDE.md`.
 - **Not carried over:** `bp.py`'s model, the twenty poster modules, `papers.toml` and `checks.toml`. The blueprint

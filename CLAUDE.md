@@ -46,7 +46,9 @@ checks.
 ## Skills
 
 The method is the `proof-posters` plugin from riemann-diagrams, enabled by `.claude/settings.json` and configured
-by `proof-posters.toml`.
+by `proof-posters.toml`. The settings pin it: the marketplace's `ref` is the plugin's release tag,
+`proof-posters-v0.5.0` (riemann-diagrams commit `3306a66270`). To move to a later release, change the `ref` to its
+tag and read the tag message for what a project has to do.
 
 | Skill | When |
 |---|---|
@@ -56,6 +58,9 @@ by `proof-posters.toml`.
 | `proof-posters:recording-expectations` | a poster is added or changes what it reads, draws or says |
 | `proof-posters:cutting-releases` | a release is due (PLAN.md, Phase 6) |
 | `proof-posters:linking-posters` | posters are linked, a link lands on nothing, or a target is not framed when opened; `check-links.py` holds `[links]` in `proof-posters.toml` |
+
+0.5.0 also holds `proof-posters:reading-tactics`, which counts the tactics a Lean proof's authors wrote. No poster
+here reads its output.
 
 `proof-posters:linking-papers` keeps `diagrams/src/papers.toml`, the links B1 draws for the manuscript's
 bibliography (`[papers]`); `tools/link-papers.py` is its batch, and keeps every `via = "hand"` entry. The papers
