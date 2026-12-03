@@ -743,6 +743,21 @@ a derived file of their own.
   were not counted by eye. Which axioms a term uses was not read; `deps.json` holds `sorryAx` only.
 - **The release.** Two posters added: MINOR by Phase 6's table.
 
+**`v0.6.0`**, MAJOR by Phase 6's table, taken as a MINOR before 1.0, as `v0.5.0` was: the fold's rule changed
+where the dependency data comes from. It also carries the pin move to `92d03a6` and the two posters added, T1 and
+T2. The pin move went in as PR #24. The tactics posters went in as PR #25, which was merged into `pin-92d03a68`
+after that branch had been merged, and so reached `main` by PR #26.
+
+- **The tag** is annotated and signed by the custodian, on `b4e53ed`, the merge of PR #26.
+- **The run** is 47108966519. All five jobs passed: tag, `check / regenerate`, release, and Pages' build and deploy.
+- **The release** has 50 assets: the 48 SVGs, `pins.json` and `SHA256SUMS`. `pins.json` and the notes' table of
+  sources name `TACTICS_SHA256` for the first time, with the value in `diagrams/src/rm.py` at the tag.
+- **The checksums match the tree at the tag.** `verify-release.py v0.6.0` found the 48 SVGs matching it, and
+  `pins.json` and the site naming `v0.6.0`. Each SVG as the site serves it, under `diagrams/`, is byte-identical
+  to the tag's.
+- **`v0.2.0` to `v0.5.5` stand as published.** The tag message says that a cone, a "rests on" or a "uses" cited
+  from one of them may be too large.
+
 ## Risks
 
 - **The source moves fast.** At `5c81fc0` (2026.11.23) `ERRATA.md` marked none of its 28 rows settled; at
