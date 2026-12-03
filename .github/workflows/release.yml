@@ -82,6 +82,7 @@ jobs:
             "masullo": {"commit": commit, "url": f"https://github.com/mccorvie/riemann-masullo/commit/{commit}"},
             "paper_sha256": pin("PAPER_SHA256", 64),
             "deps_sha256": pin("DEPS_SHA256", 64),
+            "tactics_sha256": pin("TACTICS_SHA256", 64),
             "generator": {"commit": sha, "url": f"{server}/{repo}/commit/{sha}"},
             "python": platform.python_version(),
             "run": {"id": run, "url": f"{server}/{repo}/actions/runs/{run}"},

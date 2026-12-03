@@ -7885,5 +7885,25 @@
    "top"
   ],
   "links_ext": 315
+ },
+ "T1": {
+  "file": "T1-tactics-2026.11.25.svg",
+  "title": "How the formalisation is written: its tactic steps, by family and by word",
+  "cards": 0,
+  "arrows": 0,
+  "anchors": [
+   "top"
+  ],
+  "links_ext": 0
+ },
+ "T2": {
+  "file": "T2-tactic-areas-2026.11.25.svg",
+  "title": "Where the tactic steps are: by directory, by file and by declaration",
+  "cards": 0,
+  "arrows": 0,
+  "anchors": [
+   "top"
+  ],
+  "links_ext": 0
  }
 }

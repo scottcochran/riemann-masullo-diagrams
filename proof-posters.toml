@@ -7,7 +7,7 @@ name = "riemann-masullo-diagrams"
 custodian = "scottcochran"            # the only account whose release tags a release workflow will accept
 default_branch = "main"
 plan = "PLAN.md"                      # decisions, the release table (Phase 6), and a done note per phase
-docs = ["README.md", "diagrams/README.md", "tools/deps/README.md"]
+docs = ["README.md", "diagrams/README.md", "tools/deps/README.md", "tools/tactics/README.md"]
 
 [build]
 regenerate = ["uv run python diagrams/gen-diagrams.py"]
@@ -27,7 +27,8 @@ expected_names = ["TOTALS", "TARGETS", "FLOOR", "N_BELOW", "ROW", "CONE", "EXPEC
                   "N_ITEMS", "EXPECTED_DEPTHS", "COUNTS", "CHAPTERS", "ERRATA", "UNPLACED",
                   "ITEMS", "OUTSIDE", "STATES", "DEVIATIONS", "MATRIX", "REFUTED", "SUMMARY", "LEAN_UNNAMED",
                   "DECLS", "DEVIATING", "OUTSIDE_ITEMS", "ERRATA_PAPERS",
-                  "REFERENCES", "CITED", "UNCITED", "CITES", "SP_TAGS"]
+                  "REFERENCES", "CITED", "UNCITED", "CITES", "SP_TAGS",
+                  "TOP", "FINDINGS", "UNCLASSIFIED", "AREAS", "HISTOGRAM", "LONGEST", "JOIN"]
 # The expected_names whose change makes a release MINOR (PLAN.md, Phase 6: PATCH keeps "every EXPECTED and GAPS
 # unchanged"). FLOOR and CONE are what M1's EXPECTED edges are drawn between, ITEMS the cards a chapter poster's
 # EXPECTED edges join, REFUTED the rows of M5, and REFERENCES the rows of B1.
@@ -53,6 +54,15 @@ reread = "every Paper: reference the posters print: page numbers refer to this d
 name = "DEPS_SHA256"
 file = "diagrams/src/deps.json"
 meta = "tools/deps/meta.json"
+
+# The tactic steps counted from the text of the Lean source at MASULLO_COMMIT (reading-tactics). It is written
+# beside deps.json, whose declarations it is compared with, so it is rebuilt after deps.json, by
+# tools/tactics/README.md. Its meta also holds the counting rule's number and the hashes of the script and of
+# tools/tactics/families.toml, this project's copy of the plugin's families with 30 words added.
+[[pins.derived]]
+name = "TACTICS_SHA256"
+file = "diagrams/src/tactics.json"
+meta = "tools/tactics/meta.json"
 
 [papers]
 file = "diagrams/src/papers.toml"
